@@ -1,0 +1,93 @@
+[
+  {
+    "category": "news",
+    "first_seen": "2026-12-03T16:25:29.565129Z",
+    "id": "1337f721173523e9",
+    "published": "2026-12-03T13:10:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "A new Raspberry Pi alternative promises high computing performance and can even accelerate local AI models. The reComputer RK3576 Dev Kit also comes well-equipped right out of the box with a wide range of inputs and outputs.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "reComputer: New Raspberry Pi alternative features integrated NPU and extensive connectivity",
+    "url": "https://www.notebookcheck.net/reComputer-New-Raspberry-Pi-alternative-features-integrated-NPU-and-extensive-connectivity.1466866.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-03T16:25:29.565129Z",
+    "id": "0a25fc7cd21ef98c",
+    "published": "2026-12-02T11:20:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Unitcom's iiyama PC Solution workstations pair a Ryzen 7 7700 with two Nvidia GPUs, from dual RTX 3060 to dual RTX 5080, for local AI and rendering work. All use a 1,200 W Platinum PSU and X870 board. Pricing starts from ¥599,800 (~$3,825) in Japan.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "Japanese brand launches up to dual RTX 5080 PCs with 10 GbE, Wi-Fi 7, and 1,200 W PSU",
+    "url": "https://www.notebookcheck.net/Japanese-brand-launches-up-to-dual-RTX-5080-PCs-with-10-GbE-Wi-Fi-7-and-1-200-W-PSU.1465259.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-03T16:25:29.565129Z",
+    "id": "4c319ebaf90b3346",
+    "published": "2026-12-01T17:24:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "The M8391-01 is a compact single-board computer featuring PCIe, USB-C, Wi-Fi 6, and a dedicated NPU, alongside pin headers for connecting sensors and actuators.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "New Raspberry Pi alternative offers a 9 TOPS NPU, up to 16 GB of RAM, M.2, and Wi-Fi 6",
+    "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-offers-a-9-TOPS-NPU-up-to-16-GB-of-RAM-M-2-and-Wi-Fi-6.1464569.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-03T16:25:29.565129Z",
+    "id": "b3edddd58bd1ca60",
+    "published": "2026-11-30T12:05:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Intel Razor Lake-AX processors reportedly compete directly with the AMD Ryzen AI Max \"Halo\" APUs, which feature large iGPUs. Intel Razor Lake-AX reportedly delivers 700 TOPS of AI compute, suggesting a powerful Xe3P iGPU. Leaker Haze2K1 has claimed a superb graphics performance figure for Intel Razor Lake-AX.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "Intel Razor Lake-AX iGPU reportedly 156% faster vs Arc B390, matches RTX 5070 Ti laptop GPU",
+    "url": "https://www.notebookcheck.net/Intel-Razor-Lake-AX-iGPU-reportedly-156-faster-vs-Arc-B390-matches-RTX-5070-Ti-laptop-GPU.1463175.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-03T16:25:29.565129Z",
+    "id": "09ecd8ddb62954f5",
+    "published": "2026-11-28T14:58:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "The Banana Pi BPI-M2C is a new single-board computer offering an alternative to the Raspberry Pi. It features a range of connectivity options, including support for external sensors, and is available to order now.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "New Raspberry Pi alternative launches with eMMC storage, an NPU, and Wi-Fi",
+    "url": "https://www.notebookcheck.net/New-Raspberry-Pi-alternative-launches-with-eMMC-storage-an-NPU-and-Wi-Fi.1462317.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "reviews",
+    "first_seen": "2026-12-03T16:25:31.428966Z",
+    "id": "05cf0ea2ec5330d3",
+    "published": "2026-11-26T15:06:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-reviews",
+    "summary": "Boss transformation. | Update: Additional battery testing | If one bought a ThinkPad P16s in the past, it was always a bit underpowered for a mobile workstation. With the new Lenovo ThinkPad P16s Gen 5 AMD, this is no longer the case, as this 16-inch ThinkPad reveals in our extensive review why it is the best AMD-based ThinkPad laptop of 2026.",
+    "tags": [
+      "thinkpad",
+      "review"
+    ],
+    "title": "The best AMD-based ThinkPad laptop of 2026: Lenovo ThinkPad P16s Gen 5 review",
+    "url": "https://www.notebookcheck.net/The-best-AMD-based-ThinkPad-laptop-of-2026-Lenovo-ThinkPad-P16s-Gen-5-review.1444069.0.html",
+    "watchlist": []
+  }
+]

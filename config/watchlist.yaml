@@ -1,0 +1,19 @@
+# Watchlist: Treffer werden auf der Seite hervorgehoben und lösen eine ntfy-Nachricht aus.
+# Jeder Eintrag:
+#   name:    Anzeigename
+#   match:   mindestens einer dieser Begriffe muss vorkommen (Groß/Klein egal)
+#   require: optional, alle diese Begriffe müssen zusätzlich vorkommen
+#   note:    optionale Notiz
+#
+# Einrückung mit zwei Leerzeichen, keine Tabs.
+watchlist:
+  - name: ThinkPad T14 Gen 6 AMD
+    match: ["T14 Gen 6", "T14 G6"]
+    require: ["AMD"]
+    note: Fingerprint und Linux-Test interessieren mich
+
+  - name: Framework Desktop
+    match: ["Framework Desktop"]
+
+  - name: Ryzen AI Max+ PRO Laptop
+    match: ["Ryzen AI Max+ PRO", "Ryzen AI Max PRO"]

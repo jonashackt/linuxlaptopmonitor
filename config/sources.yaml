@@ -1,0 +1,15 @@
+# Aktive Quellen. Mit `enabled: false` lässt sich eine Quelle abschalten.
+# type: feed = RSS/Atom-Feed
+sources:
+  - id: notebookcheck-all
+    type: feed
+    url: https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html
+    enabled: true
+
+  - id: notebookcheck-reviews
+    type: feed
+    url: https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html
+    enabled: true
+
+# Mindestabstand zwischen zwei Requests an denselben Host, in Sekunden
+min_request_interval_seconds: 2

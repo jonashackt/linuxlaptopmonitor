@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Notebookcheck.net: Test-Fixture</title>
+    <link>https://www.notebookcheck.net/</link>
+    <description>Handgeschriebene Fixture, orientiert an der Struktur des echten Feeds</description>
+    <item>
+      <title>Lenovo ThinkPad T14 Gen 6 AMD review: Linux-friendly business laptop with fingerprint reader</title>
+      <link>https://www.notebookcheck.net/fixture-thinkpad-t14-gen6.1001.0.html</link>
+      <description>&lt;p&gt;The &lt;b&gt;ThinkPad T14 Gen 6&lt;/b&gt; with AMD Ryzen runs Linux well and ships with a fingerprint sensor.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 14:45:00 +0100</pubDate>
+      <category>reviews</category>
+    </item>
+    <item>
+      <title>Framework Desktop gets new Ryzen AI Max+ configuration for local LLM use</title>
+      <link>https://www.notebookcheck.net/fixture-framework-desktop.1002.0.html</link>
+      <description>Framework Desktop with Strix Halo and 128 GB unified memory targets local AI workloads.</description>
+      <pubDate>Thu, 03 Dec 2026 12:10:00 +0100</pubDate>
+      <category>news</category>
+    </item>
+    <item>
+      <title>Samsung Galaxy S27 leak shows new camera layout</title>
+      <link>https://www.notebookcheck.net/fixture-galaxy-s27.1003.0.html</link>
+      <description>A new leak shows the camera layout of the upcoming smartphone.</description>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0100</pubDate>
+      <category>news</category>
+    </item>
+    <item>
+      <title>Test: Budget laptop with weak display</title>
+      <link>https://www.notebookcheck.net/fixture-budget-laptop.1004.0.html</link>
+      <description>A cheap laptop review without anything relevant to the monitor topics.</description>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0100</pubDate>
+      <category>reviews</category>
+    </item>
+  </channel>
+</rss>

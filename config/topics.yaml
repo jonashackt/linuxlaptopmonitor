@@ -1,0 +1,46 @@
+# Themen für das Scoring. Jedes Thema hat ein Gewicht und Muster (Regex, Groß/Klein egal).
+# Die Muster werden gegen Titel und Teaser geprüft. Der Score ist die Summe der Gewichte
+# aller getroffenen Themen. Meldungen ab `min_score` landen auf der Seite.
+min_score: 3
+
+topics:
+  - id: fingerprint
+    label: Fingerabdrucksensor
+    weight: 2
+    patterns: ["fingerprint", "fingerabdruck", "fprint"]
+
+  - id: linux
+    label: Linux
+    weight: 2
+    patterns: ["\\blinux\\b", "\\bubuntu\\b", "\\bfedora\\b", "\\bfwupd\\b", "\\blvfs\\b"]
+
+  - id: thinkpad
+    label: ThinkPad
+    weight: 2
+    patterns: ["thinkpad"]
+
+  - id: framework
+    label: Framework
+    weight: 3
+    patterns: ["framework (laptop|desktop|13|16|12)", "frame\\.work"]
+
+  - id: local-ai
+    label: Local AI
+    weight: 3
+    patterns:
+      - "ryzen ai max"
+      - "strix halo"
+      - "\\bnpu\\b"
+      - "local (llm|ai)"
+      - "\\bllama\\.cpp\\b|\\bollama\\b"
+      - "unified memory"
+
+  - id: vendors
+    label: Weitere Hersteller
+    weight: 1
+    patterns: ["elitebook", "zbook", "dell pro", "xps", "tuxedo", "slimbook", "system76"]
+
+  - id: review
+    label: Test
+    weight: 1
+    patterns: ["\\breview\\b", "\\btest\\b"]

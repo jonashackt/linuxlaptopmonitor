@@ -124,6 +124,7 @@ uv run pytest                 # Pipeline-Tests
 uv run ruff check . && uv run ruff format .
 uv run python -m pipeline validate  # config/*.yaml prüfen
 uv run python -m pipeline fetch     # Quellen abrufen, data/ aktualisieren (--no-notify für lokal)
+uv run python -m pipeline reclassify  # gespeicherte Items nach Änderung an topics.yaml neu bewerten
 cd site && npm install && npm run dev     # Frontend lokal
 cd site && npm run build                  # statischer Build
 ```

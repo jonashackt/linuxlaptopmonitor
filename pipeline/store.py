@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+from collections.abc import Callable
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
@@ -34,6 +35,22 @@ def write_json(path: Path, data) -> None:
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8"
     )
+
+
+def reclassify(data_dir: Path, rescore: Callable[[Item], Item], keep: Callable[[Item], bool]):
+    """Bewertet alle gespeicherten Items neu, auch im Archiv. Gibt (behalten, entfernt) zurück."""
+    kept = dropped = 0
+    paths = [data_dir / "items.json", *sorted((data_dir / "archive").glob("*.json"))]
+    for path in paths:
+        if not path.exists():
+            continue
+        before = _read_items(path)
+        after = [r for r in (rescore(i) for i in before) if keep(r)]
+        kept += len(after)
+        dropped += len(before) - len(after)
+        if after != before:
+            _write_items(path, after)
+    return kept, dropped
 
 
 def merge(data_dir: Path, fresh: list[Item], now: datetime | None = None) -> list[Item]:

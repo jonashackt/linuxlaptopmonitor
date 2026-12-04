@@ -9,12 +9,23 @@ from pipeline.config import ConfigError, load_config
 from pipeline.fetch import fetch_source, make_client
 from pipeline.filtering import classify, is_relevant
 from pipeline.notify import notify_watchlist_hits
-from pipeline.store import merge, read_json, write_json
+from pipeline.store import merge, read_json, reclassify, write_json
 
 
 def cmd_validate(args: argparse.Namespace) -> int:
     load_config(args.config_dir)
     print("Konfiguration ist gültig.")
+    return 0
+
+
+def cmd_reclassify(args: argparse.Namespace) -> int:
+    config = load_config(args.config_dir)
+    kept, dropped = reclassify(
+        args.data_dir,
+        rescore=lambda item: classify(item, config),
+        keep=lambda item: is_relevant(item, config),
+    )
+    print(f"{kept} Items behalten, {dropped} entfernt")
     return 0
 
 
@@ -74,6 +85,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("validate", help="Konfiguration prüfen").set_defaults(func=cmd_validate)
+    sub.add_parser(
+        "reclassify", help="Gespeicherte Items mit der aktuellen Konfiguration neu bewerten"
+    ).set_defaults(func=cmd_reclassify)
     fetch = sub.add_parser("fetch", help="Quellen abrufen und data/ aktualisieren")
     fetch.add_argument("--no-notify", action="store_true")
     fetch.set_defaults(func=cmd_fetch)

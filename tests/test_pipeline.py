@@ -3,11 +3,12 @@ from pathlib import Path
 
 import pytest
 
+from pipeline.cli import main
 from pipeline.config import ConfigError, load_config
 from pipeline.fetch import parse_feed
 from pipeline.filtering import classify, is_relevant
 from pipeline.models import Item, item_id
-from pipeline.store import merge
+from pipeline.store import _read_items, merge
 
 ROOT = Path(__file__).resolve().parent.parent
 FIXTURE = Path(__file__).parent / "fixtures" / "notebookcheck_sample.xml"
@@ -108,3 +109,16 @@ def test_yaml_syntax_error_reports_line(tmp_path):
     (tmp_path / "watchlist.yaml").write_text("watchlist:\n  - name: [unclosed\n")
     with pytest.raises(ConfigError, match=r"Zeile"):
         load_config(tmp_path)
+
+
+def test_reclassify_drops_items_that_no_longer_match(config, tmp_path):
+    stale = _item("New Raspberry Pi alternative offers a 9 TOPS NPU")
+    good = _item("Lenovo ThinkPad P16s Gen 5 review")
+    merge(tmp_path, [classify(stale, config), classify(good, config)], now=NOW)
+    assert len(_read_items(tmp_path / "items.json")) == 2
+
+    code = main(["--config-dir", str(ROOT / "config"), "--data-dir", str(tmp_path), "reclassify"])
+
+    assert code == 0
+    remaining = _read_items(tmp_path / "items.json")
+    assert [i.title for i in remaining] == [good.title]

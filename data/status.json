@@ -2,12 +2,12 @@
   "sources": {
     "notebookcheck-all": {
       "items": 500,
-      "last_ok": "2026-12-04T09:05:24+00:00",
+      "last_ok": "2026-12-04T09:08:57+00:00",
       "ok": true
     },
     "notebookcheck-reviews": {
       "items": 20,
-      "last_ok": "2026-12-04T09:05:24+00:00",
+      "last_ok": "2026-12-04T09:08:57+00:00",
       "ok": true
     }
   }

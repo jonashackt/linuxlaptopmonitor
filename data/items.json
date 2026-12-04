@@ -1,6 +1,37 @@
 [
   {
     "category": "news",
+    "first_seen": "2026-12-04T09:05:22.889508Z",
+    "id": "1c8479b1d16b95d7",
+    "published": "2026-12-04T01:01:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Among all the current ThinkPad laptops with AMD CPUs, this one model stands out: The Lenovo ThinkPad P16s Gen 5 AMD features the fast Gorgon Point Ryzen 9 HX CPUs and a second fan to back it up.",
+    "tags": [
+      "thinkpad"
+    ],
+    "title": "New Lenovo ThinkPad P16s G5 is the fastest 2026 ThinkPad laptop with Ryzen CPU",
+    "url": "https://www.notebookcheck.net/New-Lenovo-ThinkPad-P16s-G5-is-the-fastest-2026-ThinkPad-laptop-with-Ryzen-CPU.1467241.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-04T09:05:22.889508Z",
+    "id": "ee38dc877ce45acf",
+    "published": "2026-12-03T20:08:00+01:00",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "My previous article demonstrated that the Acer Swift Go 14 AI is capable of running a local chatbot. But how much does each part of the Intel Core Ultra 7 355 SoC actually contribute? I run local AI workloads on the CPU, NPU, and GPU and compare the results.",
+    "tags": [
+      "local-ai",
+      "npu"
+    ],
+    "title": "CPU vs. GPU vs. NPU in the Acer Swift Go 14 AI – Putting the SoC tiles head-to-head in local AI applications",
+    "url": "https://www.notebookcheck.net/CPU-vs-GPU-vs-NPU-in-the-Acer-Swift-Go-14-AI-Putting-the-SoC-tiles-head-to-head-in-local-AI-applications.1467122.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
     "first_seen": "2026-12-03T16:25:29.565129Z",
     "id": "1337f721173523e9",
     "published": "2026-12-03T13:10:00+01:00",
@@ -16,6 +47,21 @@
   },
   {
     "category": "news",
+    "first_seen": "2026-12-04T09:05:22.889508Z",
+    "id": "69ca38a74061fddb",
+    "published": "2026-12-02T14:47:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "The laptop market is still overall dominated by Intel, and AMD had a hard time challenging the established player. This task has not been made easier by the fact that PC manufacturers would often make the AMD version of products inferior. This was also the case with the Lenovo ThinkPad P16s, an entry level 16-inch workstation laptop, but Lenovo has finally remedied it.",
+    "tags": [
+      "thinkpad"
+    ],
+    "title": "No more second rate: AMD version of this ThinkPad laptop finally equals Intel",
+    "url": "https://www.notebookcheck.net/No-more-second-rate-AMD-version-of-this-ThinkPad-laptop-finally-equals-Intel.1465518.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
     "first_seen": "2026-12-03T16:25:29.565129Z",
     "id": "0a25fc7cd21ef98c",
     "published": "2026-12-02T11:20:00+01:00",
@@ -27,6 +73,21 @@
     ],
     "title": "Japanese brand launches up to dual RTX 5080 PCs with 10 GbE, Wi-Fi 7, and 1,200 W PSU",
     "url": "https://www.notebookcheck.net/Japanese-brand-launches-up-to-dual-RTX-5080-PCs-with-10-GbE-Wi-Fi-7-and-1-200-W-PSU.1465259.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-04T09:05:22.889508Z",
+    "id": "5682ba457646ff32",
+    "published": "2026-12-01T21:43:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Deal | The AMD version of the ThinkPad P14s, model 21X00004US, also features a Full-HD IPS panel with 500 nits of brightness and full sRGB colors. Despite the ongoing memory shortage, the 14-inch Lenovo laptop is now available for a pretty decent price.",
+    "tags": [
+      "thinkpad"
+    ],
+    "title": "Lenovo ThinkPad P14s Gen 7 AMD with 32GB RAM gets 48% price cut",
+    "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-P14s-Gen-7-AMD-with-32GB-RAM-gets-48-price-cut.1464579.0.html",
     "watchlist": []
   },
   {

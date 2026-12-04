@@ -21,6 +21,8 @@ def classify(item: Item, config: Config) -> Item:
     tags: list[str] = []
     score = 0
     for topic in config.topics.topics:
+        if any(re.search(p, text, re.IGNORECASE) for p in topic.exclude):
+            continue
         if any(re.search(p, text, re.IGNORECASE) for p in topic.patterns):
             tags.append(topic.id)
             score += topic.weight

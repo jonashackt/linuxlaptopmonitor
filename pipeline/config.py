@@ -33,8 +33,9 @@ class Topic(_Strict):
     label: str
     weight: int = Field(ge=0)
     patterns: list[str] = Field(min_length=1)
+    exclude: list[str] = Field(default_factory=list)
 
-    @field_validator("patterns")
+    @field_validator("patterns", "exclude")
     @classmethod
     def _valid_regex(cls, patterns: list[str]) -> list[str]:
         for p in patterns:

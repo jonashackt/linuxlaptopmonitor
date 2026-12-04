@@ -1,6 +1,7 @@
 # Themen für das Scoring. Jedes Thema hat ein Gewicht und Muster (Regex, Groß/Klein egal).
 # Die Muster werden gegen Titel und Teaser geprüft. Der Score ist die Summe der Gewichte
 # aller getroffenen Themen. Meldungen ab `min_score` landen auf der Seite.
+# Optional: `exclude` mit Mustern, bei denen das Thema nicht zählt, auch wenn ein Muster trifft.
 min_score: 3
 
 topics:
@@ -16,7 +17,7 @@ topics:
 
   - id: thinkpad
     label: ThinkPad
-    weight: 2
+    weight: 3
     patterns: ["thinkpad"]
 
   - id: framework
@@ -30,10 +31,17 @@ topics:
     patterns:
       - "ryzen ai max"
       - "strix halo"
-      - "\\bnpu\\b"
       - "local (llm|ai)"
       - "\\bllama\\.cpp\\b|\\bollama\\b"
-      - "unified memory"
+    exclude: ["raspberry pi", "single-board", "\\bsbc\\b"]
+
+  # NPU und Unified Memory kommen auch bei Einplatinenrechnern und Handys vor,
+  # deshalb nur schwaches Gewicht und mit Ausschlussmustern.
+  - id: npu
+    label: NPU
+    weight: 1
+    patterns: ["\\bnpu\\b", "unified memory"]
+    exclude: ["raspberry pi", "single-board", "\\bsbc\\b", "smartphone", "\\bphone\\b", "tablet"]
 
   - id: vendors
     label: Weitere Hersteller

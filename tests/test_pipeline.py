@@ -6,6 +6,7 @@ import pytest
 from pipeline.config import ConfigError, load_config
 from pipeline.fetch import parse_feed
 from pipeline.filtering import classify, is_relevant
+from pipeline.models import Item, item_id
 from pipeline.store import merge
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -45,6 +46,32 @@ def test_classification_and_relevance(items, config):
         "fixture-framework-desktop.1002.0.html",
     }
     assert "local-ai" in classified["fixture-framework-desktop.1002.0.html"].tags
+
+
+def _item(title: str, summary: str = "") -> Item:
+    url = f"https://example.com/{abs(hash(title))}"
+    return Item(
+        id=item_id(url),
+        source="t",
+        title=title,
+        url=url,
+        published=NOW,
+        summary=summary,
+        first_seen=NOW,
+    )
+
+
+def test_npu_alone_is_not_relevant_and_excluded_for_sbc(config):
+    sbc = classify(_item("New Raspberry Pi alternative offers a 9 TOPS NPU"), config)
+    assert "npu" not in sbc.tags
+    assert not is_relevant(sbc, config)
+
+    laptop_npu = classify(_item("Some laptop gets a 50 TOPS NPU"), config)
+    assert "npu" in laptop_npu.tags
+    assert not is_relevant(laptop_npu, config)
+
+    strong = classify(_item("Laptop with Ryzen AI Max+ PRO 395 and NPU"), config)
+    assert is_relevant(strong, config)
 
 
 def test_merge_deduplicates_and_returns_only_new(items, config, tmp_path):

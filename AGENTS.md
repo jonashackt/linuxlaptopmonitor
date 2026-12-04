@@ -28,7 +28,8 @@ GitHub Actions (Cron, täglich)
 - **Datenhaltung:** JSON-Dateien im Repo unter `data/` auf `main`, kein Datenbankserver. Der Pfad kommt aus der Konfiguration, damit `data/` später auf einen eigenen Branch ziehen kann. Items werden per URL und Inhalts-Hash dedupliziert. Alte Items wandern nach einem festgelegten Zeitraum in ein Jahresarchiv, damit Dateien klein bleiben.
 - **Bot-Commits:** Der Workflow committet `data/` als `monitor-bot`, nur wenn sich Dateien geändert haben (höchstens ein Commit pro Lauf), und macht vor dem Push einen Rebase, damit parallele Handy-Edits an `config/` nicht kollidieren.
 - **Filter:** erst deterministisch (Keywords und Regex aus `config/topics.yaml`), danach optional LLM-Klassifikation für Grenzfälle über die Claude API.
-- **Frontend:** Astro in `site/`, statisch gebaut. Filter und Suche laufen als kleine clientseitige Inseln. Als PWA auf dem Handy installierbar. Zusätzlich ein RSS-Feed.
+- **Frontend:** Astro in `site/`, statisch gebaut, Schrift Manrope (lokal eingebunden, kein Google-Fonts-Abruf). Die Liste wird beim Build aus `data/*.json` gerendert und funktioniert auch ohne JavaScript. Ein kleines Skript in `src/pages/index.astro` übernimmt Filter, Suche, "Heute/Gestern" und die "Neu"-Markierung. Zusätzlich ein RSS-Feed unter `rss.xml` und ein Web-Manifest.
+- **Design:** Gewählte Richtung ist "Posteingang": eine Zeile pro Meldung, chronologisch nach Tagen, links ein farbiges Kürzel-Quadrat (TP, FW, AI, PC). Standard ist das weiße Design, weil die verlinkten Seiten ebenfalls hell sind. Ein Schalter oben rechts wechselt auf dunkel und merkt sich die Wahl im `localStorage` (`lm-theme`). Das System-Farbschema wird bewusst nicht ausgewertet. Es gibt keinen Linux-Filter, da alle Geräte ohnehin für Linux ausgewählt sind.
 - **Zustand:** Gelesen/ungelesen liegt pro Gerät im `localStorage`. Alles, was geräteübergreifend gelten soll, steht als YAML im Repo.
 - **Trennung:** Die Pipeline schreibt nur Daten, das Frontend liest nur Daten. Keine Logik im Frontend, die die Pipeline kennen muss.
 
@@ -126,7 +127,8 @@ uv run python -m pipeline validate  # config/*.yaml prüfen
 uv run python -m pipeline fetch     # Quellen abrufen, data/ aktualisieren (--no-notify für lokal)
 uv run python -m pipeline reclassify  # gespeicherte Items nach Änderung an topics.yaml neu bewerten
 cd site && npm install && npm run dev     # Frontend lokal
-cd site && npm run build                  # statischer Build
+cd site && npx astro check                # Typ-Check
+cd site && npm run build                  # statischer Build nach site/dist
 ```
 
 ## Arbeitsweise
@@ -144,5 +146,6 @@ Entschieden (Standard, später änderbar):
 - Erster Schnitt: Notebookcheck-RSS, Watchlist, einfaches Astro-Frontend, weitere Quellen danach
 
 Noch offen:
+- Einmalig im GitHub-Repo: unter Settings, Pages die Quelle auf "GitHub Actions" stellen, sonst scheitert der Deploy-Job
 - Eigene ntfy-Instanz auf dem Homeserver statt `ntfy.sh`
 - Ob und wann die Claude API für Grenzfälle dazukommt

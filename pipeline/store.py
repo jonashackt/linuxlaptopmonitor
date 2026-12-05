@@ -38,7 +38,7 @@ def write_json(path: Path, data) -> None:
 
 
 def reclassify(data_dir: Path, rescore: Callable[[Item], Item], keep: Callable[[Item], bool]):
-    """Bewertet alle gespeicherten Items neu, auch im Archiv. Gibt (behalten, entfernt) zurück."""
+    """Re-evaluates all stored items, including the yearly archives. Returns (kept, dropped)."""
     kept = dropped = 0
     paths = [data_dir / "items.json", *sorted((data_dir / "archive").glob("*.json"))]
     for path in paths:
@@ -54,7 +54,7 @@ def reclassify(data_dir: Path, rescore: Callable[[Item], Item], keep: Callable[[
 
 
 def merge(data_dir: Path, fresh: list[Item], now: datetime | None = None) -> list[Item]:
-    """Fügt neue Items hinzu, verschiebt alte ins Jahresarchiv, gibt wirklich neue Items zurück."""
+    """Adds new items, moves old ones to the yearly archive and returns the really new items."""
     now = now or datetime.now(UTC)
     cutoff = now - timedelta(days=RECENT_DAYS)
     current = _read_items(data_dir / "items.json")

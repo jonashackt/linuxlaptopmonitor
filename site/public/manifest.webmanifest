@@ -1,6 +1,6 @@
 {
-  "name": "Laptop-Monitor",
-  "short_name": "Laptop-Monitor",
+  "name": "Monitor for Linux & Local AI Hardware",
+  "short_name": "Linux & AI Monitor",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",

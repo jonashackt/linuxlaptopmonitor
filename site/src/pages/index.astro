@@ -1,27 +1,20 @@
 ---
 import Base from '../layouts/Base.astro';
 import {
+  classesOf,
   dayKey,
   dayLabel,
-  displayTags,
-  kindOf,
+  labelsFor,
   loadItems,
+  loadSiteConfig,
   loadStatus,
   sourceLabel,
   stamp,
   timeLabel,
 } from '../lib/data';
 
-const FILTERS = [
-  ['all', 'Alle'],
-  ['thinkpad', 'ThinkPad'],
-  ['framework', 'Framework'],
-  ['local-ai', 'Local AI'],
-  ['fingerprint', 'Fingerabdruck'],
-  ['review', 'Tests'],
-] as const;
-
 const items = loadItems();
+const { classes, filters, types } = loadSiteConfig();
 const status = Object.entries(loadStatus());
 const failed = status.filter(([, s]) => !s.ok);
 const lastOk = status
@@ -30,15 +23,35 @@ const lastOk = status
   .sort()
   .at(-1);
 
-const groups: { key: string; label: string; items: typeof items }[] = [];
+const classById = Object.fromEntries(classes.map((c) => [c.id, c]));
+const typeById = Object.fromEntries(types.map((t) => [t.id, t]));
+
+// Chip groups in config order; the item types form the last group.
+const groupNames = [...new Set(filters.map((f) => f.group))];
+const chipGroups = [
+  ...groupNames.map((name) => ({
+    name,
+    chips: filters
+      .filter((f) => f.group === name)
+      .map((f) => ({ id: f.id, label: f.label, topics: f.topics.join(' '), kind: '' })),
+  })),
+  {
+    name: 'Type',
+    chips: types
+      .filter((t) => t.chip)
+      .map((t) => ({ id: `type:${t.id}`, label: t.label, topics: '', kind: t.id })),
+  },
+].filter((g) => g.chips.length > 0);
+
+const days: { key: string; label: string; items: typeof items }[] = [];
 for (const item of items) {
   const key = dayKey(item.published);
-  let group = groups.at(-1);
-  if (!group || group.key !== key) {
-    group = { key, label: dayLabel(item.published), items: [] };
-    groups.push(group);
+  let day = days.at(-1);
+  if (!day || day.key !== key) {
+    day = { key, label: dayLabel(item.published), items: [] };
+    days.push(day);
   }
-  group.items.push(item);
+  day.items.push(item);
 }
 ---
 
@@ -46,52 +59,84 @@ for (const item of items) {
   <div class="wrap">
     <div class="sticky">
       <div class="titlebar">
-        <h1>Laptop-Monitor</h1>
+        <h1>Monitor for Linux &amp; Local AI Hardware</h1>
         <div class="titlebar-end">
           <span
             class:list={['stand', { bad: failed.length > 0 }]}
-            title={status.map(([id, s]) => `${sourceLabel(id)}: ${s.ok ? 'ok' : 'Fehler'}`).join('\n')}
+            title={status.map(([id, s]) => `${sourceLabel(id)}: ${s.ok ? 'ok' : 'error'}`).join('\n')}
           >
             <i></i>
-            {failed.length ? `${failed.length} Quelle(n) mit Fehler` : 'Aktuell'}
+            {failed.length ? `${failed.length} source(s) failing` : 'Up to date'}
             {lastOk && ` · ${stamp(lastOk)}`}
           </span>
-          <button class="icon-btn" id="theme" type="button" aria-label="Dunkles Design einschalten">
-            <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <button class="icon-btn" id="theme" type="button" aria-label="Switch to dark theme">
+            <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4"></circle>
               <path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"></path>
             </svg>
-            <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.800A9 9 0 1 1 11.200 3a7 7 0 0 0 9.800 9.800z"></path>
             </svg>
           </button>
         </div>
       </div>
-      <div class="tools">
-        <input type="search" id="q" placeholder="Suchen" aria-label="Suchen" />
-        <div class="seg" id="seg" role="group" aria-label="Filter">
-          {FILTERS.map(([id, label], i) => (
-            <button type="button" data-filter={id} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>
-          ))}
-        </div>
+
+      <input type="search" id="q" placeholder="Search" aria-label="Search" />
+
+      <div class="tabs" id="tabs" role="tablist" aria-label="Device class">
+        <button class="tab" role="tab" type="button" data-class="all" aria-selected="true">All<small></small></button>
+        {classes.map((c) => (
+          <button class="tab" role="tab" type="button" data-class={c.id} aria-selected="false">{c.label}<small></small></button>
+        ))}
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="Filters">
+        {chipGroups.map((group, i) => (
+          <>
+            {i > 0 && <span class="sep" aria-hidden="true" />}
+            {group.chips.map((chip) => (
+              <button
+                class="chip"
+                type="button"
+                data-id={chip.id}
+                data-group={group.name}
+                data-topics={chip.topics}
+                data-kind={chip.kind}
+                aria-pressed="false"
+              >{chip.label}<small></small></button>
+            ))}
+          </>
+        ))}
       </div>
     </div>
 
     <main id="list">
-      {groups.map((group) => (
+      {days.map((day) => (
         <section class="group">
-          <div class="day" data-day={group.key}>{group.label}</div>
-          {group.items.map((item) => {
-            const tags = displayTags(item);
-            const { kind, abbr } = kindOf(item);
+          <div class="day" data-day={day.key}>{day.label}</div>
+          {day.items.map((item) => {
+            const itemClasses = classesOf(item);
+            const both = itemClasses.length > 1;
+            const first = itemClasses[0];
+            const tileKind = both ? 'both' : (first ?? 'none');
+            const typeLabel = item.kind && item.kind !== 'news' ? typeById[item.kind]?.label : undefined;
             return (
               <article
-                class:list={['row', `k-${kind}`, { watch: item.watchlist.length > 0 }]}
-                data-tags={tags.join(' ')}
+                class:list={['row', `k-${tileKind}`, { watch: item.watchlist.length > 0 }]}
+                data-classes={itemClasses.join(' ')}
+                data-tags={item.tags.join(' ')}
+                data-kind={item.kind ?? 'news'}
                 data-text={`${item.title} ${item.summary}`.toLowerCase()}
                 data-first-seen={item.first_seen}
               >
-                <div class="tile" aria-hidden="true">{abbr}</div>
+                {both ? (
+                  <div class="tile two" aria-hidden="true">
+                    <span>{classById[itemClasses[0]]?.short}</span>
+                    <span>{classById[itemClasses[1]]?.short}</span>
+                  </div>
+                ) : (
+                  <div class="tile" aria-hidden="true">{first ? classById[first]?.short : '·'}</div>
+                )}
                 <div class="body">
                   <div class="line1">
                     <h2>
@@ -102,8 +147,11 @@ for (const item of items) {
                   {item.summary && <p class="summary">{item.summary}</p>}
                   <div class="meta">
                     {item.watchlist.length > 0 && <span class="wl">★ Watchlist: {item.watchlist[0]}</span>}
-                    {tags.includes('fingerprint') && <span class="fp">Fingerabdruck</span>}
-                    {tags.includes('review') && <span>Test</span>}
+                    {itemClasses.length > 0 && (
+                      <span class="cls">{itemClasses.map((id) => classById[id]?.label ?? id).join(' + ')}</span>
+                    )}
+                    {labelsFor(item, filters).length > 0 && <span>{labelsFor(item, filters).join(' · ')}</span>}
+                    {typeLabel && <span>{typeLabel.replace(/s$/, '')}</span>}
                     <span>{sourceLabel(item.source)}</span>
                   </div>
                 </div>
@@ -116,8 +164,8 @@ for (const item of items) {
 
     <div class="empty" id="empty" hidden={items.length > 0}>
       {items.length === 0
-        ? 'Noch keine Meldungen. Der nächste Lauf der Pipeline füllt die Liste.'
-        : 'Keine Meldungen für diese Auswahl. Wähle „Alle“ oder ändere die Suche.'}
+        ? 'No items yet. The next pipeline run fills the list.'
+        : 'No items for this selection. Clear a filter or change the search.'}
     </div>
   </div>
 </Base>
@@ -128,32 +176,73 @@ for (const item of items) {
 
   const rows = [...document.querySelectorAll<HTMLElement>('.row')];
   const groups = [...document.querySelectorAll<HTMLElement>('.group')];
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('.tab')];
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
   const empty = document.getElementById('empty')!;
-  const seg = document.getElementById('seg')!;
   const search = document.getElementById('q') as HTMLInputElement;
-  let filter = 'all';
+
+  let cls = 'all';
   let query = '';
+  const selected = new Set<string>();
+
+  const words = (value: string | undefined) => (value ?? '').split(' ').filter(Boolean);
+  const inClass = (row: HTMLElement, id: string) => id === 'all' || words(row.dataset.classes).includes(id);
+  const inQuery = (row: HTMLElement) => !query || (row.dataset.text ?? '').includes(query);
+  const inChip = (row: HTMLElement, chip: HTMLElement) =>
+    chip.dataset.kind
+      ? row.dataset.kind === chip.dataset.kind
+      : words(chip.dataset.topics).some((topic) => words(row.dataset.tags).includes(topic));
+
+  // OR within a chip group, AND across groups.
+  function chipsMatch(row: HTMLElement): boolean {
+    const byGroup = new Map<string, HTMLElement[]>();
+    for (const chip of chips) {
+      if (!selected.has(chip.dataset.id!)) continue;
+      const g = chip.dataset.group!;
+      byGroup.set(g, [...(byGroup.get(g) ?? []), chip]);
+    }
+    return [...byGroup.values()].every((active) => active.some((chip) => inChip(row, chip)));
+  }
 
   function apply() {
     let visible = 0;
     for (const row of rows) {
-      const tags = (row.dataset.tags ?? '').split(' ');
-      const show =
-        (filter === 'all' || tags.includes(filter)) && (!query || (row.dataset.text ?? '').includes(query));
+      const show = inClass(row, cls) && inQuery(row) && chipsMatch(row);
       row.hidden = !show;
       if (show) visible++;
     }
-    for (const group of groups) {
-      group.hidden = !group.querySelector('.row:not([hidden])');
-    }
+    for (const group of groups) group.hidden = !group.querySelector('.row:not([hidden])');
     empty.hidden = visible > 0;
+
+    // Tabs count what the other filters leave; chips count what the class and search leave.
+    for (const tab of tabs) {
+      const id = tab.dataset.class!;
+      const n = rows.filter((r) => inClass(r, id) && inQuery(r) && chipsMatch(r)).length;
+      tab.querySelector('small')!.textContent = String(n);
+      tab.setAttribute('aria-selected', String(id === cls));
+    }
+    for (const chip of chips) {
+      const n = rows.filter((r) => inClass(r, cls) && inQuery(r) && inChip(r, chip)).length;
+      const on = selected.has(chip.dataset.id!);
+      chip.querySelector('small')!.textContent = String(n);
+      chip.disabled = n === 0 && !on;
+      chip.setAttribute('aria-pressed', String(on));
+    }
   }
 
-  seg.addEventListener('click', (e) => {
-    const button = (e.target as HTMLElement).closest<HTMLButtonElement>('button');
-    if (!button) return;
-    filter = button.dataset.filter ?? 'all';
-    for (const b of seg.querySelectorAll('button')) b.setAttribute('aria-pressed', String(b === button));
+  document.getElementById('tabs')!.addEventListener('click', (e) => {
+    const tab = (e.target as HTMLElement).closest<HTMLButtonElement>('.tab');
+    if (!tab) return;
+    cls = tab.dataset.class!;
+    apply();
+  });
+
+  document.getElementById('chips')!.addEventListener('click', (e) => {
+    const chip = (e.target as HTMLElement).closest<HTMLButtonElement>('.chip');
+    if (!chip || chip.disabled) return;
+    const id = chip.dataset.id!;
+    if (selected.has(id)) selected.delete(id);
+    else selected.add(id);
     apply();
   });
 
@@ -162,23 +251,23 @@ for (const item of items) {
     apply();
   });
 
-  // Heute/Gestern erst im Browser, damit die Seite nicht mit dem Build-Zeitpunkt veraltet.
+  // Today/Yesterday are resolved in the browser so the page does not go stale after the build.
   const today = dayKey(Date.now());
   const yesterday = dayKey(Date.now() - 864e5);
   for (const el of document.querySelectorAll<HTMLElement>('.day')) {
-    const rel = el.dataset.day === today ? 'Heute' : el.dataset.day === yesterday ? 'Gestern' : '';
+    const rel = el.dataset.day === today ? 'Today' : el.dataset.day === yesterday ? 'Yesterday' : '';
     if (rel) el.innerHTML = `<b>${rel}</b> · ${el.textContent}`;
   }
 
-  // "Neu" bezieht sich auf den letzten Besuch und bleibt beim Neuladen in derselben Sitzung erhalten.
-  let previous = Number(sessionStorage.getItem('lm-prev') ?? localStorage.getItem('lm-last') ?? 0);
+  // "New" refers to the previous visit and survives reloads within the same session.
+  const previous = Number(sessionStorage.getItem('lm-prev') ?? localStorage.getItem('lm-last') ?? 0);
   sessionStorage.setItem('lm-prev', String(previous));
   localStorage.setItem('lm-last', String(Date.now()));
   if (previous) {
     for (const row of rows) {
       if (Date.parse(row.dataset.firstSeen ?? '') > previous) {
         row.querySelector('h2')?.classList.add('unread');
-        row.querySelector('h2 a')?.setAttribute('title', 'Neu seit deinem letzten Besuch');
+        row.querySelector('h2 a')?.setAttribute('title', 'New since your last visit');
       }
     }
   }
@@ -186,7 +275,7 @@ for (const item of items) {
   const themeButton = document.getElementById('theme')!;
   function syncTheme() {
     const dark = document.documentElement.dataset.theme === 'dark';
-    themeButton.setAttribute('aria-label', dark ? 'Helles Design einschalten' : 'Dunkles Design einschalten');
+    themeButton.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#0f1218' : '#ffffff');
   }
   themeButton.addEventListener('click', () => {
@@ -198,5 +287,7 @@ for (const item of items) {
     } catch {}
     syncTheme();
   });
+
   syncTheme();
+  apply();
 </script>

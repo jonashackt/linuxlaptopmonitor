@@ -1,54 +1,306 @@
-# Themen für das Scoring. Jedes Thema hat ein Gewicht und Muster (Regex, Groß/Klein egal).
-# Die Muster werden gegen Titel und Teaser geprüft. Der Score ist die Summe der Gewichte
-# aller getroffenen Themen. Meldungen ab `min_score` landen auf der Seite.
-# Optional: `exclude` mit Mustern, bei denen das Thema nicht zählt, auch wenn ein Muster trifft.
+# Topics drive the relevance scoring.
+#
+# Every topic has a weight and regex patterns (case-insensitive) that are checked against
+# title, teaser and feed category. The score of an item is the sum of the weights of all
+# matching topics. Items at or above `min_score` are kept, but only if they also belong to
+# at least one device class (see below). A source can raise its own threshold in sources.yaml.
+#
+# Topic fields:
+#   weight   Positive topics are tagged and count as evidence. Weight 0 makes a tag-only topic
+#            (filters and display, no effect on score or classes). A negative weight turns the
+#            topic into a noise filter: it only lowers the score and is never tagged.
+#   classes  Device classes this topic is evidence for.
+#   tech     Marks a cross-cutting technology (chip, driver, inference stack). Technology topics
+#            are tagged and can be filtered, but they only decide the device classes of an item
+#            when it has no device evidence at all (see "Device classes" below).
+#   exclude  Patterns that switch the topic off for an item, even if a pattern matches.
+#
+# Filter chips on the site are defined separately in `filters` below, so that navigation does
+# not depend on how the scoring topics are cut.
+#
+# Use single quotes for regexes so that backslashes need no escaping.
 min_score: 3
+class_min_score: 1
+
+# Device classes. There are exactly two, and there is deliberately no catch-all class.
+#
+# An item gets the classes of its device evidence: topics that name classes and are not `tech`
+# (ThinkPad, Mini PCs, ...). A class is assigned when these weights reach `class_min_score`.
+# If there is no device evidence, the classes named by its `tech` topics apply instead, so a
+# technology article (ROCm, Strix Halo, ...) shows up under every class it is relevant for.
+# An item can belong to several classes but is listed only once in the combined feed.
+# The order is the priority: the first class is the primary one.
+classes:
+  - {id: laptop, label: Laptops, short: LT}
+  - {id: workstation, label: AI Workstations, short: WS}
+
+# Filter chips on the site. Each chip is the union of one or more topics (by id).
+# Within a group the selection is OR (Intel + AMD shows both), across groups it is AND.
+# Types (below) are shown as a last group. Laptop brands other than ThinkPad are found
+# through the search field; they stay tags and watchlist targets.
+filters:
+  - {id: thinkpad, label: ThinkPad, group: Laptop, topics: [thinkpad]}
+  - {id: intel, label: Intel, group: Processor, topics: [vendor-intel]}
+  - {id: amd, label: AMD, group: Processor, topics: [vendor-amd]}
+  - {id: nvidia, label: NVIDIA, group: Processor, topics: [vendor-nvidia]}
+  - id: local-ai
+    label: Local AI
+    group: Topic
+    topics: [local-ai, rocm, cuda, unified-memory, inference-perf, amd-halo, nvidia-gb10, multi-gpu]
+
+# Item types. The first type with a matching pattern wins, everything else is "news".
+types:
+  - id: benchmark
+    label: Benchmarks
+    chip: true
+    patterns: ['benchmark', 'tokens?\s*(per|/)\s*s(ec)?', 'tok/s', 'prompt processing', 'time to first token']
+  - id: review
+    label: Reviews
+    chip: true
+    patterns: ['\breview\b', '\btests?\b', 'hands-on', 'verdict']
+  - id: deal
+    label: Deals
+    chip: true
+    patterns: ['price cut', '\bdeals?\b', '\d+ ?% off', 'discount', 'slashed', 'price drop', 'on sale']
+  - id: leak
+    label: Leaks
+    chip: true
+    patterns: ['\bleaks?\b', '\bleaked\b', 'reportedly', 'rumou?rs?', 'spotted', 'allegedly']
 
 topics:
-  - id: fingerprint
-    label: Fingerabdrucksensor
+  # ---- Laptops -------------------------------------------------------------------------
+  - id: thinkpad
+    label: ThinkPad
+    weight: 3
+    classes: [laptop]
+    patterns: ['\bthinkpad']
+
+  - id: framework
+    label: Framework
     weight: 2
-    patterns: ["fingerprint", "fingerabdruck", "fprint"]
+    patterns: ['framework (laptop|desktop|1[236])\b', 'frame\.work']
+
+  - id: framework-laptop
+    label: Framework Laptop
+    weight: 2
+    classes: [laptop]
+    patterns: ['framework (laptop|1[236])\b']
+
+  - id: hp-business
+    label: HP ZBook / EliteBook
+    weight: 3
+    classes: [laptop]
+    patterns: ['elitebook', 'zbook', 'dragonfly']
+
+  - id: dell-pro
+    label: Dell Pro / Precision
+    weight: 2
+    classes: [laptop]
+    patterns: ['dell pro\b', 'dell precision', '\bxps\b', 'latitude']
+
+  - id: linux-laptop-vendors
+    label: Linux laptop vendors
+    weight: 2
+    classes: [laptop]
+    patterns: ['tuxedo', 'slimbook', 'system76', 'star ?labs', 'purism']
+
+  - id: fingerprint
+    label: Fingerprint reader
+    weight: 2
+    classes: [laptop]
+    patterns: ['fingerprint', 'fingerabdruck', 'fprint']
+
+  # Generic laptop news counts as laptop evidence, so interesting laptops from any vendor
+  # (Acer, Asus, ...) show up. Desktop-like wording switches it off.
+  - id: laptop-generic
+    label: Laptop
+    weight: 1
+    classes: [laptop]
+    patterns: ['\blaptops?\b', '\bnotebooks?\b', '\bultrabooks?\b']
+    exclude: ['mini[- ]?pc', '\bdesktop\b', '\bworkstation\b', '\bnas\b', '\bsbcs?\b']
 
   - id: linux
     label: Linux
     weight: 2
-    patterns: ["\\blinux\\b", "\\bubuntu\\b", "\\bfedora\\b", "\\bfwupd\\b", "\\blvfs\\b"]
+    patterns: ['\blinux\b', '\bubuntu\b', '\bfedora\b', '\bfwupd\b', '\blvfs\b']
 
-  - id: thinkpad
-    label: ThinkPad
-    weight: 3
-    patterns: ["thinkpad"]
+  # ---- AI workstations -----------------------------------------------------------------
+  - id: mini-pc
+    label: Mini PCs
+    weight: 2
+    classes: [workstation]
+    patterns: ['mini[- ]?pc', 'mini workstation', 'ai workstation', 'ai server', 'desktop workstation', 'home server', '(compact|mini|small form factor) desktop']
+    exclude: ['raspberry pi', 'single-board', '\bsbcs?\b']
 
-  - id: framework
-    label: Framework
+  - id: mini-pc-vendors
+    label: Mini PC vendors
+    weight: 2
+    classes: [workstation]
+    patterns: ['minisforum', 'gmktec', 'beelink', 'aoostar', 'geekom', 'supermicro']
+
+  - id: ai-desktops
+    label: AI desktops
     weight: 3
-    patterns: ["framework (laptop|desktop|13|16|12)", "frame\\.work"]
+    classes: [workstation]
+    patterns: ['\bms-s1\b', '\bevo-x\d', 'ascent gx10', 'thelio', 'dgx station', 'z2 mini', 'z2 g1a']
+
+  - id: thinkstation
+    label: ThinkStation
+    weight: 3
+    classes: [workstation]
+    patterns: ['thinkstation']
+
+  - id: framework-desktop
+    label: Framework Desktop
+    weight: 2
+    classes: [workstation]
+    patterns: ['framework desktop']
+
+  - id: multi-gpu
+    label: Multi-GPU
+    weight: 3
+    classes: [workstation]
+    patterns:
+      - 'multi[- ]?gpu'
+      - '\b[2-8]x ?(rtx|radeon|nvidia|amd|gb10|rx)\b'
+      - '(dual|triple|quad)[- ](rtx|gpu|radeon|rx)'
+      - 'rtx pro 6000'
+      - 'inference (cluster|server)'
+      - 'distributed inference'
+
+  # ---- Technologies (cross-cutting, `tech: true`) --------------------------------------
+  # They are tags and filters. They name the classes they matter for and only decide an
+  # item's classes when the item has no device evidence.
+  - id: amd-halo
+    label: AMD Halo
+    weight: 3
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['strix halo', 'gorgon halo', 'ryzen ai (pro )?max', 'max\+ (pro )?395']
+
+  # DGX Spark / GB10 is a product (a workstation), so it counts as device evidence.
+  - id: nvidia-gb10
+    label: NVIDIA GB10
+    weight: 3
+    classes: [workstation]
+    patterns: ['dgx spark', '\bgb10\b', 'rtx spark']
+
+  - id: nvidia-n1x
+    label: NVIDIA N1X
+    weight: 3
+    tech: true
+    classes: [laptop]
+    patterns: ['\bn1x\b']
+
+  - id: intel-ai
+    label: Intel Arc / Panther Lake
+    weight: 3
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['arc b3\d\d', 'panther lake', 'razor lake']
+
+  - id: unified-memory
+    label: Unified memory
+    weight: 2
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['unified memory', '\b(96|128|192|256|384|512) ?gb (of )?(unified|vram|lpddr5x?)', 'memory bandwidth']
 
   - id: local-ai
     label: Local AI
     weight: 3
+    tech: true
+    classes: [laptop, workstation]
     patterns:
-      - "ryzen ai max"
-      - "strix halo"
-      - "local (llm|ai)"
-      - "\\bllama\\.cpp\\b|\\bollama\\b"
-    exclude: ["raspberry pi", "single-board", "\\bsbc\\b"]
+      - 'local (llms?|ai)'
+      - '\bllama\.cpp\b'
+      - '\bollama\b'
+      - '\bvllm\b'
+      - '(run|running|runs) (large )?(llms?|language models?|models?) locally'
+      - 'on-device (llm|ai)'
+    exclude: ['raspberry pi', 'single-board', '\bsbcs?\b']
 
-  # NPU und Unified Memory kommen auch bei Einplatinenrechnern und Handys vor,
-  # deshalb nur schwaches Gewicht und mit Ausschlussmustern.
+  - id: rocm
+    label: ROCm
+    weight: 3
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['\brocm\b']
+
+  - id: cuda
+    label: CUDA
+    weight: 2
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['\bcuda\b']
+
+  - id: vulkan
+    label: Vulkan
+    weight: 1
+    tech: true
+    patterns: ['\bvulkan\b']
+
+  - id: inference-perf
+    label: Inference performance
+    weight: 2
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['tokens?\s*(per|/)\s*s(ec)?', 'tok/s', 'prompt processing', 'time to first token', 'llm (benchmark|inference)', 'inference benchmark']
+
+  - id: apple-reference
+    label: Apple (performance reference)
+    weight: 2
+    tech: true
+    classes: [laptop, workstation]
+    patterns: ['apple m\d\b', 'apple m\d (pro|max|ultra)', 'mac studio']
+
+  # NPUs also appear in single-board computers and phones, so only a weak signal.
   - id: npu
     label: NPU
     weight: 1
-    patterns: ["\\bnpu\\b", "unified memory"]
-    exclude: ["raspberry pi", "single-board", "\\bsbc\\b", "smartphone", "\\bphone\\b", "tablet"]
+    tech: true
+    patterns: ['\bnpu\b']
+    exclude: ['raspberry pi', 'single-board', '\bsbcs?\b', 'smartphone', '\bphone\b', 'tablet']
 
-  - id: vendors
-    label: Weitere Hersteller
-    weight: 1
-    patterns: ["elitebook", "zbook", "dell pro", "xps", "tuxedo", "slimbook", "system76"]
+  # ---- Processor vendors (tag-only, weight 0) -------------------------------------------
+  # Used by the Intel / AMD / NVIDIA filters. They never change score or classes.
+  - id: vendor-intel
+    label: Intel
+    weight: 0
+    patterns: ['\bintel\b', 'core ultra', 'panther lake', 'lunar lake', 'arc b3\d\d', '\bxeon\b']
 
-  - id: review
-    label: Test
-    weight: 1
-    patterns: ["\\breview\\b", "\\btest\\b"]
+  - id: vendor-amd
+    label: AMD
+    weight: 0
+    patterns: ['\bamd\b', '\bryzen\b', '\bradeon\b', 'strix', 'gorgon', '\bepyc\b']
+
+  - id: vendor-nvidia
+    label: NVIDIA
+    weight: 0
+    patterns: ['nvidia', 'geforce', '\brtx\b', '\bgb10\b', '\bdgx\b', '\bcuda\b']
+
+  # ---- Noise filters (negative weights, never tagged) ----------------------------------
+  - id: noise-phones
+    label: Phones and tablets
+    weight: -4
+    patterns: ['smartphones?', '\bgalaxy (s|z|a|tab) ?\d', '\biphone\b', '\bpixel \d', '\boneplus\b', '\bxiaomi\b', '\boppo\b', '\bphones?\b', '\btablets?\b', 'smartwatch']
+
+  - id: noise-gaming
+    label: Gaming and consoles
+    weight: -3
+    patterns: ['gaming (mini[- ]?)?(pc|desktop)s?', 'steam deck', 'steam machine', '\bps5\b', 'playstation', '\bxbox\b', 'nintendo', '\bfortnite\b', 'esports']
+
+  - id: noise-cloud-ai
+    label: Cloud AI
+    weight: -2
+    patterns: ['chatgpt', '\bopenai\b', '\bgemini\b', '\banthropic\b', '\bclaude\b', 'copilot', '\bgpt-?\d']
+
+  - id: noise-models
+    label: Model releases
+    weight: -1
+    patterns: ['\b(qwen|llama|deepseek|mistral|gemma|kimi|glm)[ -]?\d']
+
+  - id: noise-sbc
+    label: Single-board computers and NAS
+    weight: -3
+    patterns: ['raspberry pi', 'single-board', '\bsbcs?\b', 'jetson', '\bnas\b']

@@ -1,5 +1,7 @@
-# Aktive Quellen. Mit `enabled: false` lässt sich eine Quelle abschalten.
-# type: feed = RSS/Atom-Feed
+# Active sources. Set `enabled: false` to switch a source off.
+# type: feed = RSS/Atom feed
+# min_score: optional per-source relevance threshold (default: min_score in topics.yaml).
+#            Use a higher value for broad or noisy sources.
 sources:
   - id: notebookcheck-all
     type: feed
@@ -11,5 +13,10 @@ sources:
     url: https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html
     enabled: true
 
-# Mindestabstand zwischen zwei Requests an denselben Host, in Sekunden
+# Minimum delay between two requests to the same host, in seconds
 min_request_interval_seconds: 2
+
+# Push notifications: only items published within this many hours are announced,
+# and at most this many messages are sent per run (the rest goes into one summary).
+notify_max_age_hours: 48
+notify_max_per_run: 5

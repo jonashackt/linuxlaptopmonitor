@@ -4,7 +4,6 @@ import re
 import time
 from dataclasses import dataclass
 from datetime import UTC, datetime
-from email.utils import parsedate_to_datetime
 from html import unescape
 from urllib.parse import urlparse
 
@@ -43,15 +42,12 @@ def clean_text(html: str, limit: int = 400) -> str:
     return text if len(text) <= limit else text[: limit - 1].rstrip() + "…"
 
 
-def _published(entry: feedparser.FeedParserDict) -> datetime:
-    raw = entry.get("published") or entry.get("updated")
-    if raw:
-        try:
-            dt = parsedate_to_datetime(raw)
-            return dt if dt.tzinfo else dt.replace(tzinfo=UTC)
-        except (TypeError, ValueError):
-            pass
-    return datetime.now(UTC)
+def _published(entry: feedparser.FeedParserDict, fallback: datetime) -> datetime:
+    # feedparser normalizes RSS (RFC 822) and Atom (ISO 8601) dates to UTC struct_time.
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed")
+    if parsed:
+        return datetime(*parsed[:6], tzinfo=UTC)
+    return fallback
 
 
 def parse_feed(source_id: str, content: bytes | str, now: datetime) -> list[Item]:
@@ -62,16 +58,16 @@ def parse_feed(source_id: str, content: bytes | str, now: datetime) -> list[Item
         title = clean_text(entry.get("title", ""), limit=300)
         if not url or not title:
             continue
-        tags = entry.get("tags") or []
+        terms = [t["term"] for t in entry.get("tags") or [] if t.get("term")]
         items.append(
             Item(
                 id=item_id(url),
                 source=source_id,
                 title=title,
                 url=url,
-                published=_published(entry),
+                published=_published(entry, now),
                 summary=clean_text(entry.get("summary", "")),
-                category=tags[0]["term"] if tags else "",
+                category=", ".join(terms),
                 first_seen=now,
             )
         )

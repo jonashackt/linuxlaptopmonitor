@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ComputerBase fixture</title>
+  <id>https://www.computerbase.de/</id>
+  <updated>2026-12-05T10:00:00+01:00</updated>
+  <entry>
+    <title>Minisforum MS-S1 MAX: Mini-PC mit Gorgon Halo und 192 GB Unified Memory im Test</title>
+    <link href="https://www.computerbase.de/fixture/ms-s1-max/"/>
+    <id>https://www.computerbase.de/fixture/ms-s1-max/</id>
+    <published>2026-12-05T10:00:00+01:00</published>
+    <updated>2026-12-05T10:05:00+01:00</updated>
+    <category term="Prozessoren"/>
+    <summary type="html">&lt;img src="x.jpg"&gt;&lt;p&gt;Der Mini-PC kombiniert &lt;b&gt;Gorgon Halo&lt;/b&gt; mit 192 GB Unified Memory.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>Take-Two sperrt fast 14.000 Repos</title>
+    <link href="https://www.computerbase.de/fixture/take-two/"/>
+    <id>https://www.computerbase.de/fixture/take-two/</id>
+    <published>2026-12-04T22:15:00Z</published>
+    <category term="Gaming"/>
+    <summary type="html">Gaming news without any relevance.</summary>
+  </entry>
+</feed>

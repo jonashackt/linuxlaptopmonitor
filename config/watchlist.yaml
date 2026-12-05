@@ -1,19 +1,42 @@
-# Watchlist: Treffer werden auf der Seite hervorgehoben und lösen eine ntfy-Nachricht aus.
-# Jeder Eintrag:
-#   name:    Anzeigename
-#   match:   mindestens einer dieser Begriffe muss vorkommen (Groß/Klein egal)
-#   require: optional, alle diese Begriffe müssen zusätzlich vorkommen
-#   note:    optionale Notiz
+# Watchlist: hits are highlighted on the site and trigger a push notification.
 #
-# Einrückung mit zwei Leerzeichen, keine Tabs.
+# Each entry:
+#   name:    display name
+#   match:   at least one of these terms must appear (case-insensitive substring)
+#   require: optional, all of these terms must appear as well
+#   exclude: optional, none of these terms may appear
+#   class:   optional, the item needs device evidence for this class (laptop, workstation).
+#            Use it so that a laptop entry does not fire for desktop news. Do not use it for
+#            pure technology entries (chips), because those carry no device evidence.
+#   note:    optional note
+#
+# Indent with two spaces, no tabs.
 watchlist:
   - name: ThinkPad T14 Gen 6 AMD
     match: ["T14 Gen 6", "T14 G6"]
     require: ["AMD"]
-    note: Fingerprint und Linux-Test interessieren mich
+    class: laptop
+    note: Interested in fingerprint reader and Linux reviews
+
+  - name: Ryzen AI Max+ PRO laptop
+    match: ["Ryzen AI Max+ PRO", "Ryzen AI Max PRO"]
+    class: laptop
+    exclude: ["mini pc", "desktop", "workstation"]
+
+  - name: HP ZBook Ultra G1a
+    match: ["ZBook Ultra"]
+    class: laptop
 
   - name: Framework Desktop
     match: ["Framework Desktop"]
+    class: workstation
 
-  - name: Ryzen AI Max+ PRO Laptop
-    match: ["Ryzen AI Max+ PRO", "Ryzen AI Max PRO"]
+  - name: Minisforum MS-S1 MAX
+    match: ["MS-S1"]
+    class: workstation
+
+  - name: NVIDIA DGX Spark / GB10
+    match: ["DGX Spark", "GB10"]
+
+  - name: AMD Gorgon Halo
+    match: ["Gorgon Halo"]

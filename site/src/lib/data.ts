@@ -1,9 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import yaml from 'js-yaml';
+import { load } from 'js-yaml';
 
-// Beim Build ist das Arbeitsverzeichnis site/, die Daten liegen im Repo-Root.
+// During the build the working directory is site/, the data lives in the repo root.
+// MONITOR_DATA_DIR lets a local preview use a different data directory.
 const repoRoot = path.resolve(process.cwd(), '..');
+const dataDir = process.env.MONITOR_DATA_DIR ?? path.join(repoRoot, 'data');
 
 export interface Item {
   id: string;
@@ -15,6 +17,9 @@ export interface Item {
   category: string;
   tags: string[];
   score: number;
+  // Items stored before the class model have neither field until the next pipeline run.
+  classes?: string[];
+  kind?: string;
   watchlist: string[];
   first_seen: string;
 }
@@ -26,8 +31,33 @@ export interface SourceStatus {
   last_ok?: string;
 }
 
+export interface DeviceClass {
+  id: string;
+  label: string;
+  short: string;
+}
+
+export interface FilterDef {
+  id: string;
+  label: string;
+  group: string;
+  topics: string[];
+}
+
+export interface ItemType {
+  id: string;
+  label: string;
+  chip?: boolean;
+}
+
+export interface SiteConfig {
+  classes: DeviceClass[];
+  filters: FilterDef[];
+  types: ItemType[];
+}
+
 function readJson<T>(file: string, fallback: T): T {
-  const p = path.join(repoRoot, 'data', file);
+  const p = path.join(dataDir, file);
   return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, 'utf-8')) as T) : fallback;
 }
 
@@ -42,37 +72,32 @@ export function loadStatus(): Record<string, SourceStatus> {
     .sources;
 }
 
-export function loadTopicLabels(): Record<string, string> {
+export function loadSiteConfig(): SiteConfig {
   const raw = fs.readFileSync(path.join(repoRoot, 'config', 'topics.yaml'), 'utf-8');
-  const cfg = yaml.load(raw) as { topics: { id: string; label: string }[] };
-  return Object.fromEntries(cfg.topics.map((t) => [t.id, t.label]));
+  const cfg = load(raw) as Partial<SiteConfig>;
+  return { classes: cfg.classes ?? [], filters: cfg.filters ?? [], types: cfg.types ?? [] };
 }
 
-// Die NPU zählt für die Anzeige zu Local AI.
-export function displayTags(item: Item): string[] {
-  const tags = new Set(item.tags);
-  if (tags.has('npu')) tags.add('local-ai');
-  return [...tags];
+export function classesOf(item: Item): string[] {
+  return item.classes ?? [];
 }
 
-export type Kind = 'tp' | 'fw' | 'ai' | 'pc';
-
-export function kindOf(item: Item): { kind: Kind; abbr: string } {
-  const tags = displayTags(item);
-  if (tags.includes('thinkpad')) return { kind: 'tp', abbr: 'TP' };
-  if (tags.includes('framework')) return { kind: 'fw', abbr: 'FW' };
-  if (tags.includes('local-ai')) return { kind: 'ai', abbr: 'AI' };
-  return { kind: 'pc', abbr: 'PC' };
+// Filter chips (not technology topics) that describe an item, shown in its meta line.
+export function labelsFor(item: Item, filters: FilterDef[]): string[] {
+  return filters
+    .filter((f) => f.group !== 'Topic' && f.topics.some((t) => item.tags.includes(t)))
+    .map((f) => f.label);
 }
 
 const TZ = 'Europe/Berlin';
+const LOCALE = 'en-GB';
 
 export function dayKey(iso: string): string {
   return new Intl.DateTimeFormat('sv-SE', { timeZone: TZ }).format(new Date(iso));
 }
 
 export function dayLabel(iso: string): string {
-  return new Intl.DateTimeFormat('de-DE', {
+  return new Intl.DateTimeFormat(LOCALE, {
     timeZone: TZ,
     weekday: 'long',
     day: 'numeric',
@@ -81,7 +106,7 @@ export function dayLabel(iso: string): string {
 }
 
 export function timeLabel(iso: string): string {
-  return new Intl.DateTimeFormat('de-DE', {
+  return new Intl.DateTimeFormat(LOCALE, {
     timeZone: TZ,
     hour: '2-digit',
     minute: '2-digit',
@@ -89,10 +114,10 @@ export function timeLabel(iso: string): string {
 }
 
 export function stamp(iso: string): string {
-  return new Intl.DateTimeFormat('de-DE', {
+  return new Intl.DateTimeFormat(LOCALE, {
     timeZone: TZ,
     day: 'numeric',
-    month: 'numeric',
+    month: 'short',
     hour: '2-digit',
     minute: '2-digit',
   }).format(new Date(iso));

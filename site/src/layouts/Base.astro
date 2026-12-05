@@ -6,21 +6,22 @@ interface Props {
   title?: string;
 }
 
-const { title = 'Laptop-Monitor' } = Astro.props;
+const NAME = 'Monitor for Linux & Local AI Hardware';
+const { title = NAME } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
-    <meta name="description" content="Neuigkeiten zu ThinkPads mit Fingerabdrucksensor, Framework-Laptops und Local-AI-Hardware für Linux." />
+    <meta name="description" content="News about Linux laptops (ThinkPad, Framework and more) and local AI workstations, collected from hardware sites." />
     <meta name="theme-color" content="#ffffff" />
     <link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
     <link rel="manifest" href={`${base}manifest.webmanifest`} />
-    <link rel="alternate" type="application/rss+xml" title="Laptop-Monitor" href={`${base}rss.xml`} />
+    <link rel="alternate" type="application/rss+xml" title={NAME} href={`${base}rss.xml`} />
     <script is:inline>
       try {
         if (localStorage.getItem('lm-theme') === 'dark') {

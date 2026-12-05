@@ -16,6 +16,8 @@ class Item(BaseModel):
     category: str = ""
     tags: list[str] = Field(default_factory=list)
     score: int = 0
+    classes: list[str] = Field(default_factory=list)
+    kind: str = "news"
     watchlist: list[str] = Field(default_factory=list)
     first_seen: datetime
 

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ServeTheHome fixture</title>
+    <link>https://www.servethehome.com/</link>
+    <description>fixture</description>
+    <item>
+      <title>GMKtec EVO-X5 Pro Review 192GB AMD Gorgon Halo Arrives with 10GbE</title>
+      <link>https://www.servethehome.com/fixture-evo-x5-pro/</link>
+      <pubDate>Thu, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Workstation</category>
+      <category>AMD</category>
+      <description>Review of a Strix Halo successor mini PC for local AI.</description>
+    </item>
+    <item>
+      <title>Kioxia XD8 E1.S 1.92TB SSD Review</title>
+      <link>https://www.servethehome.com/fixture-kioxia-xd8/</link>
+      <pubDate>Wed, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <category>Storage</category>
+      <description>An enterprise SSD review.</description>
+    </item>
+  </channel>
+</rss>

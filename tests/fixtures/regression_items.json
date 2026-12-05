@@ -1,0 +1,37 @@
+[
+  {
+    "title": "New Lenovo ThinkPad P16s G5 is the fastest 2026 ThinkPad laptop with Ryzen CPU",
+    "summary": "Among all the current ThinkPad laptops with AMD CPUs, this one model stands out: The Lenovo ThinkPad P16s Gen 5 AMD features the fast Gorgon Point Ryzen 9 HX CPUs and a second fan to back it up.",
+    "source": "notebookcheck-all"
+  },
+  {
+    "title": "CPU vs. GPU vs. NPU in the Acer Swift Go 14 AI – Putting the SoC tiles head-to-head in local AI applications",
+    "summary": "My previous article demonstrated that the Acer Swift Go 14 AI is capable of running a local chatbot. But how much does each part of the Intel Core Ultra 7 355 SoC actually contribute? I run local AI workloads on the CPU, NPU, and GPU and compare the results.",
+    "source": "notebookcheck-all"
+  },
+  {
+    "title": "No more second rate: AMD version of this ThinkPad laptop finally equals Intel",
+    "summary": "The laptop market is still overall dominated by Intel, and AMD had a hard time challenging the established player. This task has not been made easier by the fact that PC manufacturers would often make the AMD version of products inferior. This was also the case with the Lenovo ThinkPad P16s, an entry level 16-inch workstation laptop, but Lenovo has finally remedied it.",
+    "source": "notebookcheck-all"
+  },
+  {
+    "title": "Japanese brand launches up to dual RTX 5080 PCs with 10 GbE, Wi-Fi 7, and 1,200 W PSU",
+    "summary": "Unitcom's iiyama PC Solution workstations pair a Ryzen 7 7700 with two Nvidia GPUs, from dual RTX 3060 to dual RTX 5080, for local AI and rendering work. All use a 1,200 W Platinum PSU and X870 board. Pricing starts from ¥599,800 (~$3,825) in Japan.",
+    "source": "notebookcheck-all"
+  },
+  {
+    "title": "Lenovo ThinkPad P14s Gen 7 AMD with 32GB RAM gets 48% price cut",
+    "summary": "Deal | The AMD version of the ThinkPad P14s, model 21X00004US, also features a Full-HD IPS panel with 500 nits of brightness and full sRGB colors. Despite the ongoing memory shortage, the 14-inch Lenovo laptop is now available for a pretty decent price.",
+    "source": "notebookcheck-all"
+  },
+  {
+    "title": "Intel Razor Lake-AX iGPU reportedly 156% faster vs Arc B390, matches RTX 5070 Ti laptop GPU",
+    "summary": "Intel Razor Lake-AX processors reportedly compete directly with the AMD Ryzen AI Max \"Halo\" APUs, which feature large iGPUs. Intel Razor Lake-AX reportedly delivers 700 TOPS of AI compute, suggesting a powerful Xe3P iGPU. Leaker Haze2K1 has claimed a superb graphics performance figure for Intel Razor Lake-AX.",
+    "source": "notebookcheck-all"
+  },
+  {
+    "title": "The best AMD-based ThinkPad laptop of 2026: Lenovo ThinkPad P16s Gen 5 review",
+    "summary": "Boss transformation. | Update: Additional battery testing | If one bought a ThinkPad P16s in the past, it was always a bit underpowered for a mobile workstation. With the new Lenovo ThinkPad P16s Gen 5 AMD, this is no longer the case, as this 16-inch ThinkPad reveals in our extensive review why it is the best AMD-based ThinkPad laptop of 2026.",
+    "source": "notebookcheck-reviews"
+  }
+]

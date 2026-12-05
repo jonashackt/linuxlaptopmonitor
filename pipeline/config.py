@@ -34,6 +34,7 @@ def _check_regexes(patterns: list[str]) -> list[str]:
 
 class Source(_Strict):
     id: str
+    name: str = ""
     type: Literal["feed"] = "feed"
     url: str
     enabled: bool = True

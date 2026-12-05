@@ -7,14 +7,16 @@ import {
   labelsFor,
   loadItems,
   loadSiteConfig,
+  loadSourceNames,
   loadStatus,
-  sourceLabel,
   stamp,
   timeLabel,
 } from '../lib/data';
 
 const items = loadItems();
 const { classes, filters, types } = loadSiteConfig();
+const sourceNames = loadSourceNames();
+const sourceLabel = (id: string) => sourceNames[id] ?? id;
 const status = Object.entries(loadStatus());
 const failed = status.filter(([, s]) => !s.ok);
 const lastOk = status

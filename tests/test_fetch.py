@@ -19,7 +19,8 @@ def test_rss_fields_and_html_cleanup():
 
 def test_atom_dates_are_parsed_not_replaced_by_now():
     items = parse_feed("computerbase", (FIXTURES / "computerbase_sample.atom").read_bytes(), NOW)
-    assert [i.published for i in items] == [
+    # ISO 8601 with a UTC offset: 10:00+01:00 is 09:00 UTC, "Z" stays as it is.
+    assert [i.published for i in items[:2]] == [
         datetime(2026, 12, 5, 9, 0, tzinfo=UTC),
         datetime(2026, 12, 4, 22, 15, tzinfo=UTC),
     ]

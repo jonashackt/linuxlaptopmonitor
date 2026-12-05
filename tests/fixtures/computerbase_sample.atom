@@ -20,4 +20,20 @@
     <category term="Gaming"/>
     <summary type="html">Gaming news without any relevance.</summary>
   </entry>
+  <entry>
+    <title>Lokale KI: Neuer Mini-PC mit Ryzen AI Max+ 395 und 128 GB Unified Memory</title>
+    <link href="https://www.computerbase.de/fixture/lokale-ki-mini-pc/"/>
+    <id>https://www.computerbase.de/fixture/lokale-ki-mini-pc/</id>
+    <published>2026-12-03T08:00:00+01:00</published>
+    <category term="PC-Systeme"/>
+    <summary type="html">Ein kompakter Rechner für lokale KI-Modelle.</summary>
+  </entry>
+  <entry>
+    <title>Nova Lake: Intels 52-Kern-Flaggschiff soll 4990X BFC heißen</title>
+    <link href="https://www.computerbase.de/fixture/nova-lake/"/>
+    <id>https://www.computerbase.de/fixture/nova-lake/</id>
+    <published>2026-12-04T10:00:00+01:00</published>
+    <category term="Prozessoren"/>
+    <summary type="html">Ein Desktop-Prozessor für Gamer.</summary>
+  </entry>
 </feed>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Phoronix fixture</title>
+    <link>https://www.phoronix.com/</link>
+    <description>fixture</description>
+    <item>
+      <title>TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads</title>
+      <link>https://www.phoronix.com/news/fixture-lenovo-tlmi</link>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Lenovo is preparing a new Linux driver for upcoming ThinkPad laptops.</description>
+    </item>
+    <item>
+      <title>Revisiting AMD Ryzen AI Max+ Strix Halo With The HP ZBook Ultra G1a</title>
+      <link>https://www.phoronix.com/review/fixture-zbook-ultra</link>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Benchmarks of the HP ZBook Ultra G1a laptop on Linux at the end of 2026.</description>
+    </item>
+    <item>
+      <title>NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities</title>
+      <link>https://www.phoronix.com/news/fixture-nvidia-driver</link>
+      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+      <description>A new driver beta for Linux gamers.</description>
+    </item>
+    <item>
+      <title>Alpine Linux 3.25 Released With Linux 7.3 Kernel</title>
+      <link>https://www.phoronix.com/news/fixture-alpine</link>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+      <description>A distribution release.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Framework Blog fixture</title>
+    <link>https://frame.work/blog</link>
+    <description>fixture</description>
+    <item>
+      <title>192GB Framework Desktop open for pre-order</title>
+      <link>https://frame.work/blog/fixture-192gb-framework-desktop</link>
+      <pubDate>Tue, 30 Sep 2026 15:00:00 GMT</pubDate>
+      <description>The Framework Desktop with AMD Ryzen AI Max+ 395 now offers 192GB of unified memory for local AI.</description>
+    </item>
+    <item>
+      <title>Framework Laptop 12, now with Core Series 3</title>
+      <link>https://frame.work/blog/fixture-framework-laptop-12</link>
+      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
+      <description>The Framework Laptop 12 gets a new mainboard option.</description>
+    </item>
+    <item>
+      <title>Pre-orders open for Framework Wireless Touchpad Keyboard</title>
+      <link>https://frame.work/blog/fixture-touchpad-keyboard</link>
+      <pubDate>Mon, 17 Nov 2026 15:00:00 GMT</pubDate>
+      <description>A new accessory for your desk.</description>
+    </item>
+  </channel>
+</rss>

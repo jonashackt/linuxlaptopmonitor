@@ -104,3 +104,10 @@ def test_filters_reference_existing_topics_and_have_groups():
 def test_weight_zero_topics_are_allowed():
     config = load_config(ROOT / "config")
     assert any(t.weight == 0 for t in config.topics.topics)
+
+
+def test_sources_have_display_names():
+    config = load_config(ROOT / "config")
+    assert all(s.name for s in config.sources.sources)
+    names = {s.id: s.name for s in config.sources.sources}
+    assert names["framework-blog"] == "Framework Blog"

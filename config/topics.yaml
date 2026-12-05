@@ -18,7 +18,8 @@
 # Filter chips on the site are defined separately in `filters` below, so that navigation does
 # not depend on how the scoring topics are cut.
 #
-# Use single quotes for regexes so that backslashes need no escaping.
+# Use single quotes for regexes so that backslashes need no escaping. Patterns may contain
+# German terms for German sources (ComputerBase): they are data, not project language.
 min_score: 3
 class_min_score: 1
 
@@ -57,15 +58,15 @@ types:
   - id: review
     label: Reviews
     chip: true
-    patterns: ['\breview\b', '\btests?\b', 'hands-on', 'verdict']
+    patterns: ['\breview\b', '\btests?\b', 'hands-on', 'verdict', 'im test', 'testbericht']
   - id: deal
     label: Deals
     chip: true
-    patterns: ['price cut', '\bdeals?\b', '\d+ ?% off', 'discount', 'slashed', 'price drop', 'on sale']
+    patterns: ['price cut', '\bdeals?\b', '\d+ ?% off', 'discount', 'slashed', 'price drop', 'on sale', 'angebot', 'rabatt', 'schnäppchen', 'preissenkung']
   - id: leak
     label: Leaks
     chip: true
-    patterns: ['\bleaks?\b', '\bleaked\b', 'reportedly', 'rumou?rs?', 'spotted', 'allegedly']
+    patterns: ['\bleaks?\b', '\bleaked\b', 'reportedly', 'rumou?rs?', 'spotted', 'allegedly', 'gerücht', 'angeblich', 'durchgesickert']
 
 topics:
   # ---- Laptops -------------------------------------------------------------------------
@@ -204,7 +205,7 @@ topics:
     weight: 2
     tech: true
     classes: [laptop, workstation]
-    patterns: ['unified memory', '\b(96|128|192|256|384|512) ?gb (of )?(unified|vram|lpddr5x?)', 'memory bandwidth']
+    patterns: ['unified memory', 'gemeinsamer speicher', '\b(96|128|192|256|384|512) ?gb (of )?(unified|vram|lpddr5x?)', 'memory bandwidth', 'speicherbandbreite']
 
   - id: local-ai
     label: Local AI
@@ -213,6 +214,7 @@ topics:
     classes: [laptop, workstation]
     patterns:
       - 'local (llms?|ai)'
+      - 'lokale[nrms]? (ki|llms?|sprachmodelle?)'
       - '\bllama\.cpp\b'
       - '\bollama\b'
       - '\bvllm\b'
@@ -283,7 +285,7 @@ topics:
   - id: noise-phones
     label: Phones and tablets
     weight: -4
-    patterns: ['smartphones?', '\bgalaxy (s|z|a|tab) ?\d', '\biphone\b', '\bpixel \d', '\boneplus\b', '\bxiaomi\b', '\boppo\b', '\bphones?\b', '\btablets?\b', 'smartwatch']
+    patterns: ['smartphones?', '\bgalaxy (s|z|a|tab) ?\d', '\biphone\b', '\bpixel \d', '\boneplus\b', '\bxiaomi\b', '\boppo\b', '\bphones?\b', '\bhandys?\b', '\btablets?\b', 'smartwatch']
 
   - id: noise-gaming
     label: Gaming and consoles

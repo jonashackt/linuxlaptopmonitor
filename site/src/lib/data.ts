@@ -123,6 +123,8 @@ export function stamp(iso: string): string {
   }).format(new Date(iso));
 }
 
-export function sourceLabel(id: string): string {
-  return id.replace(/^notebookcheck-/, 'Notebookcheck ');
+export function loadSourceNames(): Record<string, string> {
+  const raw = fs.readFileSync(path.join(repoRoot, 'config', 'sources.yaml'), 'utf-8');
+  const cfg = load(raw) as { sources?: { id: string; name?: string }[] };
+  return Object.fromEntries((cfg.sources ?? []).map((s) => [s.id, s.name || s.id]));
 }

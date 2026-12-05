@@ -1,17 +1,50 @@
 # Active sources. Set `enabled: false` to switch a source off.
 # type: feed = RSS/Atom feed
+# name: display name shown on the site (default: the id)
 # min_score: optional per-source relevance threshold (default: min_score in topics.yaml).
 #            Use a higher value for broad or noisy sources.
 sources:
   - id: notebookcheck-all
+    name: Notebookcheck
     type: feed
     url: https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html
     enabled: true
 
   - id: notebookcheck-reviews
+    name: Notebookcheck
     type: feed
     url: https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html
     enabled: true
+
+  # The manufacturer's own blog, low volume.
+  - id: framework-blog
+    name: Framework Blog
+    type: feed
+    url: https://frame.work/de/de/blog.rss
+    enabled: true
+
+  # Linux drivers and kernel news, about 12 items per day.
+  - id: phoronix
+    name: Phoronix
+    type: feed
+    url: https://www.phoronix.com/rss.php
+    enabled: true
+
+  # Mini PC and AI workstation reviews between a lot of enterprise server news.
+  - id: servethehome
+    name: ServeTheHome
+    type: feed
+    url: https://www.servethehome.com/feed/
+    enabled: true
+    min_score: 4
+
+  # German, Atom, mostly gaming and PC components. Few hits, so the bar is higher.
+  - id: computerbase
+    name: ComputerBase
+    type: feed
+    url: https://www.computerbase.de/rss/news.xml
+    enabled: true
+    min_score: 4
 
 # Minimum delay between two requests to the same host, in seconds
 min_request_interval_seconds: 2

@@ -70,7 +70,7 @@ Entries with `name`, `match` (any term), optional `require` (all terms), `exclud
 
 ### `sources.yaml`
 
-Sources with `id`, `type` (feed), `url`, `enabled` and optional `min_score` (raise it for broad or noisy sources). Also `min_request_interval_seconds`, `notify_max_age_hours` and `notify_max_per_run`.
+Sources with `id`, optional `name` (display name on the site), `type` (feed), `url`, `enabled` and optional `min_score` (raise it for broad or noisy sources). Also `min_request_interval_seconds`, `notify_max_age_hours` and `notify_max_per_run`.
 
 ## Notifications
 
@@ -87,24 +87,26 @@ Prefer RSS/Atom and official APIs over HTML scraping.
 
 ### Integrated
 
-| Source | Feed |
-|---|---|
-| Notebookcheck, all articles | `https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html` |
-| Notebookcheck, reviews | `https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html` |
+| Source | Feed | Notes (checked 2026-12-05) |
+|---|---|---|
+| Notebookcheck, all articles | `https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html` | about 7 days, no ETag, `robots.txt` only blocks `/nbcbattery/` and `/cdn-cgi/` |
+| Notebookcheck, reviews | `https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html` | only 20 items |
+| Framework blog | `https://frame.work/de/de/blog.rss` | about one post per month, 6 of 8 posts relevant, ETag supported |
+| Phoronix | `https://www.phoronix.com/rss.php` | about 32 items in 3 days, 4 relevant, Last-Modified only. `robots.txt` blocks `/xml/` and some AI crawlers, the feed path is allowed |
+| ServeTheHome | `https://www.servethehome.com/feed/` | only 6 items in about 5 days, 2 relevant, `min_score` 4. No `robots.txt` (404) |
+| ComputerBase | `https://www.computerbase.de/rss/news.xml` | Atom, German, 50 items in 4 days, `min_score` 4. `robots.txt` blocks named SEO and AI bots, not `/rss/` |
 
-Notebookcheck's `robots.txt` only blocks `/nbcbattery/` and `/cdn-cgi/`. The feeds hold about 7 days (reviews only 20 items), carry no ETag, and contain no structured specs, so the pipeline has to run daily and build its own archive.
+The Notebookcheck, Phoronix and ServeTheHome feeds are short, so the pipeline has to run daily and build its own archive. None of the feeds carries structured specs.
 
-### Candidates (checked 2026-12-05, not yet integrated)
+ComputerBase gave 0 relevant items in the checked week (mostly gaming and PC components). It stays enabled because it costs one request per day and German hardware news can appear. Switch it off with `enabled: false` if it stays silent. German terms (`im test`, `angebot`, `lokale KI`, `gerücht`, ...) live in the patterns of `topics.yaml`.
+
+### Candidates and exclusions
 
 | Source | Feed | Notes |
 |---|---|---|
-| Framework blog | `https://frame.work/de/de/blog.rss` | about one post per month, very relevant, low `min_score` |
-| Phoronix | `https://www.phoronix.com/rss.php` | about 35 items in 3 days, Linux drivers and ROCm, `robots.txt` unreadable |
-| ServeTheHome | `https://www.servethehome.com/feed/` | only 6 items in about 6 days, much enterprise noise, higher `min_score` |
-| ComputerBase | `https://www.computerbase.de/rss/news.xml` | Atom, German, broad, needs German patterns and a higher `min_score` |
-| ROCm releases | `https://github.com/ROCm/ROCm/releases.atom` | few entries, high value |
+| ROCm releases | `https://github.com/ROCm/ROCm/releases.atom` | few entries (3 in 6 months), high value, not yet integrated |
 
-Not worth integrating: llama.cpp releases (one entry per build, about ten per day). r/LocalLLaMA is postponed because Reddit often blocks cloud IPs; test it from GitHub Actions first. Verify feed, `robots.txt` and terms with `curl` before enabling a source, and add one source at a time with a fixture and a test.
+Not worth integrating: llama.cpp releases (one entry per build, about ten per day). r/LocalLLaMA is postponed because Reddit often blocks cloud IPs; test it from GitHub Actions first. Verify feed, `robots.txt` and terms with `curl` before enabling a source. Add one source at a time with a fixture, a test and a `preview` run.
 
 ## Rules for agents
 
@@ -166,6 +168,6 @@ Use `--data-dir /tmp/some-dir` to try the pipeline without touching `data/`. Use
 ## Known limits
 
 - Classification is keyword based. Terms that appear only in a comparison (for example "Ryzen AI Max" in an Intel article) can still match. Only an LLM step would fix this, and it is out of scope.
-- Feed windows are short (Notebookcheck about 7 days, ServeTheHome about 6, Phoronix about 3). If the workflow fails for longer, items are lost.
+- Feed windows are short (Notebookcheck about 7 days, ServeTheHome about 5, Phoronix about 3). If the workflow fails for longer, items are lost.
 - Laptop selection does not check per model for a fingerprint reader. The site makes no claim about it.
 - A structured hardware and benchmark database is a possible later extension and not part of the current scope.

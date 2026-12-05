@@ -1,13 +1,33 @@
 {
   "sources": {
+    "computerbase": {
+      "items": 50,
+      "last_ok": "2026-12-05T13:09:17+00:00",
+      "ok": true
+    },
+    "framework-blog": {
+      "items": 8,
+      "last_ok": "2026-12-05T13:09:17+00:00",
+      "ok": true
+    },
     "notebookcheck-all": {
       "items": 500,
-      "last_ok": "2026-12-05T12:59:39+00:00",
+      "last_ok": "2026-12-05T13:09:17+00:00",
       "ok": true
     },
     "notebookcheck-reviews": {
       "items": 20,
-      "last_ok": "2026-12-05T12:59:39+00:00",
+      "last_ok": "2026-12-05T13:09:17+00:00",
+      "ok": true
+    },
+    "phoronix": {
+      "items": 32,
+      "last_ok": "2026-12-05T13:09:17+00:00",
+      "ok": true
+    },
+    "servethehome": {
+      "items": 6,
+      "last_ok": "2026-12-05T13:09:17+00:00",
       "ok": true
     }
   }

@@ -1,10 +1,26 @@
 {
+  "computerbase": {
+    "etag": null,
+    "last_modified": null
+  },
+  "framework-blog": {
+    "etag": "W/\"0d2466f58422155d115007adec510e76\"",
+    "last_modified": "Fri, 04 Dec 2026 12:00:12 GMT"
+  },
   "notebookcheck-all": {
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 12:59:38 GMT"
+    "last_modified": "Sat, 05 Dec 2026 13:09:13 GMT"
   },
   "notebookcheck-reviews": {
     "etag": null,
-    "last_modified": "Sat, 05 Dec 2026 12:59:39 GMT"
+    "last_modified": "Sat, 05 Dec 2026 13:09:15 GMT"
+  },
+  "phoronix": {
+    "etag": null,
+    "last_modified": "Sat, 05 Dec 2026 13:08:55 GMT"
+  },
+  "servethehome": {
+    "etag": "\"9495b73be702575384c9660850059aac\"",
+    "last_modified": "Fri, 04 Dec 2026 19:00:12 GMT"
   }
 }

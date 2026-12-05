@@ -21,6 +21,51 @@
     "watchlist": []
   },
   {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:15.928849Z",
+    "id": "612742a192232e50",
+    "kind": "news",
+    "published": "2026-12-04T19:03:06Z",
+    "score": 8,
+    "source": "phoronix",
+    "summary": "Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...",
+    "tags": [
+      "thinkpad",
+      "linux",
+      "thinkstation"
+    ],
+    "title": "TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters",
+    "url": "https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver",
+    "watchlist": []
+  },
+  {
+    "category": "AI, Amazon, Dell, Ergo, GB10, Panduit",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:16.263942Z",
+    "id": "fc1d27cd5f62b75a",
+    "kind": "news",
+    "published": "2026-12-04T19:00:12Z",
+    "score": 6,
+    "source": "servethehome",
+    "summary": "We take the new Amazon Ergo, a 1.1T parameter MoE open-weight model for a spin on the 8x NVIDIA GB10 cluster in a real-world example The post Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster appeared first on ServeTheHome .",
+    "tags": [
+      "multi-gpu",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "Amazon Ergo 1.1T MoE Model Running on the 8x NVIDIA GB10 Cluster",
+    "url": "https://www.servethehome.com/amazon-ergo-1-1t-moe-model-running-on-the-8x-nvidia-gb10-cluster/",
+    "watchlist": [
+      "NVIDIA DGX Spark / GB10"
+    ]
+  },
+  {
     "category": "news",
     "classes": [
       "workstation"
@@ -111,6 +156,51 @@
     "watchlist": []
   },
   {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-05T13:09:15.928849Z",
+    "id": "0cabad5304ba15a1",
+    "kind": "news",
+    "published": "2026-12-03T18:02:22Z",
+    "score": 8,
+    "source": "phoronix",
+    "summary": "With over 22 years reviewing Linux hardware on Phoronix, very rarely is a product still very exciting 1+ years after launch given the constant pace of innovation in the industry. One of the exceptions though that has aged remarkably well in today's times is the Ryzen AI Max+ \"Strix Halo\" platform. Back in May 2025 I reviewed the HP ZBook Ultra G1a with Ryzen AI Max+ PRO 395 and found it to offer…",
+    "tags": [
+      "hp-business",
+      "linux",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Revisiting AMD Ryzen AI Max+ Strix Halo For End Of 2026 With The HP ZBook Ultra G1a",
+    "url": "https://www.phoronix.com/review/hp-zbook-ultra-g1a-2026",
+    "watchlist": [
+      "Ryzen AI Max+ PRO laptop",
+      "HP ZBook Ultra G1a"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-05T13:09:15.928849Z",
+    "id": "9eb21cacaeb544e6",
+    "kind": "news",
+    "published": "2026-12-03T11:30:31Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "The latest Qualcomm Snapdragon X2 series laptop seeing Device Tree patches for enabling Linux support is the HP OmniBook X Laptop 14-kr1xxx that makes use of an X2 Plus SoC...",
+    "tags": [
+      "laptop-generic",
+      "linux"
+    ],
+    "title": "Snapdragon X2 Plus Powered HP OmniBook X Laptop 14-kr1xxx Sees Linux Patches",
+    "url": "https://www.phoronix.com/news/HP-OmniBook-Linux-14-kr1xxx",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "workstation"
@@ -151,6 +241,29 @@
     ],
     "title": "MSI releases powerful compact desktop with 6,144 CUDA cores, 128 GB RAM and 4 TB SSD",
     "url": "https://www.notebookcheck.net/MSI-releases-powerful-compact-desktop-with-6-144-CUDA-cores-128-GB-RAM-and-4-TB-SSD.1465547.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:15.928849Z",
+    "id": "2d691c694f9225c6",
+    "kind": "benchmark",
+    "published": "2026-12-02T19:00:00Z",
+    "score": 7,
+    "source": "phoronix",
+    "summary": "With the brand new System76 Thelio Prime launched alongside Pop!_OS 26.04 LTS, I recently ran some benchmarks looking at Pop!_OS 24.04 vs. Pop!_OS 26.04 on this AMD Ryzen powered desktop. To put those results into more perspective, here is a look at the Thelio Prime performance on Ubuntu 26.04 LTS for which Pop!_OS 26.04 is based, the latest Ubuntu 26.10 release, and also the performance-optimize…",
+    "tags": [
+      "linux-laptop-vendors",
+      "linux",
+      "ai-desktops",
+      "vendor-amd"
+    ],
+    "title": "CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime",
+    "url": "https://www.phoronix.com/review/pop-os-2604-cachyos",
     "watchlist": []
   },
   {
@@ -260,6 +373,30 @@
     "watchlist": []
   },
   {
+    "category": "AI, Workstation, GMKtec, Gorgon Halo, Ryzen AI, Ryzen AI Max",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:16.263942Z",
+    "id": "0c42bc986fc29bfc",
+    "kind": "review",
+    "published": "2026-11-30T23:00:43Z",
+    "score": 8,
+    "source": "servethehome",
+    "summary": "We test our first AMD Gorgon Halo platform, the GMKtec EVO-X5 Pro brings the AMD Ryzen AI MAX+ 495 with dual 10GbE, USB4v2 and more The post GMKtec EVO-X5 Pro Review 192GB AMD Gorgon Halo Arrives with 10GbE appeared first on ServeTheHome .",
+    "tags": [
+      "mini-pc-vendors",
+      "ai-desktops",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "GMKtec EVO-X5 Pro Review 192GB AMD Gorgon Halo Arrives with 10GbE",
+    "url": "https://www.servethehome.com/gmktec-evo-x5-pro-review-192gb-amd-gorgon-halo-arrives-with-10gbe/",
+    "watchlist": [
+      "AMD Gorgon Halo"
+    ]
+  },
+  {
     "category": "news",
     "classes": [
       "workstation"
@@ -324,5 +461,81 @@
     "title": "The best AMD-based ThinkPad laptop of 2026: Lenovo ThinkPad P16s Gen 5 review",
     "url": "https://www.notebookcheck.net/The-best-AMD-based-ThinkPad-laptop-of-2026-Lenovo-ThinkPad-P16s-Gen-5-review.1444069.0.html",
     "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:15.838526Z",
+    "id": "6d4dc8d4dd7567e3",
+    "kind": "news",
+    "published": "2026-10-13T18:13:44Z",
+    "score": 8,
+    "source": "framework-blog",
+    "summary": "Reviews of Framework Laptop 13 Pro are now live, with shipments of Batch 1 pre-orders starting this week. Our goal with this generation was to build the “MacBook Pro for Linux users”, a robust, refined, high-performance notebook with great battery life that deeply respects your rights through software choice, longevity, and upgradeability. It’s awesome to see that reviewers agree we landed that!…",
+    "tags": [
+      "framework",
+      "framework-laptop",
+      "linux",
+      "framework-desktop"
+    ],
+    "title": "Framework Laptop 13 Pro press reviews and previewing a 192GB Framework Desktop",
+    "url": "https://frame.work/de/de/blog/framework-laptop-13-pro-press-reviews-and-previewing-a-192gb-framework-desktop",
+    "watchlist": [
+      "Framework Desktop"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:15.838526Z",
+    "id": "8126409db35fe362",
+    "kind": "news",
+    "published": "2026-10-13T18:12:34Z",
+    "score": 7,
+    "source": "framework-blog",
+    "summary": "Today, we opened pre-orders for the new 192GB configuration of Framework Desktop with AMD’s new Ryzen AI Max+ PRO 495 processor, enabling much larger and more capable AI models to run locally, entirely under your control. This config has both slightly higher clock speeds on the CPU and GPU and runs the LPDDR5X memory at slightly faster 8,533MT/s speeds, both of which enable an increase in AI infe…",
+    "tags": [
+      "framework",
+      "framework-desktop",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "192GB Framework Desktop open for pre-order",
+    "url": "https://frame.work/de/de/blog/192gb-framework-desktop-open-for-pre-order",
+    "watchlist": [
+      "Framework Desktop"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:15.838526Z",
+    "id": "c33921cf0407a428",
+    "kind": "news",
+    "published": "2026-09-30T15:35:38Z",
+    "score": 12,
+    "source": "framework-blog",
+    "summary": "The 192GB Framework Desktop is built around AMD's Ryzen AI Max+ PRO 495 , codenamed Gorgon Halo. The important change for local AI is the extra unified memory. Compared with the top Strix Halo configuration , the additional 64GB lets you keep larger models loaded in memory on one machine instead of streaming weights from an SSD or clustering multiple machines. Alternatively, this also allows you…",
+    "tags": [
+      "framework",
+      "framework-desktop",
+      "amd-halo",
+      "unified-memory",
+      "local-ai",
+      "vendor-amd"
+    ],
+    "title": "What 192GB Changes for Local AI on the Framework Desktop",
+    "url": "https://frame.work/de/de/blog/what-192gb-changes-for-local-ai-on-the-framework-desktop",
+    "watchlist": [
+      "Framework Desktop",
+      "AMD Gorgon Halo"
+    ]
   }
 ]

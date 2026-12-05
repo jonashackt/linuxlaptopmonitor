@@ -1,0 +1,73 @@
+[
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T13:09:15.838526Z",
+    "id": "da1347decc55a936",
+    "kind": "news",
+    "published": "2026-09-03T16:41:59Z",
+    "score": 10,
+    "source": "framework-blog",
+    "summary": "The Framework Desktop comes with three memory configurations built around AMD's Ryzen AI Max APU, codenamed Strix Halo: 32GB, 64GB, and 128GB. When Framework Desktop launched in 2025, much of the local AI community naturally focused on the 128GB version. It's easy to see why: Ryzen AI Max brought 128GB of memory shared between the CPU and integrated GPU to a desktop system, making it possible to…",
+    "tags": [
+      "framework",
+      "framework-desktop",
+      "amd-halo",
+      "local-ai",
+      "vendor-amd"
+    ],
+    "title": "Choosing a Framework Desktop for Local AI: 32GB, 64GB, and 128GB",
+    "url": "https://frame.work/de/de/blog/choosing-a-framwork-desktop-for-local-ai",
+    "watchlist": [
+      "Framework Desktop"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-05T13:09:15.838526Z",
+    "id": "42dbd9069f026f76",
+    "kind": "news",
+    "published": "2026-08-18T15:41:07Z",
+    "score": 9,
+    "source": "framework-blog",
+    "summary": "Today, we’re excited to announce the new Framework Laptop 12 with Intel’s latest Core Series 3 processors, Thunderbolt 4, Wi-Fi 7, options for fingerprint reader and backlit keyboard, and for the first time, a pre-built version with Fedora Linux preloaded. Pre-orders are open today , with Batch 1 shipping in October. We also uploaded two videos to the Framework YouTube channel today: an overview…",
+    "tags": [
+      "framework",
+      "framework-laptop",
+      "fingerprint",
+      "laptop-generic",
+      "linux",
+      "vendor-intel"
+    ],
+    "title": "Framework Laptop 12, now with Core Series 3",
+    "url": "https://frame.work/de/de/blog/framework-laptop-12-now-with-core-series-3",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-05T13:09:15.838526Z",
+    "id": "1aa4702dea3f6f79",
+    "kind": "news",
+    "published": "2026-05-04T20:59:32Z",
+    "score": 5,
+    "source": "framework-blog",
+    "summary": "The response to our Framework Laptop 13 Pro launch last week was bigger than we ever could have imagined. Far more of you pre-ordered than we had originally forecast, and we’re already into Batch 10. We’re just wrapping up validation and final software and firmware for the Pro now, and our operations team is getting ready to ramp into manufacturing. In addition to Framework Laptop 13 Pro, we got…",
+    "tags": [
+      "framework",
+      "framework-laptop",
+      "laptop-generic",
+      "vendor-nvidia"
+    ],
+    "title": "Framework Laptop 16 now with RTX 5070 12GB and launch event re-cap",
+    "url": "https://frame.work/de/de/blog/framework-laptop-16-now-with-rtx-5070-12gb-and-launch-event-re-cap",
+    "watchlist": []
+  }
+]

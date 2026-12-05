@@ -4,6 +4,28 @@
     "classes": [
       "laptop"
     ],
+    "first_seen": "2026-12-05T14:20:49.242345Z",
+    "id": "ea80d4de40fcf1f9",
+    "kind": "news",
+    "published": "2026-12-05T13:03:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "Tuxedo has updated its InfinityBook Pro 14 with AMD's 12-core Ryzen AI 9 HX 470 processor. The new Linux laptop features a 120 Hz 3K display, dual M.2 SSD slots, up to 128 GB of upgradeable DDR5 RAM and an 80 Wh battery. It has an aluminum chassis, weighs just 1.45 kg and measures 17 mm thick.",
+    "tags": [
+      "linux-laptop-vendors",
+      "laptop-generic",
+      "linux",
+      "vendor-amd"
+    ],
+    "title": "New 14-inch Linux laptop offers up to 128 GB RAM, 3K display and 80 Wh battery",
+    "url": "https://www.notebookcheck.net/New-14-inch-Linux-laptop-offers-up-to-128-GB-RAM-3K-display-and-80-Wh-battery.1468406.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-05T12:55:29.251746Z",
     "id": "4e93e0ffff17191b",
     "kind": "news",

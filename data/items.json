@@ -1,31 +1,67 @@
 [
   {
     "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-05T12:55:29.251746Z",
+    "id": "4e93e0ffff17191b",
+    "kind": "news",
+    "published": "2026-12-05T01:51:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "After being first revealed a few months ago, Colorful has once again teased its upcoming Air 14 Ultra laptop with a powerful Panther Lake CPU paired with 32 GB of RAM. The laptop also features a 120 Hz OLED display with 100% DCI-P3 coverage.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Premium lightweight laptop with 32 GB RAM and 16-core CPU gets teased ahead of launch",
+    "url": "https://www.notebookcheck.net/Premium-lightweight-laptop-with-32-GB-RAM-and-16-core-CPU-gets-teased-ahead-of-launch.1468079.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
     "first_seen": "2026-12-05T11:08:37.000448Z",
     "id": "ecbf3f8272659ccf",
+    "kind": "news",
     "published": "2026-12-04T19:30:00+01:00",
-    "score": 3,
+    "score": 10,
     "source": "notebookcheck-all",
     "summary": "Minisforum has updated one of its more powerful compact desktops with cheaper pricing. Still equipped with 192 GB of RAM, the MS-S1 Max-495 can now be ordered with the Ryzen AI Max+ 495 instead of the Ryzen AI Max Pro+ 495.",
     "tags": [
-      "local-ai"
+      "mini-pc",
+      "mini-pc-vendors",
+      "ai-desktops",
+      "amd-halo",
+      "vendor-amd"
     ],
     "title": "Minisforum releases new compact desktop with 192 GB RAM and cheaper pricing",
     "url": "https://www.notebookcheck.net/Minisforum-releases-new-compact-desktop-with-192-GB-RAM-and-cheaper-pricing.1468294.0.html",
     "watchlist": [
-      "Ryzen AI Max+ PRO Laptop"
+      "Minisforum MS-S1 MAX"
     ]
   },
   {
     "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-05T11:08:37.000448Z",
     "id": "2cf33c3cabf6f8b9",
+    "kind": "benchmark",
     "published": "2026-12-04T18:28:00+01:00",
-    "score": 3,
+    "score": 7,
     "source": "notebookcheck-all",
     "summary": "In my last article, I tested local AI applications on the Swift Go 14 AI, including chatbots and audio transcription. This time, I want to find out whether the \"AI laptop\" can also generate images locally – and how well it performs. Is the Panther Lake SoC up to the task, or will it struggle under the workload? I'm testing Intel's own AI Playground and Stable Diffusion.",
     "tags": [
-      "local-ai"
+      "laptop-generic",
+      "intel-ai",
+      "local-ai",
+      "vendor-intel"
     ],
     "title": "Images instead of benchmarks: Testing local AI image generation on the Panther Lake-powered Acer Swift Go 14 AI",
     "url": "https://www.notebookcheck.net/Images-instead-of-benchmarks-Testing-local-AI-image-generation-on-the-Panther-Lake-powered-Acer-Swift-Go-14-AI.1468032.0.html",
@@ -33,14 +69,20 @@
   },
   {
     "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-04T09:05:22.889508Z",
     "id": "1c8479b1d16b95d7",
+    "kind": "news",
     "published": "2026-12-04T01:01:00+01:00",
-    "score": 3,
+    "score": 4,
     "source": "notebookcheck-all",
     "summary": "Among all the current ThinkPad laptops with AMD CPUs, this one model stands out: The Lenovo ThinkPad P16s Gen 5 AMD features the fast Gorgon Point Ryzen 9 HX CPUs and a second fan to back it up.",
     "tags": [
-      "thinkpad"
+      "thinkpad",
+      "laptop-generic",
+      "vendor-amd"
     ],
     "title": "New Lenovo ThinkPad P16s G5 is the fastest 2026 ThinkPad laptop with Ryzen CPU",
     "url": "https://www.notebookcheck.net/New-Lenovo-ThinkPad-P16s-G5-is-the-fastest-2026-ThinkPad-laptop-with-Ryzen-CPU.1467241.0.html",
@@ -48,15 +90,21 @@
   },
   {
     "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
     "first_seen": "2026-12-04T09:05:22.889508Z",
     "id": "ee38dc877ce45acf",
+    "kind": "news",
     "published": "2026-12-03T20:08:00+01:00",
     "score": 4,
     "source": "notebookcheck-all",
     "summary": "My previous article demonstrated that the Acer Swift Go 14 AI is capable of running a local chatbot. But how much does each part of the Intel Core Ultra 7 355 SoC actually contribute? I run local AI workloads on the CPU, NPU, and GPU and compare the results.",
     "tags": [
       "local-ai",
-      "npu"
+      "npu",
+      "vendor-intel"
     ],
     "title": "CPU vs. GPU vs. NPU in the Acer Swift Go 14 AI – Putting the SoC tiles head-to-head in local AI applications",
     "url": "https://www.notebookcheck.net/CPU-vs-GPU-vs-NPU-in-the-Acer-Swift-Go-14-AI-Putting-the-SoC-tiles-head-to-head-in-local-AI-applications.1467122.0.html",
@@ -64,14 +112,63 @@
   },
   {
     "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T12:55:29.251746Z",
+    "id": "c7a2bfa95e16caf5",
+    "kind": "deal",
+    "published": "2026-12-03T00:17:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "The Core Ultra X9-equipped variant of the Khadas Mind Pro mini PC has finally gone on sale. This specific variant of the mini PC, equipped with 96 GB of LPDDR5X RAM and 2 TB of storage, commands a premium price tag and offers an impressive amount of compute power.",
+    "tags": [
+      "mini-pc",
+      "unified-memory",
+      "vendor-intel"
+    ],
+    "title": "Ultra-slim mini PC with 96 GB RAM and powerful 16-core X9 CPU goes on sale",
+    "url": "https://www.notebookcheck.net/Ultra-slim-mini-PC-with-96-GB-RAM-and-powerful-16-core-X9-CPU-goes-on-sale.1465646.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T12:55:29.251746Z",
+    "id": "50dd37a3eb59a38d",
+    "kind": "news",
+    "published": "2026-12-02T19:03:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "The EdgeMesa N AI+ has joined the Dell Creator Edition Desktop and Surface RTX Spark Dev Box in being available to purchase with 128 GB of RAM. Also paired with a 4 TB SSD, the EdgeMesa N contains 10 Gigabit Ethernet and the most powerful version of Nvidia's RTX Spark platform, too.",
+    "tags": [
+      "mini-pc",
+      "nvidia-gb10",
+      "cuda",
+      "vendor-nvidia"
+    ],
+    "title": "MSI releases powerful compact desktop with 6,144 CUDA cores, 128 GB RAM and 4 TB SSD",
+    "url": "https://www.notebookcheck.net/MSI-releases-powerful-compact-desktop-with-6-144-CUDA-cores-128-GB-RAM-and-4-TB-SSD.1465547.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-04T09:05:22.889508Z",
     "id": "69ca38a74061fddb",
+    "kind": "news",
     "published": "2026-12-02T14:47:00+01:00",
     "score": 3,
     "source": "notebookcheck-all",
     "summary": "The laptop market is still overall dominated by Intel, and AMD had a hard time challenging the established player. This task has not been made easier by the fact that PC manufacturers would often make the AMD version of products inferior. This was also the case with the Lenovo ThinkPad P16s, an entry level 16-inch workstation laptop, but Lenovo has finally remedied it.",
     "tags": [
-      "thinkpad"
+      "thinkpad",
+      "vendor-intel",
+      "vendor-amd"
     ],
     "title": "No more second rate: AMD version of this ThinkPad laptop finally equals Intel",
     "url": "https://www.notebookcheck.net/No-more-second-rate-AMD-version-of-this-ThinkPad-laptop-finally-equals-Intel.1465518.0.html",
@@ -79,14 +176,21 @@
   },
   {
     "category": "news",
+    "classes": [
+      "workstation"
+    ],
     "first_seen": "2026-12-03T16:25:29.565129Z",
     "id": "0a25fc7cd21ef98c",
+    "kind": "news",
     "published": "2026-12-02T11:20:00+01:00",
-    "score": 3,
+    "score": 6,
     "source": "notebookcheck-all",
     "summary": "Unitcom's iiyama PC Solution workstations pair a Ryzen 7 7700 with two Nvidia GPUs, from dual RTX 3060 to dual RTX 5080, for local AI and rendering work. All use a 1,200 W Platinum PSU and X870 board. Pricing starts from ¥599,800 (~$3,825) in Japan.",
     "tags": [
-      "local-ai"
+      "multi-gpu",
+      "local-ai",
+      "vendor-amd",
+      "vendor-nvidia"
     ],
     "title": "Japanese brand launches up to dual RTX 5080 PCs with 10 GbE, Wi-Fi 7, and 1,200 W PSU",
     "url": "https://www.notebookcheck.net/Japanese-brand-launches-up-to-dual-RTX-5080-PCs-with-10-GbE-Wi-Fi-7-and-1-200-W-PSU.1465259.0.html",
@@ -94,14 +198,41 @@
   },
   {
     "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T12:55:29.251746Z",
+    "id": "c4c4ccf4cae0b2c6",
+    "kind": "news",
+    "published": "2026-12-02T04:05:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "The Daiv FM-A9A70 is a new AI workstation from Mouse Computer with an AMD Ryzen 9 9950X3D2 processor and two Radeon AI Pro R9700 GPUs. It features a combined 64 GB of VRAM, support for up to 256 GB of RAM and a 2 TB SSD.",
+    "tags": [
+      "mini-pc",
+      "multi-gpu",
+      "vendor-amd"
+    ],
+    "title": "Japanese brand launches powerful PC with dual Radeon GPUs, 64 GB VRAM, up to 256 GB RAM and 2 TB SSD",
+    "url": "https://www.notebookcheck.net/Japanese-brand-launches-powerful-PC-with-dual-Radeon-GPUs-64-GB-VRAM-up-to-256-GB-RAM-and-2-TB-SSD.1464217.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-04T09:05:22.889508Z",
     "id": "5682ba457646ff32",
+    "kind": "deal",
     "published": "2026-12-01T21:43:00+01:00",
-    "score": 3,
+    "score": 4,
     "source": "notebookcheck-all",
     "summary": "Deal | The AMD version of the ThinkPad P14s, model 21X00004US, also features a Full-HD IPS panel with 500 nits of brightness and full sRGB colors. Despite the ongoing memory shortage, the 14-inch Lenovo laptop is now available for a pretty decent price.",
     "tags": [
-      "thinkpad"
+      "thinkpad",
+      "laptop-generic",
+      "vendor-amd"
     ],
     "title": "Lenovo ThinkPad P14s Gen 7 AMD with 32GB RAM gets 48% price cut",
     "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-P14s-Gen-7-AMD-with-32GB-RAM-gets-48-price-cut.1464579.0.html",
@@ -109,14 +240,66 @@
   },
   {
     "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T12:55:29.251746Z",
+    "id": "a42386ee96e6418e",
+    "kind": "news",
+    "published": "2026-12-01T02:02:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "Update | (Some SKUs have been available in Europe since August) HP is now selling the EliteDesk 8 Mini G2i, a 1-liter desktop with Intel's Panther Lake processors and plenty of ports. It starts at $1,099 and can be configured with up to a Core Ultra 9 386H, 64GB of RAM, and 1TB of storage.",
+    "tags": [
+      "mini-pc",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "HP releases compact 1-liter mini PC with up to 64GB RAM and Panther Lake CPUs",
+    "url": "https://www.notebookcheck.net/HP-releases-compact-1-liter-mini-PC-with-up-to-64GB-RAM-and-Panther-Lake-CPUs.1463150.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-05T12:55:29.251746Z",
+    "id": "b4d74e9b40f3d13e",
+    "kind": "news",
+    "published": "2026-11-30T18:15:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Dell has finally released its first compact mini-PC powered by RTX Spark. Equipped with 6,144 CUDA cores, the Dell Creator Edition Desktop also features 128 GB of RAM and 10 Gigabit LAN within a housing that is just 1 mm taller than a Mac mini.",
+    "tags": [
+      "mini-pc",
+      "nvidia-gb10",
+      "cuda",
+      "vendor-nvidia"
+    ],
+    "title": "Dell releases compact RTX Spark mini-PC with 128 GB RAM and 6,144 CUDA cores",
+    "url": "https://www.notebookcheck.net/Dell-releases-compact-RTX-Spark-mini-PC-with-128-GB-RAM-and-6-144-CUDA-cores.1463449.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-03T16:25:29.565129Z",
     "id": "b3edddd58bd1ca60",
+    "kind": "leak",
     "published": "2026-11-30T12:05:00+01:00",
-    "score": 3,
+    "score": 7,
     "source": "notebookcheck-all",
     "summary": "Intel Razor Lake-AX processors reportedly compete directly with the AMD Ryzen AI Max \"Halo\" APUs, which feature large iGPUs. Intel Razor Lake-AX reportedly delivers 700 TOPS of AI compute, suggesting a powerful Xe3P iGPU. Leaker Haze2K1 has claimed a superb graphics performance figure for Intel Razor Lake-AX.",
     "tags": [
-      "local-ai"
+      "laptop-generic",
+      "amd-halo",
+      "intel-ai",
+      "vendor-intel",
+      "vendor-amd",
+      "vendor-nvidia"
     ],
     "title": "Intel Razor Lake-AX iGPU reportedly 156% faster vs Arc B390, matches RTX 5070 Ti laptop GPU",
     "url": "https://www.notebookcheck.net/Intel-Razor-Lake-AX-iGPU-reportedly-156-faster-vs-Arc-B390-matches-RTX-5070-Ti-laptop-GPU.1463175.0.html",
@@ -124,15 +307,19 @@
   },
   {
     "category": "reviews",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-03T16:25:31.428966Z",
     "id": "05cf0ea2ec5330d3",
+    "kind": "review",
     "published": "2026-11-26T15:06:00+01:00",
-    "score": 4,
+    "score": 3,
     "source": "notebookcheck-reviews",
     "summary": "Boss transformation. | Update: Additional battery testing | If one bought a ThinkPad P16s in the past, it was always a bit underpowered for a mobile workstation. With the new Lenovo ThinkPad P16s Gen 5 AMD, this is no longer the case, as this 16-inch ThinkPad reveals in our extensive review why it is the best AMD-based ThinkPad laptop of 2026.",
     "tags": [
       "thinkpad",
-      "review"
+      "vendor-amd"
     ],
     "title": "The best AMD-based ThinkPad laptop of 2026: Lenovo ThinkPad P16s Gen 5 review",
     "url": "https://www.notebookcheck.net/The-best-AMD-based-ThinkPad-laptop-of-2026-Lenovo-ThinkPad-P16s-Gen-5-review.1444069.0.html",

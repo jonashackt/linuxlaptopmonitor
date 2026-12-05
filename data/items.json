@@ -1,6 +1,38 @@
 [
   {
     "category": "news",
+    "first_seen": "2026-12-05T11:08:37.000448Z",
+    "id": "ecbf3f8272659ccf",
+    "published": "2026-12-04T19:30:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Minisforum has updated one of its more powerful compact desktops with cheaper pricing. Still equipped with 192 GB of RAM, the MS-S1 Max-495 can now be ordered with the Ryzen AI Max+ 495 instead of the Ryzen AI Max Pro+ 495.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "Minisforum releases new compact desktop with 192 GB RAM and cheaper pricing",
+    "url": "https://www.notebookcheck.net/Minisforum-releases-new-compact-desktop-with-192-GB-RAM-and-cheaper-pricing.1468294.0.html",
+    "watchlist": [
+      "Ryzen AI Max+ PRO Laptop"
+    ]
+  },
+  {
+    "category": "news",
+    "first_seen": "2026-12-05T11:08:37.000448Z",
+    "id": "2cf33c3cabf6f8b9",
+    "published": "2026-12-04T18:28:00+01:00",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "In my last article, I tested local AI applications on the Swift Go 14 AI, including chatbots and audio transcription. This time, I want to find out whether the \"AI laptop\" can also generate images locally – and how well it performs. Is the Panther Lake SoC up to the task, or will it struggle under the workload? I'm testing Intel's own AI Playground and Stable Diffusion.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "Images instead of benchmarks: Testing local AI image generation on the Panther Lake-powered Acer Swift Go 14 AI",
+    "url": "https://www.notebookcheck.net/Images-instead-of-benchmarks-Testing-local-AI-image-generation-on-the-Panther-Lake-powered-Acer-Swift-Go-14-AI.1468032.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
     "first_seen": "2026-12-04T09:05:22.889508Z",
     "id": "1c8479b1d16b95d7",
     "published": "2026-12-04T01:01:00+01:00",

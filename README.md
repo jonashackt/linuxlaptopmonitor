@@ -25,7 +25,9 @@ To test, Jonas or you can send a message:
 curl -d "Test" ntfy.sh/TOPIC-NAME
 ```
 
-If it shows up on your phone, you're set.
+If it shows up on your phone, you're set. When the monitor finds new related posts, it should notify you like this:
+
+![](docs/ntfy.sh-android.jpg)
 
 ## Changing the watchlist
 

@@ -28,18 +28,18 @@ jobs:
 
       - uses: astral-sh/setup-uv@v5
 
-      - name: Konfiguration prüfen
+      - name: Validate configuration
         run: uv run python -m pipeline validate
 
       - name: Tests
         run: uv run pytest
 
-      - name: Quellen abrufen
+      - name: Fetch sources
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: uv run python -m pipeline fetch
 
-      - name: Daten committen
+      - name: Commit data
         run: |
           if [ -n "$(git status --porcelain data)" ]; then
             git config user.name "monitor-bot"

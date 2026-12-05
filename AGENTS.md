@@ -1,151 +1,171 @@
 # AGENTS.md
 
-Anweisungen für Coding-Agents in diesem Projekt. Menschen lesen die README, Agents lesen diese Datei.
+Instructions for coding agents working in this repository. Humans read the README, agents read this file.
 
-## Zweck
+## Language
 
-Ein kleiner Monitor, der Neuigkeiten zu Linux-tauglichen Laptops sammelt, filtert und als Webseite aufbereitet. Er ersetzt das manuelle Filtern auf notebookcheck.com. Die Seite wird täglich neu gebaut und ist am Desktop wie am Handy nutzbar.
+The project language is English, even if the conversation with the maintainer is in German. This applies to commit messages, documentation, YAML comments, CLI and error messages, notification texts, test names and the UI (labels, empty states, `lang="en"`). German regex patterns for German sources are the exception: they are data, not project language.
 
-Fokus, in dieser Reihenfolge:
+## Purpose
 
-1. ThinkPads mit Fingerabdrucksensor (T-, X-, P-, E-Serie, jeweils inkl. AMD-Varianten)
-2. Framework Laptops (13, 16, Desktop)
-3. Laptops und Mini-PCs für lokale KI: AMD Ryzen AI Max / Max+ (PRO), Strix Halo, große Unified-Memory-Konfigurationen, NPU-Support unter Linux
-4. Angrenzende Hersteller: HP (EliteBook, ZBook), Dell (Pro, XPS), Tuxedo, Slimbook, System76
+"Monitor for Linux & Local AI Hardware" collects news about two kinds of hardware, filters them and publishes them as a static web page. It replaces manually filtering notebookcheck.com. The page is rebuilt daily and works on desktop and phone.
 
-Relevanzkriterien pro Meldung: Fingerabdrucksensor vorhanden, Linux-Kompatibilität (fprintd/libfprint, Kernel, Firmware via LVFS), Eignung für lokale LLMs (RAM, Speicherbandbreite, iGPU/NPU), neues Modell, Test, Preisänderung.
+Two device classes, equally important:
 
-## Architektur
+- **Laptops:** high-quality, Linux-capable laptops as an alternative to the Mac. ThinkPad, Framework, HP ZBook/EliteBook, Dell Pro/Precision, Tuxedo, System76 and similar. News about laptops from any other vendor is welcome as well.
+- **AI Workstations:** mini PCs, desktop workstations, personal AI servers and multi-GPU systems for local inference, typically reached from the laptop over Tailscale.
+
+Technologies (AMD Strix Halo / Gorgon Halo, NVIDIA DGX Spark / GB10, Intel Arc / Panther Lake, ROCm, CUDA, unified memory, llama.cpp, Ollama, vLLM, inference benchmarks) are **not** a class. They are cross-cutting tags and secondary filters. Do not add a third catch-all class for "platform" news. Apple hardware may appear as a performance reference.
+
+Avoid generic AI marketing news, irrelevant gaming PCs, phones, cloud-AI news and general model releases without a link to local hardware.
+
+## Architecture
 
 ```
-GitHub Actions (Cron, täglich)
-  -> Fetcher (Python) -> Normalisierung -> Filter/Scoring -> data/*.json
-  -> Watchlist-Abgleich -> ntfy-Push
-  -> Astro-Build (liest data/*.json) -> GitHub Pages
+GitHub Actions (cron, daily)
+  fetch job:   validate config -> tests -> pipeline fetch -> commit data/ (monitor-bot)
+  build job:   Astro build from the fresh main
+  deploy job:  GitHub Pages
+
+pipeline fetch:
+  re-evaluate stored items -> fetch sources -> classify -> filter -> merge into data/*.json
+  -> ntfy push for new, recent watchlist hits
 ```
 
-- **Pipeline:** Python 3.12+, Paketverwaltung mit `uv`. `httpx` und `feedparser` zum Abrufen, ein Modul pro Quelle in `pipeline/sources/`.
-- **Datenhaltung:** JSON-Dateien im Repo unter `data/` auf `main`, kein Datenbankserver. Der Pfad kommt aus der Konfiguration, damit `data/` später auf einen eigenen Branch ziehen kann. Items werden per URL und Inhalts-Hash dedupliziert. Alte Items wandern nach einem festgelegten Zeitraum in ein Jahresarchiv, damit Dateien klein bleiben.
-- **Bot-Commits:** Der Workflow committet `data/` als `monitor-bot`, nur wenn sich Dateien geändert haben (höchstens ein Commit pro Lauf), und macht vor dem Push einen Rebase, damit parallele Handy-Edits an `config/` nicht kollidieren.
-- **Filter:** erst deterministisch (Keywords und Regex aus `config/topics.yaml`), danach optional LLM-Klassifikation für Grenzfälle über die Claude API.
-- **Frontend:** Astro in `site/`, statisch gebaut, Schrift Manrope (lokal eingebunden, kein Google-Fonts-Abruf). Die Liste wird beim Build aus `data/*.json` gerendert und funktioniert auch ohne JavaScript. Ein kleines Skript in `src/pages/index.astro` übernimmt Filter, Suche, "Heute/Gestern" und die "Neu"-Markierung. Zusätzlich ein RSS-Feed unter `rss.xml` und ein Web-Manifest.
-- **Design:** Gewählte Richtung ist "Posteingang": eine Zeile pro Meldung, chronologisch nach Tagen, links ein farbiges Kürzel-Quadrat (TP, FW, AI, PC). Standard ist das weiße Design, weil die verlinkten Seiten ebenfalls hell sind. Ein Schalter oben rechts wechselt auf dunkel und merkt sich die Wahl im `localStorage` (`lm-theme`). Das System-Farbschema wird bewusst nicht ausgewertet. Es gibt keinen Linux-Filter, da alle Geräte ohnehin für Linux ausgewählt sind.
-- **Zustand:** Gelesen/ungelesen liegt pro Gerät im `localStorage`. Alles, was geräteübergreifend gelten soll, steht als YAML im Repo.
-- **Trennung:** Die Pipeline schreibt nur Daten, das Frontend liest nur Daten. Keine Logik im Frontend, die die Pipeline kennen muss.
+- **Pipeline:** Python 3.12+, managed with `uv`. `httpx` and `feedparser` fetch feeds, `pydantic` validates the YAML config. Modules in `pipeline/`: `config.py` (schema), `fetch.py` (feeds), `filtering.py` (classification), `store.py` (JSON storage), `notify.py` (ntfy), `cli.py` (commands).
+- **Data:** JSON files under `data/` on `main`, no database. `items.json` holds the last 90 days, older items move to `archive/YYYY.json`. `state.json` stores ETag/Last-Modified per source, `status.json` the last result per source. Items are deduplicated by the hash of their URL. The path comes from `--data-dir`, so `data/` could move to its own branch later.
+- **Bot commits:** the workflow commits `data/` as `monitor-bot`, only when files changed, and rebases before pushing so concurrent edits to `config/` do not collide. Commits made with the workflow token do not trigger another run.
+- **Frontend:** Astro in `site/`, built statically, font Manrope bundled locally. The list is rendered at build time from `data/*.json` and works without JavaScript. A small script in `site/src/pages/index.astro` handles class tabs, filter chips with counts, search, "Today/Yesterday" labels and the "new since last visit" marker. Also an RSS feed (`rss.xml`) and a web manifest.
+- **Separation:** the pipeline only writes data, the site only reads it. State that must work across devices lives in YAML in the repo; per-device state (unread marker, theme) lives in `localStorage`.
 
-## Konfiguration als YAML im Repo
+## Data model
 
-Alles Steuerbare liegt in `config/` und lässt sich über die GitHub-Weboberfläche vom Handy oder Desktop bearbeiten. Ein Commit löst einen neuen Lauf aus.
+Each item in `items.json` has: `id`, `source`, `title`, `url`, `published`, `summary` (short teaser), `category` (feed categories, comma separated), `tags` (topic ids), `score`, `classes` (device classes, primary first), `kind` (`news | review | benchmark | deal | leak`), `watchlist` (names of matching entries), `first_seen`. New fields have defaults, so older JSON files still load. An item appears once in the combined feed even if it belongs to several classes.
 
-- `config/watchlist.yaml`: Modelle und Begriffe, die der Nutzer beobachten will, mit optionaler Notiz. Treffer lösen eine ntfy-Nachricht aus und werden im Digest hervorgehoben.
-- `config/topics.yaml`: Themen, Keywords, Regex und Gewichtung für das Scoring.
-- `config/sources.yaml`: aktive Quellen, Feed-URLs, Rate-Limits.
+## Configuration (all in `config/`, editable on GitHub, also from a phone)
 
-Regeln dafür:
-- Schemas sind dokumentiert und werden beim Pipeline-Start validiert. Bei einem Fehler bricht der Lauf mit einer verständlichen Meldung ab (bei YAML-Syntaxfehlern mit Zeile und Spalte, bei Schemafehlern mit Datei und Feldpfad). Ein Tippfehler im Handy-Editor darf die Seite nicht kaputt machen: Der letzte gültige Stand bleibt online.
-- Die Dateien enthalten kurze Kommentare mit Beispielen, damit man sie unterwegs ohne Dokumentation bearbeiten kann.
-- Keine Secrets in `config/`.
+A commit to `config/` triggers a run. The pipeline validates all files first. On an error it stops with a readable message (YAML syntax errors with line and column, schema errors with file and field path) and the last valid site stays online.
 
-Beispiel `config/watchlist.yaml`:
+### `topics.yaml`
 
-```yaml
-- name: ThinkPad T14 Gen 6 AMD
-  match: ["T14 Gen 6", "T14 G6"]
-  require: ["AMD"]
-  note: Fingerprint-Sensor und Linux-Test interessieren mich
-- name: Framework Desktop
-  match: ["Framework Desktop"]
-```
+- `min_score` and `class_min_score`: relevance threshold and the class threshold.
+- `classes`: exactly `laptop` and `workstation` with `label` and `short` (LT, WS). Order is priority: the first class is the primary one.
+- `types`: item kinds with patterns. The first match wins, everything else is `news`. `chip: true` shows a type as filter chip.
+- `filters`: the filter chips on the site. Each chip is the union of one or more topics (`topics: [...]`) and belongs to a `group`. Within a group the selection is OR, across groups AND. The chips are deliberately separate from the scoring topics, so navigation does not depend on how scoring is cut.
+- `topics`: scoring topics with `weight`, `patterns` (regex, case-insensitive, checked against title, teaser and feed category), optional `exclude`, `classes` and `tech`. Use single-quoted YAML strings for regexes.
 
-## Quellen
+Weights: a positive weight adds to the score and tags the item. **Weight 0** makes a tag-only topic (used for the Intel/AMD/NVIDIA filters), it never changes score or classes. A **negative weight** is a noise filter (phones, gaming, cloud AI, single-board computers): it lowers the score and is never tagged.
 
-Reihenfolge nach Priorität. RSS und offizielle APIs vor HTML-Scraping.
+### Classification rules (`pipeline/filtering.py`)
 
-| Quelle | Zugang | Nutzen |
+1. The score is the sum of the weights of all matching topics.
+2. **Device evidence** decides the classes: topics that name `classes` and are not `tech` (ThinkPad, mini PCs, Framework Desktop, generic laptop wording, ...). A class is assigned when its evidence reaches `class_min_score`.
+3. Only if there is **no** device evidence, the classes named by `tech` topics apply. A pure technology article (ROCm, Strix Halo) therefore appears under both classes, while a mini PC with a Panther Lake chip stays a workstation item.
+4. An item is relevant when its score reaches the source's `min_score` **and** it has at least one class. A watchlist hit is always relevant.
+5. `kind` comes from `types`.
+
+### `watchlist.yaml`
+
+Entries with `name`, `match` (any term), optional `require` (all terms), `exclude` (no term) and `class`. `class` is checked against **device evidence only**, so a laptop entry does not fire for desktop news. Do not set `class` on pure technology entries (chips, DGX Spark), they carry no device evidence and would never fire.
+
+### `sources.yaml`
+
+Sources with `id`, `type` (feed), `url`, `enabled` and optional `min_score` (raise it for broad or noisy sources). Also `min_request_interval_seconds`, `notify_max_age_hours` and `notify_max_per_run`.
+
+## Notifications
+
+Push messages go through ntfy (`NTFY_TOPIC` secret, optional `NTFY_SERVER`). Rules:
+
+- one message per item, all matching watchlist names in the text,
+- only for items published within `notify_max_age_hours` (default 48), so a filter change or a new source cannot replay history,
+- at most `notify_max_per_run` (default 5) individual messages, the rest becomes one summary message,
+- `reclassify` and the re-evaluation at the start of `fetch` never notify.
+
+## Sources
+
+Prefer RSS/Atom and official APIs over HTML scraping.
+
+### Integrated
+
+| Source | Feed |
+|---|---|
+| Notebookcheck, all articles | `https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html` |
+| Notebookcheck, reviews | `https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html` |
+
+Notebookcheck's `robots.txt` only blocks `/nbcbattery/` and `/cdn-cgi/`. The feeds hold about 7 days (reviews only 20 items), carry no ETag, and contain no structured specs, so the pipeline has to run daily and build its own archive.
+
+### Candidates (checked 2026-12-05, not yet integrated)
+
+| Source | Feed | Notes |
 |---|---|---|
-| notebookcheck.net | RSS (siehe unten) | Tests und News, Hauptquelle |
-| Lenovo PSREF | Spezifikationsseiten | Ob ein Modell einen Fingerabdrucksensor hat |
-| Framework Blog und Marketplace | RSS, Webseite | Neue Mainboards, Batches, Preise |
-| libfprint Supported Devices | Webseite/Git | Welche Sensor-IDs unter Linux laufen |
-| LVFS / fwupd | Webseite | Firmware-Support je Gerät |
-| Phoronix | RSS | Kernel- und Treiberthemen, AMD AI |
-| Reddit (r/thinkpad, r/framework, r/LocalLLaMA) | RSS | Erfahrungsberichte, frühe Hinweise |
-| Hacker News | Algolia API | Ergänzend |
+| Framework blog | `https://frame.work/de/de/blog.rss` | about one post per month, very relevant, low `min_score` |
+| Phoronix | `https://www.phoronix.com/rss.php` | about 35 items in 3 days, Linux drivers and ROCm, `robots.txt` unreadable |
+| ServeTheHome | `https://www.servethehome.com/feed/` | only 6 items in about 6 days, much enterprise noise, higher `min_score` |
+| ComputerBase | `https://www.computerbase.de/rss/news.xml` | Atom, German, broad, needs German patterns and a higher `min_score` |
+| ROCm releases | `https://github.com/ROCm/ROCm/releases.atom` | few entries, high value |
 
-Neue Quellen kommen nur hinzu, wenn sie einen Mehrwert bringen, den keine bestehende Quelle liefert.
+Not worth integrating: llama.cpp releases (one entry per build, about ten per day). r/LocalLLaMA is postponed because Reddit often blocks cloud IPs; test it from GitHub Actions first. Verify feed, `robots.txt` and terms with `curl` before enabling a source, and add one source at a time with a fixture and a test.
 
-### Notebookcheck-Feeds (geprüft am 2026-12-03)
+## Rules for agents
 
-`robots.txt` sperrt nur `/nbcbattery/` und `/cdn-cgi/`, die Feeds sind erlaubt.
-
-- Alle Artikel: `https://www.notebookcheck.net/RSS-Feed-All-Articles-EN.165552.0.html` (500 Items, rund 7 Tage, `<category>` news oder reviews)
-- News: `https://www.notebookcheck.net/News.152.100.html` (500 Items, rund 7 Tage)
-- Tests: `https://www.notebookcheck.net/RSS-Feed-Notebook-Reviews.8156.0.html` (nur 20 Items, reicht nur für kurze Zeiträume)
-
-Die Feeds sind groß (rund 550 KB), also ETag/Last-Modified nutzen und nur einmal täglich abrufen. Tests erscheinen selten, deshalb "Alle Artikel" als Hauptfeed nehmen und den Test-Feed nur als Ergänzung. Der Feed enthält keine strukturierten Specs, der Fingerabdrucksensor muss aus Text oder später aus Lenovo PSREF kommen.
-
-## Regeln für Agents
-
-### Umgang mit externen Seiten
-- `robots.txt` und Nutzungsbedingungen respektieren. Keine Umgehung von Paywalls oder Bot-Schutz.
-- Eigenen User-Agent mit Kontaktangabe setzen, Rate-Limit pro Host (mindestens 2 Sekunden Abstand), Ergebnisse cachen (ETag/Last-Modified).
-- Das Repo und die Seite sind öffentlich. Volltexte fremder Artikel werden nicht gespeichert oder veröffentlicht, nur Titel, URL, Datum, kurze eigene Zusammenfassung und extrahierte Fakten.
+### External sites
+- Respect `robots.txt` and terms of service. Do not bypass paywalls or bot protection.
+- Keep the own user agent with contact URL, the per-host rate limit (at least 2 seconds) and the ETag/Last-Modified caching.
+- The repository and the site are public. Store only title, URL, date, a short teaser and extracted facts, never full third-party articles.
 
 ### Code
-- Pipeline: Typannotationen überall, `ruff` für Lint und Format, `pytest` für Tests.
-- Jede Quelle bekommt Tests gegen gespeicherte Fixtures in `tests/fixtures/`, nie gegen das Live-Netz.
-- Frontend: Astro mit TypeScript, so wenig clientseitiges JavaScript wie möglich.
-- Keine neuen Abhängigkeiten ohne Begründung. Standardbibliothek und bestehende Pakete zuerst.
-- Kommentare nur, wenn das Warum nicht offensichtlich ist.
+- Python: type annotations everywhere, `ruff` for lint and format, `pytest` for tests. Site: Astro with TypeScript, as little client-side JavaScript as possible.
+- Tests run against fixtures in `tests/fixtures/`, never against the live network. Every new source gets its own fixture. Classification tests use the real `config/`, so a config change that breaks expectations is caught.
+- No new dependencies without a reason. Standard library and existing packages first.
+- Comments only when the why is not obvious.
 
-### LLM-Nutzung
-- Kein LLM-Aufruf, wenn Regeln die Entscheidung treffen können. Ergebnisse werden pro Item-Hash gecacht, damit nichts doppelt bezahlt wird.
-- Ausgaben immer als strukturiertes JSON mit Schema validieren.
-- Extrahierte Fakten (z. B. "hat Fingerabdrucksensor") tragen ihre Quelle (URL). Nichts erfinden: Wenn eine Angabe fehlt, steht dort `unbekannt`.
-- Der API-Schlüssel kommt aus einem GitHub-Actions-Secret, nie ins Repo.
+### LLM use
+- No mandatory LLM step. Rules decide wherever they can.
+- If an LLM is ever added: structured JSON validated against a schema, results cached per item hash, extracted facts carry their source URL, missing data stays "unknown", API keys only from GitHub secrets.
 
-### Pipeline-Verhalten in Actions
-- Fällt eine Quelle aus, läuft der Rest weiter. Der Ausfall wird im Lauf-Log und auf der Seite (Statuszeile) sichtbar, bricht aber den Build nicht ab.
-- Der Lauf ist idempotent: Zweimal ausführen liefert dasselbe Ergebnis und keine doppelten Benachrichtigungen.
-- Benachrichtigungen (ntfy) gehen nur für neue Watchlist-Treffer raus. Das Thema bzw. der Token steht in einem Secret.
+### Pipeline behavior
+- A failing source does not stop the run. The failure shows in the status line on the site and in the run log.
+- Runs are idempotent: running twice gives the same result and no duplicate notifications.
+- Configuration changes apply on the next run, because `fetch` re-evaluates stored items first. `reclassify` does the same on its own.
 
-### Inhalt der Seite
-- Gruppiert nach Fokusthema, neueste zuerst, Duplikate zusammengefasst.
-- Pro Eintrag: Titel, Quelle, Datum, ein bis zwei Sätze, Tags (`fingerprint`, `linux`, `local-ai`, `framework`, `thinkpad`, ...).
-- Watchlist-Treffer sind hervorgehoben. Unsichere Einordnungen sind als solche markiert.
-- Bedienung muss auf dem Handy funktionieren, nicht nur am Desktop.
+### Site
+- Light theme by default, because the linked sites are light. The header switch toggles dark and remembers the choice in `localStorage` (`lm-theme`). The system color scheme is deliberately ignored.
+- Keep the layout usable on a phone. Chips are a fixed set: chips without hits are dimmed, not hidden.
+- For a local preview with other data set `MONITOR_DATA_DIR`.
 
-## Befehle
-
-Werden beim Aufsetzen des Projekts ergänzt und hier gepflegt:
+## Commands
 
 ```
-uv sync                       # Pipeline-Abhängigkeiten
-uv run pytest                 # Pipeline-Tests
-uv run ruff check . && uv run ruff format .
-uv run python -m pipeline validate  # config/*.yaml prüfen
-uv run python -m pipeline fetch     # Quellen abrufen, data/ aktualisieren (--no-notify für lokal)
-uv run python -m pipeline reclassify  # gespeicherte Items nach Änderung an topics.yaml neu bewerten
-cd site && npm install && npm run dev     # Frontend lokal
-cd site && npx astro check                # Typ-Check
-cd site && npm run build                  # statischer Build nach site/dist
+uv sync                                         # pipeline dependencies
+uv run pytest                                   # tests
+uv run ruff check . && uv run ruff format .     # lint and format
+uv run python -m pipeline validate              # check config/*.yaml
+uv run python -m pipeline preview               # dry run: kept items and near misses per source
+uv run python -m pipeline preview --source ID   # one source, also if disabled
+uv run python -m pipeline fetch --no-notify     # fetch and update data/ without notifications
+uv run python -m pipeline reclassify            # re-evaluate stored items with the current config
+cd site && npm install && npm run dev           # local site
+cd site && npx astro check                      # type check
+cd site && npm run build                        # static build into site/dist
 ```
 
-## Arbeitsweise
+Use `--data-dir /tmp/some-dir` to try the pipeline without touching `data/`. Use `preview` to tune `min_score`, weights and patterns, and to judge a new source before enabling it.
 
-- Kleine, in sich geschlossene Änderungen. Nach jeder neuen Quelle Tests laufen lassen und das Ergebnis im Frontend prüfen.
-- Vor größeren Änderungen an Architektur oder Datenmodell kurz mit dem Nutzer abstimmen.
-- Keine Commits und kein Push ohne ausdrückliche Aufforderung.
-- Der Cron-Workflow committet generierte Daten selbst (Autor `monitor-bot`). Von Hand werden `data/` und `site/dist/` nicht angefasst.
+## Working agreements
 
-## Offene Entscheidungen
+- Small, self-contained changes. After a change run lint, tests, `validate` and `preview`, and check the site build for frontend changes.
+- Discuss larger changes to architecture or the data model with the maintainer first.
+- Never commit or push without being asked. Never edit files in `data/` by hand: they are generated by the pipeline and committed by the workflow (or by the maintainer after a pipeline run).
+- `site/dist/`, `site/node_modules/` and `.venv/` are ignored.
 
-Entschieden (Standard, später änderbar):
-- `data/` liegt auf `main`, Bot-Commits nur bei Änderungen (ein eigener Branch wurde verworfen, weil er für diese Datenmenge unnötig kompliziert ist)
-- Benachrichtigung über `ntfy.sh` mit schwer erratbarem Themennamen als GitHub-Secret
-- Erster Schnitt: Notebookcheck-RSS, Watchlist, einfaches Astro-Frontend, weitere Quellen danach
+## Setup that needs a human
 
-Noch offen:
-- Einmalig im GitHub-Repo: unter Settings, Pages die Quelle auf "GitHub Actions" stellen, sonst scheitert der Deploy-Job
-- Eigene ntfy-Instanz auf dem Homeserver statt `ntfy.sh`
-- Ob und wann die Claude API für Grenzfälle dazukommt
+- GitHub repository: Settings, Pages, source "GitHub Actions" (otherwise the deploy job fails).
+- Repository secret `NTFY_TOPIC` (name of the ntfy topic, see README).
+
+## Known limits
+
+- Classification is keyword based. Terms that appear only in a comparison (for example "Ryzen AI Max" in an Intel article) can still match. Only an LLM step would fix this, and it is out of scope.
+- Feed windows are short (Notebookcheck about 7 days, ServeTheHome about 6, Phoronix about 3). If the workflow fails for longer, items are lost.
+- Laptop selection does not check per model for a fingerprint reader. The site makes no claim about it.
+- A structured hardware and benchmark database is a possible later extension and not part of the current scope.

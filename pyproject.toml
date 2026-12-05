@@ -1,7 +1,7 @@
 [project]
 name = "linuxlaptopmonitor"
 version = "0.1.0"
-description = "Monitor für Linux-taugliche Laptops (ThinkPad, Framework, Local AI)"
+description = "Monitor for Linux and local AI hardware (laptops, AI workstations)"
 requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.27",

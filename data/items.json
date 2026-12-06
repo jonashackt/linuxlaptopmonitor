@@ -1,5 +1,46 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-06T14:24:29.626898Z",
+    "id": "aafba438af505708",
+    "kind": "news",
+    "published": "2026-12-06T11:05:53Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "GNOME-Focused Moose Local AI App Reaches v1.0",
+    "url": "https://www.phoronix.com/news/GNOME-Moose-1.0",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-06T14:24:29.626898Z",
+    "id": "87ae1b971e5b5c7d",
+    "kind": "news",
+    "published": "2026-12-05T17:57:21Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "Omarchy 4.6 stable released today as the newest release of this Arch Linux distribution focused on local AI integration and a performant, modern experience from AI development to gaming...",
+    "tags": [
+      "linux",
+      "local-ai"
+    ],
+    "title": "Omarchy 4.6 Released WIth More AI Integration, New Apps & Gaming Optimizations",
+    "url": "https://www.phoronix.com/news/Omarchy-4.6",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "laptop"

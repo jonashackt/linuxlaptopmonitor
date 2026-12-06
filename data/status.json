@@ -2,32 +2,32 @@
   "sources": {
     "computerbase": {
       "items": 50,
-      "last_ok": "2026-12-05T14:20:52+00:00",
+      "last_ok": "2026-12-06T14:24:30+00:00",
       "ok": true
     },
     "framework-blog": {
       "items": 0,
-      "last_ok": "2026-12-05T14:20:52+00:00",
+      "last_ok": "2026-12-06T14:24:30+00:00",
       "ok": true
     },
     "notebookcheck-all": {
       "items": 500,
-      "last_ok": "2026-12-05T14:20:52+00:00",
+      "last_ok": "2026-12-06T14:24:30+00:00",
       "ok": true
     },
     "notebookcheck-reviews": {
       "items": 20,
-      "last_ok": "2026-12-05T14:20:52+00:00",
+      "last_ok": "2026-12-06T14:24:30+00:00",
       "ok": true
     },
     "phoronix": {
       "items": 32,
-      "last_ok": "2026-12-05T14:20:52+00:00",
+      "last_ok": "2026-12-06T14:24:30+00:00",
       "ok": true
     },
     "servethehome": {
-      "items": 0,
-      "last_ok": "2026-12-05T14:20:52+00:00",
+      "items": 6,
+      "last_ok": "2026-12-06T14:24:30+00:00",
       "ok": true
     }
   }

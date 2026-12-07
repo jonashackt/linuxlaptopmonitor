@@ -2,6 +2,90 @@
   {
     "category": "",
     "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-07T16:58:40.407675Z",
+    "id": "4335ab180fa3d340",
+    "kind": "news",
+    "published": "2026-12-07T16:27:25Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "For the first time in years, one of Linus Torvalds' laptops has long-term reliability for its WiFi after he uncovered a one-line change to the Ath10k wireless driver. That fix is now merged for the Linux 7.4 kernel and potentially benefiting other wireless adapters too on this Qualcomm Atheros QCA988x / 802.11ac driver...",
+    "tags": [
+      "laptop-generic",
+      "linux"
+    ],
+    "title": "Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi",
+    "url": "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-07T16:58:40.407675Z",
+    "id": "5e16db2ef58d4d80",
+    "kind": "news",
+    "published": "2026-12-07T14:40:53Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "Last month when AMD announced the EPYC 9006 SP7 availability, they also quietly released AOCC 6.0 as the newest version of their in-house LLVM/Clang-derived compiler optimized for Zen CPUs. I haven't yet had the time to try out AOCC 6.0 on the new EPYC 9006 (Zen 6) processors, but for those curious how AOCC 6.0 is performing with Zen 5 CPUs, here is a look on Ryzen AI Max+ \"Strix Halo\" compared t…",
+    "tags": [
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC & Clang",
+    "url": "https://www.phoronix.com/review/amd-aocc-6-halo",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-07T16:58:40.407675Z",
+    "id": "4254c93ad5b38f10",
+    "kind": "news",
+    "published": "2026-12-07T14:00:44Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use the Lunar Lake scheduling model rather than the old Alder Lake model...",
+    "tags": [
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "LLVM Changes Arrow Lake & Panther Lake To Using Lunar Lake Scheduling Model",
+    "url": "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-07T16:58:40.407675Z",
+    "id": "3baf4ec304fb6a39",
+    "kind": "leak",
+    "published": "2026-12-06T16:15:16Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "The first patch surfaced on the Linux kernel mailing list this week for \"Wildcat Lake R\". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while \"Panther Lake R\" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...",
+    "tags": [
+      "linux",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "First Linux Patch Appears For Intel Wildcat Lake R",
+    "url": "https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
       "laptop",
       "workstation"
     ],

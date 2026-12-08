@@ -4,6 +4,119 @@
     "classes": [
       "laptop"
     ],
+    "first_seen": "2026-12-08T16:41:54.169138Z",
+    "id": "eb2258bf5ef2a46d",
+    "kind": "review",
+    "published": "2026-12-08T16:27:00Z",
+    "score": 9,
+    "source": "phoronix",
+    "summary": "With recently having hands-on again with the HP ZBook Ultra G1a powered by the AMD Ryzen AI Max+ PRO 395, as it shipped with Microsoft Windows 11 Pro by default I took the opportunity for a fresh look at the Windows 11 versus Linux performance on this high-end laptop. On Ubuntu 26.10 and even more so when moving to Linux 7.4 and Mesa 26.3-devel, the Strix Halo laptop performance is even stronger…",
+    "tags": [
+      "hp-business",
+      "laptop-generic",
+      "linux",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+    "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+    "watchlist": [
+      "Ryzen AI Max+ PRO laptop",
+      "HP ZBook Ultra G1a"
+    ]
+  },
+  {
+    "category": "Betriebssysteme",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-08T16:41:55.182431Z",
+    "id": "68ed1d5e82d404bc",
+    "kind": "news",
+    "published": "2026-12-08T06:00:00Z",
+    "score": 4,
+    "source": "computerbase",
+    "summary": "Jahrelang musste Linus Torvalds die WLAN-Hardware seines Dell XPS 13 immer wieder von Hand neu starten. Nun hat sich der Linux-Schöpfer des Problems selbst angenommen. Ein „true“ anstelle eines „false“ im Quellcode des Treibers erspart ihm fortan offenbar den lästigen Neustart.",
+    "tags": [
+      "dell-pro",
+      "linux"
+    ],
+    "title": "Jahrelang genervt: Linus Torvalds repariert sein WLAN mit einer Zeile Code",
+    "url": "https://www.computerbase.de/news/betriebssysteme/linux-7-4-torvalds-behebt-jahrelangen-wlan-fehler-mit-einer-zeile-code.100712/",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-08T16:41:54.169138Z",
+    "id": "8fb5de45b84ce77b",
+    "kind": "news",
+    "published": "2026-12-08T01:30:05Z",
+    "score": 6,
+    "source": "phoronix",
+    "summary": "FastFlowLM \"FLM\" is the local AI inference runtime built for NPUs built out of university research and released as open-source while focusing on Ryzen AI NPU support and ultimately the developers joining AMD this past summer. FastFlowLM is what finally made AMD Ryzen AI NPUs useful under Linux since earlier this year. While an open-source project, it turns out there were some non-open-source blob…",
+    "tags": [
+      "linux",
+      "local-ai",
+      "npu",
+      "vendor-amd"
+    ],
+    "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
+    "url": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
+    "watchlist": []
+  },
+  {
+    "category": "AI, Workstation, Blackwell, GB10, Grace, NVIDIA, Spark",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-08T16:41:54.419374Z",
+    "id": "fc2dbd085dac877e",
+    "kind": "review",
+    "published": "2026-12-07T20:33:52Z",
+    "score": 5,
+    "source": "servethehome",
+    "summary": "We test the MSI EdgeXpert MS-C931, a NVIDIA GB10-based 128GB small AI workstation with a fast Arm CPU, Blackwell GPU, and 200G networking The post MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10 appeared first on ServeTheHome .",
+    "tags": [
+      "mini-pc",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "MSI EdgeXpert MS-C931 Review: MSI’s Expert Take on GB10",
+    "url": "https://www.servethehome.com/msi-edgexpert-ms-c931-review-msis-expert-take-on-gb10/",
+    "watchlist": [
+      "NVIDIA DGX Spark / GB10"
+    ]
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-08T16:41:52.129213Z",
+    "id": "a5577feca2d73680",
+    "kind": "news",
+    "published": "2026-12-07T19:41:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Lenovo is now selling a new 14-inch laptop internationally. Available across Europe, East Asia and Southeast Asia, the ThinkBook 14 G10 IWC combines Intel Wildcat Lake processors with an optional 120 Hz display and longer battery life than its Panther Lake-based predecessor that we reviewed earlier this year.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Lenovo releases new 14-inch laptop internationally with 120 Hz display and longer battery life than older model",
+    "url": "https://www.notebookcheck.net/Lenovo-releases-new-14-inch-laptop-internationally-with-120-Hz-display-and-longer-battery-life-than-older-model.1470927.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-07T16:58:40.407675Z",
     "id": "4335ab180fa3d340",
     "kind": "news",

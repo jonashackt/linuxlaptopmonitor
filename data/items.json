@@ -1,5 +1,146 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-09T18:56:37.384217Z",
+    "id": "03bd870b4be7c286",
+    "kind": "news",
+    "published": "2026-12-09T18:45:00Z",
+    "score": 8,
+    "source": "notebookcheck-all",
+    "summary": "At its Amplify 2026 conference, HP has announced an updated version of the ZBook Ultra 14. The new HP ZBook Ultra G3a 14 now comes with AMD Gorgon Halo CPUs, increasing the maximum amount of RAM from 128 to 192 GB - a massive boon for virtualization or agentic AI.",
+    "tags": [
+      "hp-business",
+      "mini-pc",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Now with 192 GB RAM and AMD Gorgon Halo: HP updates ZBook Ultra 14 AI workstation",
+    "url": "https://www.notebookcheck.net/Now-with-192-GB-RAM-and-AMD-Gorgon-Halo-HP-updates-ZBook-Ultra-14-AI-workstation.1473090.0.html",
+    "watchlist": [
+      "HP ZBook Ultra G1a",
+      "AMD Gorgon Halo"
+    ]
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-09T18:56:37.384217Z",
+    "id": "9c8f71a527d60353",
+    "kind": "news",
+    "published": "2026-12-09T18:45:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Ahead of 2027, HP is already announcing the first system with Intel's and AMD's upcoming platforms. The new HP EliteBook X G3 14 is HP's commercial flagship laptop, and it will feature Intel Nova Lake and AMD Medusa Point.",
+    "tags": [
+      "hp-business",
+      "laptop-generic",
+      "vendor-intel",
+      "vendor-amd"
+    ],
+    "title": "New HP EliteBook X G3 is the first Intel Nova Lake and AMD Medusa Point laptop",
+    "url": "https://www.notebookcheck.net/New-HP-EliteBook-X-G3-is-the-first-Intel-Nova-Lake-and-AMD-Medusa-Point-laptop.1473082.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "AI, Mobile, Dell, GB10, RTX Spark, XPS",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-09T18:56:39.915574Z",
+    "id": "097c34d4084b77f9",
+    "kind": "review",
+    "published": "2026-12-09T18:10:42Z",
+    "score": 6,
+    "source": "servethehome",
+    "summary": "Today we are looking at the NVIDIA RTX Spark version of Dell's flagship prosumer laptop, the XPS 16 Creator Edition. With NVIDIA's new silicon at its heart, the Creator Edition is positioned as Dell's most powerful and most premium XPS laptop The post Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop appeared first on ServeTheHome .",
+    "tags": [
+      "dell-pro",
+      "laptop-generic",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop",
+    "url": "https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/",
+    "watchlist": [
+      "NVIDIA DGX Spark / GB10"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-09T18:56:39.608641Z",
+    "id": "e500c008cf10705c",
+    "kind": "review",
+    "published": "2026-12-09T15:12:04Z",
+    "score": 12,
+    "source": "phoronix",
+    "summary": "While the GMKtec EVO-X2 Strix Halo mini PC was in the lab for review, in addition to looking at the Windows 11 vs. Ubuntu 26.10 performance on it, I also checked out how a few popular Linux distributions were competing on this Ryzen AI Max+ mini PC. To little surprise, running the Arch Linux based CachyOS helped squeeze additional performance out of this neat little PC.",
+    "tags": [
+      "linux",
+      "mini-pc",
+      "mini-pc-vendors",
+      "ai-desktops",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC",
+    "url": "https://www.phoronix.com/review/gmktec-linux-distros",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-09T18:56:39.608641Z",
+    "id": "6827691e4c233291",
+    "kind": "news",
+    "published": "2026-12-09T14:37:44Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "Open-IOV is a new open-source project providing an open-source, clean-room virtualization layer for NVIDIA GPUs. Open-IOV allows the unmodified NVIDIA Linux drivers to run within VMs while enjoying CUDA, OpenGL, Vulkan, and other typical NVIDIA GPU acceleration support without needing any NVIDIA vGPU licenses, GeForce GPU restrictions, etc. Open-IOV works by implementing the NVIDIA GSP and GSP-RM…",
+    "tags": [
+      "linux",
+      "cuda",
+      "vulkan",
+      "vendor-nvidia"
+    ],
+    "title": "Open-IOV Enabling NVIDIA vGPU Support With Unmodified NVIDIA Linux Driver Stack",
+    "url": "https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-09T18:56:37.384217Z",
+    "id": "7a8d6992f0d0dec9",
+    "kind": "news",
+    "published": "2026-12-09T07:28:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Aoostar has refreshed the Maco H255 and launched it under a new name in China: the Work H255. All the core specs remain the same, and it's just the chassis design that has seen a notable change. The AMD mini PC still retains the OCuLink port, dual 2.5GbE ports, and triple M.2 slots.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-amd"
+    ],
+    "title": "Refreshed AMD mini PC launches with triple M.2 slots, OCuLink, and dual 2.5GbE ports",
+    "url": "https://www.notebookcheck.net/Refreshed-AMD-mini-PC-launches-with-triple-M-2-slots-OCuLink-and-dual-2-5GbE-ports.1472689.0.html",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop"

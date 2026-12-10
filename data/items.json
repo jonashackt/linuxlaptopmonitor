@@ -1,5 +1,112 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-10T20:52:02.223789Z",
+    "id": "8aef7bacb06e7186",
+    "kind": "news",
+    "published": "2026-12-10T20:43:19Z",
+    "score": 4,
+    "source": "phoronix",
+    "summary": "The Apple Device Tree (DT) updates were sent out today to the SoC tree for queuing ahead of the Linux 7.5 merge window opening up around the holidays. Notable this cycle is more Apple Silicon M4 and M5 enablement...",
+    "tags": [
+      "linux",
+      "apple-reference"
+    ],
+    "title": "Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro",
+    "url": "https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-10T20:51:59.690974Z",
+    "id": "9680e31fc5eec946",
+    "kind": "news",
+    "published": "2026-12-10T19:18:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Slimbook has revealed its new Evo 14 and Evo 15 laptops, equipped with up to 128 GB RAM and a powerful Ryzen AI 9 HX 470 \"Gorgon Point\" APU. The laptop also features a healthy array of ports, including gigabit Ethernet.",
+    "tags": [
+      "linux-laptop-vendors",
+      "laptop-generic",
+      "vendor-amd"
+    ],
+    "title": "Up to 128 GB RAM: Powerful laptops arrive with 12-core AMD Zen 5 APU and lots of ports",
+    "url": "https://www.notebookcheck.net/Up-to-128-GB-RAM-Powerful-laptops-arrive-with-12-core-AMD-Zen-5-APU-and-lots-of-ports.1473320.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-10T20:51:59.690974Z",
+    "id": "df7e89a47bff1d0d",
+    "kind": "news",
+    "published": "2026-12-10T14:20:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "As part of the announcement of the new HP EliteBook X G3i, HP already revealed a key specification of the upcoming Intel Nova Lake platform: Its NPU performance.",
+    "tags": [
+      "hp-business",
+      "npu",
+      "vendor-intel"
+    ],
+    "title": "40 percent faster: HP reveals Intel Nova Lake mobile NPU TOPS performance",
+    "url": "https://www.notebookcheck.net/40-percent-faster-HP-reveals-Intel-Nova-Lake-mobile-NPU-TOPS-performance.1474224.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-10T20:51:59.690974Z",
+    "id": "aa8ec4199acfcd71",
+    "kind": "news",
+    "published": "2026-12-10T03:21:00Z",
+    "score": 8,
+    "source": "notebookcheck-all",
+    "summary": "HP has introduced a new high-performance mini PC, Z2 Mini G3a, which comes equipped with up to the monstrous AMD Ryzen AI Max+ PRO 495 APU paired with up to 192 GB of RAM. A healthy array of ports are also on offer, including a duo of Thunderbolt 4 ports.",
+    "tags": [
+      "mini-pc",
+      "ai-desktops",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "AMD-powered mini PC revealed with up to 192 GB RAM and beastly Radeon 8065S iGPU",
+    "url": "https://www.notebookcheck.net/AMD-powered-mini-PC-revealed-with-up-to-192-GB-RAM-and-beastly-Radeon-8065S-iGPU.1473135.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-10T20:51:59.690974Z",
+    "id": "53a82001afb72337",
+    "kind": "news",
+    "published": "2026-12-10T00:27:00Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "System76 has introduced two new Linux-based mini PCs with the Meerkat branding. Dubbed the Meerkat Core and Meerkat Ultra, the new mini PCs come equipped with up to a 16-core CPU, 96 GB RAM, and a healthy array of ports.",
+    "tags": [
+      "linux-laptop-vendors",
+      "linux",
+      "mini-pc"
+    ],
+    "title": "Ultra-compact Linux mini PC with up to 96 GB RAM and 16 TB storage arrives on shelves",
+    "url": "https://www.notebookcheck.net/Ultra-compact-Linux-mini-PC-with-up-to-96-GB-RAM-and-16-TB-storage-arrives-on-shelves.1472033.0.html",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "laptop",

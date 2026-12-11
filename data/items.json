@@ -1,5 +1,132 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-11T21:57:04.527333Z",
+    "id": "62a3ef06c3d0f9bf",
+    "kind": "news",
+    "published": "2026-12-11T18:28:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Dell has started selling a new 14-inch laptop in the US. Also available in Canada, the Dell Pro 14 Essential PV14265 combines various configuration options with a 120 Hz display and user-upgradeable memory.",
+    "tags": [
+      "dell-pro",
+      "laptop-generic"
+    ],
+    "title": "Dell releases new 14-inch laptop in the US with 120 Hz display",
+    "url": "https://www.notebookcheck.net/Dell-releases-new-14-inch-laptop-in-the-US-with-120-Hz-display.1475257.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-11T21:57:04.527333Z",
+    "id": "945e59da4660cbff",
+    "kind": "news",
+    "published": "2026-12-11T18:07:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Lenovo has launched the Panther Lake-equipped Ruitian 14 in China. It has a spec sheet very similar to that of the IdeaPad Slim 5i 14IPH11 released for the global market, but with 64GB of DDR5 RAM support.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Panther Lake-powered 14-inch Lenovo laptop launches with 120Hz display and 64GB RAM support",
+    "url": "https://www.notebookcheck.net/Panther-Lake-powered-14-inch-Lenovo-laptop-launches-with-120Hz-display-and-64GB-RAM-support.1474966.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-11T21:57:04.527333Z",
+    "id": "e8b189df1f998df9",
+    "kind": "news",
+    "published": "2026-12-11T16:55:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "GPD says the GPDTool software that ships with the WIN Max 3 can freeze its Strix Halo handheld and make the keyboard lag. The fix is GPDTool 1.70, but owners have to install it manually because version 1.66 turned off automatic updates.",
+    "tags": [
+      "laptop-generic",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "GPD's Strix Halo handheld laptop has a freezing bug, and the fix isn't automatic",
+    "url": "https://www.notebookcheck.net/GPD-s-Strix-Halo-handheld-laptop-has-a-freezing-bug-and-the-fix-isn-t-automatic.1475079.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-11T21:57:06.832521Z",
+    "id": "0085ed1fd10e06ec",
+    "kind": "news",
+    "published": "2026-12-11T16:20:15Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "AMD published an interesting blog post today on one of their newer software projects this year MOAT, which is short for Migration Orchestration via Automated Translation...",
+    "tags": [
+      "rocm",
+      "cuda",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+    "url": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-11T21:57:06.832521Z",
+    "id": "3ef8dfc57bbc1fda",
+    "kind": "news",
+    "published": "2026-12-11T13:55:09Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "Intel LPMD 0.1.1 released on Thursday and while it may not appear exciting given just a minor version bump, it's actually packing a lot of new features for further enhancing modern Intel Linux laptops...",
+    "tags": [
+      "laptop-generic",
+      "linux",
+      "vendor-intel"
+    ],
+    "title": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
+    "url": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-11T21:57:04.527333Z",
+    "id": "f1f3650bb1046f63",
+    "kind": "news",
+    "published": "2026-12-11T07:52:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Colorful has listed the Air 14 Ultra 2026 on JD.com ahead of its December 20 sale. The 14-inch laptop weighs 960 g and is powered by Intel's latest Panther Lake chips.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Premium lightweight laptop with 32 GB RAM, 16-core CPU and 2.8K OLED screen goes up for preorder",
+    "url": "https://www.notebookcheck.net/Premium-lightweight-laptop-with-32-GB-RAM-16-core-CPU-and-2-8K-OLED-screen-goes-up-for-preorder.1474699.0.html",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop",

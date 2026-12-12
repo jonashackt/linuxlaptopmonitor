@@ -4,6 +4,48 @@
     "classes": [
       "laptop"
     ],
+    "first_seen": "2026-12-12T20:43:04.334920Z",
+    "id": "d36e15e706bab9a8",
+    "kind": "news",
+    "published": "2026-12-12T00:00:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Dell has started selling a new 15-inch laptop internationally. Equipped with a built-in number pad, the Dell Pro Essential 15 PV15261 can also be configured with a range of Intel Wildcat Lake processors complemented by DDR5 RAM and an M.2 2230 SSD.",
+    "tags": [
+      "dell-pro",
+      "laptop-generic",
+      "vendor-intel"
+    ],
+    "title": "Dell releases new 15-inch laptop with Intel Wildcat Lake and up to 32 GB RAM",
+    "url": "https://www.notebookcheck.net/Dell-releases-new-15-inch-laptop-with-Intel-Wildcat-Lake-and-up-to-32-GB-RAM.1475258.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-12T20:43:04.334920Z",
+    "id": "99436e89c82a9cbb",
+    "kind": "news",
+    "published": "2026-12-11T23:00:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Dell has released a new budget laptop globally. Featuring Intel Wildcat Lake processors, the Dell Pro 14 Essential PV14261 also supports user-upgradeable RAM, storage and an optional 120 Hz display.",
+    "tags": [
+      "dell-pro",
+      "laptop-generic",
+      "vendor-intel"
+    ],
+    "title": "Dell releases new budget laptop with Intel Wildcat Lake and 120 Hz display",
+    "url": "https://www.notebookcheck.net/Dell-releases-new-budget-laptop-with-Intel-Wildcat-Lake-and-120-Hz-display.1475255.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
     "first_seen": "2026-12-11T21:57:04.527333Z",
     "id": "62a3ef06c3d0f9bf",
     "kind": "news",
@@ -210,6 +252,30 @@
     "title": "AMD-powered mini PC revealed with up to 192 GB RAM and beastly Radeon 8065S iGPU",
     "url": "https://www.notebookcheck.net/AMD-powered-mini-PC-revealed-with-up-to-192-GB-RAM-and-beastly-Radeon-8065S-iGPU.1473135.0.html",
     "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-12T20:43:04.334920Z",
+    "id": "4e5c31ab2893d9e9",
+    "kind": "news",
+    "published": "2026-12-10T03:21:00Z",
+    "score": 8,
+    "source": "notebookcheck-all",
+    "summary": "HP has introduced a new high-performance mini PC, Z2 Mini G3a, which comes equipped with up to the monstrous AMD Ryzen AI Max+ PRO 495 APU paired with up to 192 GB of RAM. A healthy array of ports are also on offer, including a duo of Thunderbolt 4 ports.",
+    "tags": [
+      "mini-pc",
+      "ai-desktops",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "192 GB RAM: Powerful mini PC arrives with AMD Gorgon Halo APUs and tons of I/O",
+    "url": "https://www.notebookcheck.net/192-GB-RAM-Powerful-mini-PC-arrives-with-AMD-Gorgon-Halo-APUs-and-tons-of-I-O.1473135.0.html",
+    "watchlist": [
+      "AMD Gorgon Halo"
+    ]
   },
   {
     "category": "news",

@@ -1,5 +1,105 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-13T19:54:45.262727Z",
+    "id": "b78354e9aa096d97",
+    "kind": "news",
+    "published": "2026-12-13T16:01:34Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "This page provides reviews and other infos about the series Lenovo ThinkPad T16g.",
+    "tags": [
+      "thinkpad"
+    ],
+    "title": "Lenovo ThinkPad T16g Series - Reviews",
+    "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-T16g-Series-Reviews.1477531.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-13T19:54:45.262727Z",
+    "id": "cd85dc21c56ca2f7",
+    "kind": "news",
+    "published": "2026-12-13T16:01:31Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "This page provides reviews and specifications about the Lenovo ThinkPad T16g G3 of the series ThinkPad T16g.",
+    "tags": [
+      "thinkpad"
+    ],
+    "title": "Lenovo ThinkPad T16g G3 - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-T16g-G3-Reviews-and-Specs.1477518.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-13T19:54:45.262727Z",
+    "id": "a996e0e7e75634ab",
+    "kind": "news",
+    "published": "2026-12-13T14:53:54Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "This page provides reviews and specifications about the Lenovo ThinkPad L16 G3, Intel of the series ThinkPad L16 Gen 3.",
+    "tags": [
+      "thinkpad",
+      "vendor-intel"
+    ],
+    "title": "Lenovo ThinkPad L16 G3, Intel - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-L16-G3-Intel-Reviews-and-Specs.1477368.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-13T19:54:47.243452Z",
+    "id": "aec4981e9a569776",
+    "kind": "news",
+    "published": "2026-12-13T11:29:21Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "AMD's FastFlowLM 1.0.16 released on Friday for this open-source software now part of ROCm and intended for running LLMs on Ryzen AI NPUs. FastFlowLM made for a very exciting year for Linux users in finally making the Ryzen AI NPUs useful on Linux and recently fully open-sourcing the driver stack. This year also brought their v1.0 release as they became integrated with ROCm. Before rounding out th…",
+    "tags": [
+      "linux",
+      "rocm",
+      "vendor-amd"
+    ],
+    "title": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
+    "url": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-13T19:54:45.262727Z",
+    "id": "8efbe315754ffdb0",
+    "kind": "news",
+    "published": "2026-12-13T09:27:24Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "This page provides reviews and specifications about the Lenovo ThinkPad L14 Gen 7 Intel of the series ThinkPad L14 Gen 7.",
+    "tags": [
+      "thinkpad",
+      "vendor-intel"
+    ],
+    "title": "Lenovo ThinkPad L14 Gen 7 Intel - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-L14-Gen-7-Intel-Reviews-and-Specs.1477058.0.html",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "laptop"

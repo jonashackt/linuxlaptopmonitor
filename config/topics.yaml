@@ -306,3 +306,13 @@ topics:
     label: Single-board computers and NAS
     weight: -3
     patterns: ['raspberry pi', 'single-board', '\bsbcs?\b', 'jetson', '\bnas\b']
+
+  # Spec-sheet launch announcements for generic laptops ("Dell releases new 15-inch laptop").
+  # Only the title is checked (^[^\n]*), so they lose the point generic laptop news earns but
+  # keep anything with real evidence (ThinkPad, Linux, local AI, ...).
+  - id: noise-laptop-launch
+    label: Generic laptop launch announcements
+    weight: -2
+    patterns:
+      - '^[^\n]*\b(releases?|unveils?) (a |an )?(new|budget|refreshed)\b[^\n]*\blaptops?\b'
+      - '^[^\n]*\blaptops?\b[^\n]*\b(launch(es|ed)?|goes (up )?(on sale|for pre-?order)|teased|ahead of launch)\b'

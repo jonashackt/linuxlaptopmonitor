@@ -66,6 +66,11 @@ def test_classes_and_kind(config, title, classes, kind):
     assert item.kind == kind
 
 
+def test_launch_noise_keeps_laptops_with_real_evidence(config):
+    item = classify(make_item("Lenovo releases new ThinkPad laptop with Linux support"), config)
+    assert is_relevant(item, config)
+
+
 def test_there_is_no_third_class(config):
     assert [c.id for c in config.topics.classes] == ["laptop", "workstation"]
     item = classify(make_item("ROCm 7 improves llama.cpp on Strix Halo"), config)
@@ -85,6 +90,9 @@ def test_there_is_no_third_class(config):
         "New mini PC with Intel N100 and 16 GB RAM",
         "Some laptop gets a 50 TOPS NPU",
         "Powerful Panther Lake NAS line arrives with 10GbE",
+        "Dell releases new 15-inch laptop with Intel Wildcat Lake and up to 32 GB RAM",
+        "Panther Lake-powered 14-inch Lenovo laptop launches with 120Hz display",
+        "Premium lightweight laptop with 32 GB RAM goes up for preorder",
     ],
 )
 def test_noise_is_not_relevant(config, title):

@@ -5,27 +5,6 @@
       "laptop"
     ],
     "first_seen": "2026-12-14T15:32:17.123435Z",
-    "id": "763140b5497771fe",
-    "kind": "news",
-    "published": "2026-12-14T15:26:00Z",
-    "score": 3,
-    "source": "notebookcheck-all",
-    "summary": "Dell has started selling a new budget laptop internationally. Featuring a 15-inch display, the Dell Pro 15 Essential PV15266 combines a built-in number pad with a choice of batteries and up to five AMD Ryzen processors.",
-    "tags": [
-      "dell-pro",
-      "laptop-generic",
-      "vendor-amd"
-    ],
-    "title": "Dell releases new budget laptop internationally with 15-inch display",
-    "url": "https://www.notebookcheck.net/Dell-releases-new-budget-laptop-internationally-with-15-inch-display.1478557.0.html",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-14T15:32:17.123435Z",
     "id": "f1e45f99c5a8322d",
     "kind": "news",
     "published": "2026-12-14T15:11:00Z",
@@ -274,89 +253,6 @@
     "classes": [
       "laptop"
     ],
-    "first_seen": "2026-12-12T20:43:04.334920Z",
-    "id": "d36e15e706bab9a8",
-    "kind": "news",
-    "published": "2026-12-12T00:00:00Z",
-    "score": 3,
-    "source": "notebookcheck-all",
-    "summary": "Dell has started selling a new 15-inch laptop internationally. Equipped with a built-in number pad, the Dell Pro Essential 15 PV15261 can also be configured with a range of Intel Wildcat Lake processors complemented by DDR5 RAM and an M.2 2230 SSD.",
-    "tags": [
-      "dell-pro",
-      "laptop-generic",
-      "vendor-intel"
-    ],
-    "title": "Dell releases new 15-inch laptop with Intel Wildcat Lake and up to 32 GB RAM",
-    "url": "https://www.notebookcheck.net/Dell-releases-new-15-inch-laptop-with-Intel-Wildcat-Lake-and-up-to-32-GB-RAM.1475258.0.html",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-12T20:43:04.334920Z",
-    "id": "99436e89c82a9cbb",
-    "kind": "news",
-    "published": "2026-12-11T23:00:00Z",
-    "score": 3,
-    "source": "notebookcheck-all",
-    "summary": "Dell has released a new budget laptop globally. Featuring Intel Wildcat Lake processors, the Dell Pro 14 Essential PV14261 also supports user-upgradeable RAM, storage and an optional 120 Hz display.",
-    "tags": [
-      "dell-pro",
-      "laptop-generic",
-      "vendor-intel"
-    ],
-    "title": "Dell releases new budget laptop with Intel Wildcat Lake and 120 Hz display",
-    "url": "https://www.notebookcheck.net/Dell-releases-new-budget-laptop-with-Intel-Wildcat-Lake-and-120-Hz-display.1475255.0.html",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-11T21:57:04.527333Z",
-    "id": "62a3ef06c3d0f9bf",
-    "kind": "news",
-    "published": "2026-12-11T18:28:00Z",
-    "score": 3,
-    "source": "notebookcheck-all",
-    "summary": "Dell has started selling a new 14-inch laptop in the US. Also available in Canada, the Dell Pro 14 Essential PV14265 combines various configuration options with a 120 Hz display and user-upgradeable memory.",
-    "tags": [
-      "dell-pro",
-      "laptop-generic"
-    ],
-    "title": "Dell releases new 14-inch laptop in the US with 120 Hz display",
-    "url": "https://www.notebookcheck.net/Dell-releases-new-14-inch-laptop-in-the-US-with-120-Hz-display.1475257.0.html",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-11T21:57:04.527333Z",
-    "id": "945e59da4660cbff",
-    "kind": "news",
-    "published": "2026-12-11T18:07:00Z",
-    "score": 4,
-    "source": "notebookcheck-all",
-    "summary": "Lenovo has launched the Panther Lake-equipped Ruitian 14 in China. It has a spec sheet very similar to that of the IdeaPad Slim 5i 14IPH11 released for the global market, but with 64GB of DDR5 RAM support.",
-    "tags": [
-      "laptop-generic",
-      "intel-ai",
-      "vendor-intel"
-    ],
-    "title": "Panther Lake-powered 14-inch Lenovo laptop launches with 120Hz display and 64GB RAM support",
-    "url": "https://www.notebookcheck.net/Panther-Lake-powered-14-inch-Lenovo-laptop-launches-with-120Hz-display-and-64GB-RAM-support.1474966.0.html",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
     "first_seen": "2026-12-11T21:57:04.527333Z",
     "id": "e8b189df1f998df9",
     "kind": "news",
@@ -415,27 +311,6 @@
     ],
     "title": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
     "url": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-11T21:57:04.527333Z",
-    "id": "f1f3650bb1046f63",
-    "kind": "news",
-    "published": "2026-12-11T07:52:00Z",
-    "score": 4,
-    "source": "notebookcheck-all",
-    "summary": "Colorful has listed the Air 14 Ultra 2026 on JD.com ahead of its December 20 sale. The 14-inch laptop weighs 960 g and is powered by Intel's latest Panther Lake chips.",
-    "tags": [
-      "laptop-generic",
-      "intel-ai",
-      "vendor-intel"
-    ],
-    "title": "Premium lightweight laptop with 32 GB RAM, 16-core CPU and 2.8K OLED screen goes up for preorder",
-    "url": "https://www.notebookcheck.net/Premium-lightweight-laptop-with-32-GB-RAM-16-core-CPU-and-2-8K-OLED-screen-goes-up-for-preorder.1474699.0.html",
     "watchlist": []
   },
   {
@@ -803,27 +678,6 @@
     ]
   },
   {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-08T16:41:52.129213Z",
-    "id": "a5577feca2d73680",
-    "kind": "news",
-    "published": "2026-12-07T19:41:00Z",
-    "score": 4,
-    "source": "notebookcheck-all",
-    "summary": "Lenovo is now selling a new 14-inch laptop internationally. Available across Europe, East Asia and Southeast Asia, the ThinkBook 14 G10 IWC combines Intel Wildcat Lake processors with an optional 120 Hz display and longer battery life than its Panther Lake-based predecessor that we reviewed earlier this year.",
-    "tags": [
-      "laptop-generic",
-      "intel-ai",
-      "vendor-intel"
-    ],
-    "title": "Lenovo releases new 14-inch laptop internationally with 120 Hz display and longer battery life than older model",
-    "url": "https://www.notebookcheck.net/Lenovo-releases-new-14-inch-laptop-internationally-with-120-Hz-display-and-longer-battery-life-than-older-model.1470927.0.html",
-    "watchlist": []
-  },
-  {
     "category": "",
     "classes": [
       "laptop"
@@ -968,27 +822,6 @@
     ],
     "title": "New 14-inch Linux laptop offers up to 128 GB RAM, 3K display and 80 Wh battery",
     "url": "https://www.notebookcheck.net/New-14-inch-Linux-laptop-offers-up-to-128-GB-RAM-3K-display-and-80-Wh-battery.1468406.0.html",
-    "watchlist": []
-  },
-  {
-    "category": "news",
-    "classes": [
-      "laptop"
-    ],
-    "first_seen": "2026-12-05T12:55:29.251746Z",
-    "id": "4e93e0ffff17191b",
-    "kind": "news",
-    "published": "2026-12-05T01:51:00Z",
-    "score": 4,
-    "source": "notebookcheck-all",
-    "summary": "After being first revealed a few months ago, Colorful has once again teased its upcoming Air 14 Ultra laptop with a powerful Panther Lake CPU paired with 32 GB of RAM. The laptop also features a 120 Hz OLED display with 100% DCI-P3 coverage.",
-    "tags": [
-      "laptop-generic",
-      "intel-ai",
-      "vendor-intel"
-    ],
-    "title": "Premium lightweight laptop with 32 GB RAM and 16-core CPU gets teased ahead of launch",
-    "url": "https://www.notebookcheck.net/Premium-lightweight-laptop-with-32-GB-RAM-and-16-core-CPU-gets-teased-ahead-of-launch.1468079.0.html",
     "watchlist": []
   },
   {

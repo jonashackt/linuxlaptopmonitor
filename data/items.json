@@ -1,5 +1,47 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-14T22:35:35.826853Z",
+    "id": "5a89c6a0b5986a5b",
+    "kind": "review",
+    "published": "2026-12-14T21:38:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "HP has announced the first laptop with Intel's upcoming 2027 Intel Nova Lake platform. We were able to take a closer look at the new HP EliteBook X G3i with this initial hands-on review.",
+    "tags": [
+      "hp-business",
+      "laptop-generic",
+      "vendor-intel"
+    ],
+    "title": "The first Intel Nova Lake laptop: HP EliteBook X G3i hands-on",
+    "url": "https://www.notebookcheck.net/The-first-Intel-Nova-Lake-laptop-HP-EliteBook-X-G3i-hands-on.1478908.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "reviews",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T22:35:35.826853Z",
+    "id": "1c31ae92d1591d3f",
+    "kind": "review",
+    "published": "2026-12-14T17:46:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "No AC adapter required. | It may not look like much at first, but the Beelink EQi with Intel Wildcat is one of the best 4K streaming solutions for users on tighter budgets while still offering plenty of expandability options.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-intel"
+    ],
+    "title": "Beelink EQi Wildcat Lake review: One of the most efficient mini PCs for 4K streaming",
+    "url": "https://www.notebookcheck.net/Beelink-EQi-Wildcat-Lake-review-One-of-the-most-efficient-mini-PCs-for-4K-streaming.1473125.0.html",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "laptop"

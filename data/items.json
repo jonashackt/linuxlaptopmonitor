@@ -1,5 +1,111 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "763140b5497771fe",
+    "kind": "news",
+    "published": "2026-12-14T15:26:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Dell has started selling a new budget laptop internationally. Featuring a 15-inch display, the Dell Pro 15 Essential PV15266 combines a built-in number pad with a choice of batteries and up to five AMD Ryzen processors.",
+    "tags": [
+      "dell-pro",
+      "laptop-generic",
+      "vendor-amd"
+    ],
+    "title": "Dell releases new budget laptop internationally with 15-inch display",
+    "url": "https://www.notebookcheck.net/Dell-releases-new-budget-laptop-internationally-with-15-inch-display.1478557.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "f1e45f99c5a8322d",
+    "kind": "news",
+    "published": "2026-12-14T15:11:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "A Lenovo ThinkPad built for Windows on Arm can now boot a desktop based on the open-source core of macOS 26.5. PureDarwin’s first release in eight years runs from a USB stick on the ThinkPad X13s, complete with Wi-Fi and hardware-accelerated graphics. The developers even got SuperTuxKart running on its Snapdragon chip, although the race is a quiet one for now.",
+    "tags": [
+      "thinkpad"
+    ],
+    "title": "Free operating system based on Apple’s kernel returns after eight years",
+    "url": "https://www.notebookcheck.net/Free-operating-system-based-on-Apple-s-kernel-returns-after-eight-years.1478498.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "c5e077547027891a",
+    "kind": "benchmark",
+    "published": "2026-12-14T04:14:59Z",
+    "score": 11,
+    "source": "notebookcheck-all",
+    "summary": "This review roundup covers the Dell XPS 16 Creator Edition DX16263, a 16-inch workstation with an NVIDIA RTX Spark N1X chip and a 120 Hz Tandem OLED touchscreen. The featured reviews examine its shared-memory design and benchmark it against competing laptops in creative applications, local AI workloads, and gaming.",
+    "tags": [
+      "dell-pro",
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "local-ai",
+      "vendor-nvidia"
+    ],
+    "title": "Dell XPS 16 Creator Edition DX16263 - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Dell-XPS-16-Creator-Edition-DX16263-Reviews-and-Specs.1478139.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "707bf7068e73981e",
+    "kind": "review",
+    "published": "2026-12-14T03:15:37Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Reviews of the Acer Predator Atlas 8 pair Tech Spurt’s favorable verdict with a 70% score from 01Net. The Windows gaming handheld features an 8-inch, 120 Hz touchscreen and Intel Arc B370 integrated graphics.",
+    "tags": [
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Acer Predator Atlas 8 - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Acer-Predator-Atlas-8-Reviews-and-Specs.1477927.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T15:32:19.294568Z",
+    "id": "655daef6774c6ce2",
+    "kind": "news",
+    "published": "2026-12-13T20:12:02Z",
+    "score": 4,
+    "source": "phoronix",
+    "summary": "Gravity Linux was announced a few months back as a new Linux distribution aiming for a nicer Apple Silicon experience especially among the M4 hardware and later where Asahi Linux is still enabling and then especially compared to the mainline Linux kernel state. Like Aurora Silicon, Gravity Linux is also leveraging AI for trying to get ahead in the Apple Silicon Linux race...",
+    "tags": [
+      "linux",
+      "apple-reference"
+    ],
+    "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+    "url": "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop"
@@ -58,6 +164,49 @@
     "watchlist": []
   },
   {
+    "category": "external reviews",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "d072f87a802444c1",
+    "kind": "news",
+    "published": "2026-12-13T14:02:22Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Reviews of the HP OmniBook Ultra 16-bk0013dx praise its power efficiency, aluminum chassis, and graphics performance for creative work. Reviewers caution that its $3,200 price and 32 GB of soldered memory make this configuration a poor fit for demanding local AI workloads.",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "HP OmniBook Ultra 16-bk0013dx - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/HP-OmniBook-Ultra-16-bk0013dx-Reviews-and-Specs.1477306.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "dd67d8782a7b9c2e",
+    "kind": "review",
+    "published": "2026-12-13T11:52:11Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "This review roundup and specification guide covers the Asus ProArt P14 H7407, a 14-inch creator laptop powered by Nvidia’s RTX Spark N1X. Reviewers praise its bright Tandem OLED touchscreen, portability, and ability to run large AI models locally, while flagging its high price and potential Windows on ARM compatibility issues.",
+    "tags": [
+      "laptop-generic",
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "vendor-nvidia"
+    ],
+    "title": "Asus ProArt P14 H7407 - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Asus-ProArt-P14-H7407-Reviews-and-Specs.1477244.0.html",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop",
@@ -97,6 +246,27 @@
     ],
     "title": "Lenovo ThinkPad L14 Gen 7 Intel - Reviews and Specs",
     "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-L14-Gen-7-Intel-Reviews-and-Specs.1477058.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-14T15:32:17.123435Z",
+    "id": "9978c37cdac95910",
+    "kind": "news",
+    "published": "2026-12-13T08:22:21Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "The Lenovo Yoga 9n 2-in-1 16N1X11 averages 80% across three reviews, earning praise for its 16-inch OLED touchscreen, stylus support and convertible design. Reviewers differ on the value of Nvidia’s RTX Spark platform: its local AI capabilities stand out, but gaming performance, battery life and price temper the recommendation.",
+    "tags": [
+      "nvidia-gb10",
+      "local-ai",
+      "vendor-nvidia"
+    ],
+    "title": "Lenovo Yoga 9n 2-in-1 16N1X11 - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Lenovo-Yoga-9n-2-in-1-16N1X11-Reviews-and-Specs.1476912.0.html",
     "watchlist": []
   },
   {

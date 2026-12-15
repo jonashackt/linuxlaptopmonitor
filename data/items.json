@@ -2,6 +2,102 @@
   {
     "category": "",
     "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-15T15:51:07.559743Z",
+    "id": "6dab8e1034819f27",
+    "kind": "news",
+    "published": "2026-12-15T14:58:35Z",
+    "score": 6,
+    "source": "phoronix",
+    "summary": "While the Nova driver is being worked on by NVIDIA, Red Hat, and others as the future baseline NVIDIA Linux kernel graphics driver upstream, Nouveau continues seeing some occasional enhancements for this existing open-source kernel graphics driver. Red Hat's David Airlie has worked out a new patch series to reduce waking up NVIDIA GPUs so often, primarily in the case of multi-GPU laptops where th…",
+    "tags": [
+      "laptop-generic",
+      "linux",
+      "multi-gpu",
+      "vendor-nvidia"
+    ],
+    "title": "Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often",
+    "url": "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-15T15:51:05.408364Z",
+    "id": "0568f5c76a940384",
+    "kind": "news",
+    "published": "2026-12-15T06:57:00Z",
+    "score": 15,
+    "source": "notebookcheck-all",
+    "summary": "Palit has announced its first mini PC with an Nvidia RTX Spark N1X chip, a 20-core Grace CPU and up to 128 GB of unified memory. The system runs Windows 11 and supports local AI processing.",
+    "tags": [
+      "mini-pc",
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "unified-memory",
+      "local-ai",
+      "cuda",
+      "vendor-nvidia"
+    ],
+    "title": "Powerful RTX Spark mini PC unveiled with up to 128 GB RAM and 6,144 CUDA cores",
+    "url": "https://www.notebookcheck.net/Powerful-RTX-Spark-mini-PC-unveiled-with-up-to-128-GB-RAM-and-6-144-CUDA-cores.1478912.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-15T15:51:05.408364Z",
+    "id": "59709889de8c8081",
+    "kind": "news",
+    "published": "2026-12-15T06:40:00Z",
+    "score": 8,
+    "source": "notebookcheck-all",
+    "summary": "One configuration of the Lenovo ThinkCentre X Ultra, an RTX Spark mini PC rival, is now available for purchase. The AMD Ryzen AI Max+ 388, a powerful Strix Halo processor with a capable Radeon 8060S iGPU, powers it, and it has 64GB of RAM, 4TB of storage, and a 10GbE port.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "nvidia-gb10",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "Powerful AMD-equipped Lenovo mini PC with 10GbE and 64GB RAM becomes available for purchase",
+    "url": "https://www.notebookcheck.net/Powerful-AMD-equipped-Lenovo-mini-PC-with-10GbE-and-64GB-RAM-becomes-available-for-purchase.1479473.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "reviews",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-15T15:51:05.408364Z",
+    "id": "5cee04f65cfbd81d",
+    "kind": "review",
+    "published": "2026-12-14T23:34:00Z",
+    "score": 14,
+    "source": "notebookcheck-all",
+    "summary": "Local AI powerhouse. | The Asus ProArt GR1X is one of the first desktop systems powered by the latest Nvidia RTX Spark N1X SoC and up to 128 GB RAM for all your local AI workloads. How does it perform compared to the laptop implementations, and is it worth the additional price over AMD's Strix Halo systems?",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "local-ai",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "Asus ProArt GR1X Mini-PC Review - Nvidia's RTX Spark debut in a desktop",
+    "url": "https://www.notebookcheck.net/Asus-ProArt-GR1X-Mini-PC-Review-Nvidia-s-RTX-Spark-debut-in-a-desktop.1449871.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
       "laptop"
     ],
     "first_seen": "2026-12-14T22:35:35.826853Z",

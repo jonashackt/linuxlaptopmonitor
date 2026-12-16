@@ -1,5 +1,94 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T01:08:46.858341Z",
+    "id": "82605094e1261340",
+    "kind": "news",
+    "published": "2026-12-16T00:35:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "Lenovo has officially released one of its most powerful compact desktops. Available internationally in Europe and Japan, the ThinkCentre X Ultra combines AMD's Gorgon Halo or Strix Halo architectures with up to 128 GB of RAM and 10 Gigabit Ethernet.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Lenovo releases powerful new mini-PC internationally with 128 GB RAM, 10 GbE and AMD Gorgon Halo",
+    "url": "https://www.notebookcheck.net/Lenovo-releases-powerful-new-mini-PC-internationally-with-128-GB-RAM-10-GbE-and-AMD-Gorgon-Halo.1479831.0.html",
+    "watchlist": [
+      "AMD Gorgon Halo"
+    ]
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T01:08:46.858341Z",
+    "id": "90c13e5175aca4dc",
+    "kind": "news",
+    "published": "2026-12-15T23:20:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Colorful will introduce its Colorfire Mini Pro on December 17. The mini PC features a 16-core AMD Ryzen AI Max+ PRO 495 processor, Radeon 8065S graphics and up to 192 GB of unified memory.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "unified-memory",
+      "vendor-amd"
+    ],
+    "title": "High-end mini PC with up to 192 GB RAM and 16-core AMD Zen 5 processor gets launch date",
+    "url": "https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Zen-5-processor-gets-launch-date.1479387.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T01:08:46.858341Z",
+    "id": "eca2d8fc627b3645",
+    "kind": "deal",
+    "published": "2026-12-15T22:20:00Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "The first laptops with Nvidia’s first mobile processor, the RTX Spark N1X, went on sale in early October. The first desktop systems are now available, but the performance gain is minimal.",
+    "tags": [
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "vendor-nvidia"
+    ],
+    "title": "Nvidia’s new RTX Spark N1X offers only a small performance gain in desktop PCs",
+    "url": "https://www.notebookcheck.net/Nvidia-s-new-RTX-Spark-N1X-offers-only-a-small-performance-gain-in-desktop-PCs.1480047.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T01:08:49.349427Z",
+    "id": "ab8a4a6b140f470b",
+    "kind": "news",
+    "published": "2026-12-15T18:50:26Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interfac…",
+    "tags": [
+      "cuda",
+      "vulkan",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
+    "url": "https://www.phoronix.com/news/chipStar-1.4",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop",

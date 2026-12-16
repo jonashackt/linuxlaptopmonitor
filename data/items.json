@@ -1,5 +1,72 @@
 [
   {
+    "category": "Prozessoren",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T15:57:37.804719Z",
+    "id": "4c89bacb2ef5b9f4",
+    "kind": "news",
+    "published": "2026-12-16T15:56:00Z",
+    "score": 4,
+    "source": "computerbase",
+    "summary": "Im Januar wird AMD aller Voraussicht nach die neue APU-Generation Medusa Point enthüllen. Daher verwundert es nicht, dass jetzt schon Informationen zu ersten Produkten auftauchen. Geekom plant den kompakten Mini-PC A10 Ultra mit Ryzen 500 und LPCAMM2-Speicher.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-amd"
+    ],
+    "title": "Geekom A10 Ultra: Erster Mini-PC mit AMD Ryzen 500 (Medusa Point) enthüllt",
+    "url": "https://www.computerbase.de/news/prozessoren/geekom-a10-ultra-erster-mini-pc-mit-amd-ryzen-500-medusa-point-enthuellt.100862/",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T15:57:34.731987Z",
+    "id": "b3967ead13787c7c",
+    "kind": "news",
+    "published": "2026-12-16T14:56:00Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "Geekom has confirmed it is launching a new 16-inch laptop featuring AMD's Gorgon Halo platform. Also equipped with a 165 Hz display, the GeekBook G16 Mega complements the Ryzen AI Max+ 495 with 128 GB of RAM and a vapour chamber cooling system too.",
+    "tags": [
+      "laptop-generic",
+      "mini-pc-vendors",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Geekom launching powerful new laptop with 99 Wh battery and AMD Gorgon Halo",
+    "url": "https://www.notebookcheck.net/Geekom-launching-powerful-new-laptop-with-99-Wh-battery-and-AMD-Gorgon-Halo.1480576.0.html",
+    "watchlist": [
+      "AMD Gorgon Halo"
+    ]
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T15:57:34.731987Z",
+    "id": "fd8e96a337fd31af",
+    "kind": "news",
+    "published": "2026-12-16T12:30:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "The A10 Ultra mini PCs from Geekom also feature support for up to 8 TB PCie 4.0 SSD storage, plenty of ports including USB4, HDMI 2 and dual 2.5 GbE, plus Wi-Fi 7. These models are expected to launch in early 2027.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-amd"
+    ],
+    "title": "Geekom A10 Ultra mini PC teased with AMD Zen 6 Medusa Point APU and LPCAMM2 RAM",
+    "url": "https://www.notebookcheck.net/Geekom-A10-Ultra-mini-PC-teased-with-AMD-Zen-6-Medusa-Point-APU-and-LPCAMM2-RAM.1480501.0.html",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "workstation"
@@ -43,6 +110,30 @@
     "title": "High-end mini PC with up to 192 GB RAM and 16-core AMD Zen 5 processor gets launch date",
     "url": "https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Zen-5-processor-gets-launch-date.1479387.0.html",
     "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-16T15:57:34.731987Z",
+    "id": "03483763795c9c5f",
+    "kind": "news",
+    "published": "2026-12-15T23:20:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Colorful will introduce its Colorfire Mini Pro on December 17. The mini PC features a 16-core AMD Ryzen AI Max+ PRO 495 processor, Radeon 8065S graphics and up to 192 GB of unified memory.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "unified-memory",
+      "vendor-amd"
+    ],
+    "title": "High-end mini PC with up to 192 GB RAM and 16-core AMD Gorgon Halo processor gets launch date",
+    "url": "https://www.notebookcheck.net/High-end-mini-PC-with-up-to-192-GB-RAM-and-16-core-AMD-Gorgon-Halo-processor-gets-launch-date.1479387.0.html",
+    "watchlist": [
+      "AMD Gorgon Halo"
+    ]
   },
   {
     "category": "news",

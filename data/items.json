@@ -1,5 +1,134 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-17T11:39:56.479158Z",
+    "id": "aa3aff357ea7f94c",
+    "kind": "news",
+    "published": "2026-12-17T11:11:37Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "The GCC 17 open-source compiler due for its GCC 17.1 stable release in the early months of 2027 has some exciting last minute additions...",
+    "tags": [
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support",
+    "url": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-17T11:39:56.479158Z",
+    "id": "f6300a31f22f1315",
+    "kind": "news",
+    "published": "2026-12-17T10:41:34Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "For those with an HP OmniBook 5 laptop powered by the Qualcomm Snapdragon X2 series, improved Linux support is on the way thanks to the development of a new embedded controller (EC) driver...",
+    "tags": [
+      "laptop-generic",
+      "linux"
+    ],
+    "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
+    "url": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-17T11:39:54.352083Z",
+    "id": "a62d78ebfb4e2c98",
+    "kind": "news",
+    "published": "2026-12-17T03:18:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Sixunited has revealed a new compact PC with a 16-core AMD APU paired with up to 192 GB of RAM, complemented by a powerful workstation-class discrete GPU with 32 GB of VRAM.",
+    "tags": [
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Up to 192 GB RAM, 32 GB VRAM: Compact PC with Gorgon Halo APU and Radeon GPU goes official",
+    "url": "https://www.notebookcheck.net/Up-to-192-GB-RAM-32-GB-VRAM-Compact-PC-with-Gorgon-Halo-APU-and-Radeon-GPU-goes-official.1480929.0.html",
+    "watchlist": [
+      "AMD Gorgon Halo"
+    ]
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-17T11:39:54.352083Z",
+    "id": "20bbe5ad46a2bb20",
+    "kind": "news",
+    "published": "2026-12-16T23:47:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "GMKtec's NucBox M3 Pro S comes with an Intel Core i5-13420H processor, 16 GB of RAM and three M.2 SSD slots. The mini PC also supports three 4K displays and features 2.5 GbE connectivity.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-intel"
+    ],
+    "title": "Affordable mini PC launches with 16 GB RAM, three M.2 SSD slots and 2.5 GbE LAN",
+    "url": "https://www.notebookcheck.net/Affordable-mini-PC-launches-with-16-GB-RAM-three-M-2-SSD-slots-and-2-5-GbE-LAN.1479759.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-17T11:39:54.352083Z",
+    "id": "81e987a261781c78",
+    "kind": "news",
+    "published": "2026-12-16T22:54:00Z",
+    "score": 10,
+    "source": "notebookcheck-all",
+    "summary": "GMKtec is finally bringing the Ryzen AI Max+ 495 to its slim EVO-X3 Plus mini PC. Set to launch on December 25, the new configuration comes with 128GB of RAM and a 2TB SSD for $6,999.99.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "ai-desktops",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Powerful mini PC with Ryzen AI Max+ 495, 128GB RAM, and OCuLink gets a release date",
+    "url": "https://www.notebookcheck.net/Powerful-mini-PC-with-Ryzen-AI-Max-495-128GB-RAM-and-OCuLink-gets-a-release-date.1480866.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-17T11:39:54.352083Z",
+    "id": "75fa6e63e19055dd",
+    "kind": "review",
+    "published": "2026-12-16T22:34:00Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "The MSI Prestige N16 Flip AI+ is a large 16-inch convertible with Nvidia’s RTX Spark N1X processor. It also features a built-in stylus, a tandem OLED panel, and up to 128 GB of RAM.",
+    "tags": [
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "vendor-nvidia"
+    ],
+    "title": "We test the MSI Prestige N16 Flip AI+, a large 16-inch convertible with Nvidia RTX Spark",
+    "url": "https://www.notebookcheck.net/We-test-the-MSI-Prestige-N16-Flip-AI-a-large-16-inch-convertible-with-Nvidia-RTX-Spark.1480958.0.html",
+    "watchlist": []
+  },
+  {
     "category": "Prozessoren",
     "classes": [
       "workstation"

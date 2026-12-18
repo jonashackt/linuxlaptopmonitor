@@ -2,6 +2,175 @@
   {
     "category": "",
     "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-18T11:17:26.640656Z",
+    "id": "cf9aafb1425ff26f",
+    "kind": "news",
+    "published": "2026-12-18T10:40:54Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "It's been quite a while since the last update to DragonFlyBSD but it looks like that will change in 2027...",
+    "tags": [
+      "hp-business"
+    ],
+    "title": "DragonflyBSD 6.6-rc1 Tagged For Long Overdue Update",
+    "url": "https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-18T11:17:24.563299Z",
+    "id": "e852449366ee210d",
+    "kind": "news",
+    "published": "2026-12-18T02:00:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "A new 1-litre mini-PC has debuted with an AMD Ryzen AI Max+ 395 processor and 128 GB of RAM. Also packing dual USB4 and Ethernet connectivity, the latest Colorfire Mini Pro includes OCuLink for high-bandwidth eGPU options, too.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Powerful new mini-PC launches with 128 GB RAM, OCuLink and AMD Strix Halo",
+    "url": "https://www.notebookcheck.net/Powerful-new-mini-PC-launches-with-128-GB-RAM-OCuLink-and-AMD-Strix-Halo.1481631.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-18T11:17:26.640656Z",
+    "id": "c4616ca31e522aa7",
+    "kind": "news",
+    "published": "2026-12-18T01:56:46Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...",
+    "tags": [
+      "linux",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+    "url": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-18T11:17:24.563299Z",
+    "id": "30197c28150e0177",
+    "kind": "leak",
+    "published": "2026-12-17T23:51:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "The Lenovo Legion 7n gaming laptop has leaked on the interwebs. If the rumors are to be believed, this will be the first gaming laptop powered by the powerful Nvidia RTX Spark chip.",
+    "tags": [
+      "laptop-generic",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "Lenovo gaming laptop leaks with up to 128 GB RAM, 20-core CPU, and Nvidia Blackwell GPU",
+    "url": "https://www.notebookcheck.net/Lenovo-gaming-laptop-leaks-with-up-to-128-GB-RAM-20-core-CPU-and-Nvidia-Blackwell-GPU.1481230.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-18T11:17:24.563299Z",
+    "id": "3eb1a4b01de91002",
+    "kind": "review",
+    "published": "2026-12-17T18:44:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "The Dell XPS 14 is a premium 14-inch laptop. Windows comes preinstalled by default, but Dell also offers it with Linux. We’re currently testing the XPS 14 with the fast Core Ultra X7 and Ubuntu.",
+    "tags": [
+      "dell-pro",
+      "laptop-generic",
+      "linux",
+      "vendor-intel"
+    ],
+    "title": "Windows 11 or Linux? We test the Dell XPS 14 with Ubuntu",
+    "url": "https://www.notebookcheck.net/Windows-11-or-Linux-We-test-the-Dell-XPS-14-with-Ubuntu.1481917.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-18T11:17:24.563299Z",
+    "id": "dd75716fec7eecd1",
+    "kind": "news",
+    "published": "2026-12-17T16:46:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "A new, particularly compact computer system supports up to 128 GB of RAM, features an SoC with an integrated NPU, and offers numerous unusual ports. The SYS-E103-14P-H operates entirely without a fan.",
+    "tags": [
+      "mini-pc",
+      "npu"
+    ],
+    "title": "128 GB RAM and fanless cooling in a compact chassis: New edge AI mini PC packs three Ethernet ports",
+    "url": "https://www.notebookcheck.net/128-GB-RAM-and-fanless-cooling-in-a-compact-chassis-New-edge-AI-mini-PC-packs-three-Ethernet-ports.1481912.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-18T11:17:26.640656Z",
+    "id": "5e66e8096a14ed32",
+    "kind": "news",
+    "published": "2026-12-17T16:04:15Z",
+    "score": 4,
+    "source": "phoronix",
+    "summary": "While Asahi Linux isn't yet officially supporting Apple M4 Macs and the upstream Linux kernel currently has only very basic support for the Apple M4 for being aboe to boot the kernel but not much more, Gravity Linux recently announced Apple M4 hardware support. Gravity Linux launched a few months ago with a focus on enabling Apple M4 and newer while leveraging AI to deliver results. With Gravity…",
+    "tags": [
+      "linux",
+      "apple-reference"
+    ],
+    "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
+    "url": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-18T11:17:24.563299Z",
+    "id": "bafee2cf5e163693",
+    "kind": "news",
+    "published": "2026-12-17T15:46:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "The Colorful Colorfire Mini Pro has been launched in China, and it's a port-rich mini PC with the powerful AMD Ryzen AI Max+ Pro 495. With 192GB of unified RAM, up to 160GB can be allocated as VRAM for the Radeon 8065S iGPU. The launch price is around $12,000.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "unified-memory",
+      "vendor-amd"
+    ],
+    "title": "Powerful AMD mini PC launches with 160GB VRAM support, OCuLink, and dual 10GbE ports",
+    "url": "https://www.notebookcheck.net/Powerful-AMD-mini-PC-launches-with-160GB-VRAM-support-OCuLink-and-dual-10GbE-ports.1481485.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
       "laptop",
       "workstation"
     ],

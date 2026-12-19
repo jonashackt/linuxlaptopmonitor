@@ -1,5 +1,66 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-19T10:45:33.958268Z",
+    "id": "9271a0a77c3a75cc",
+    "kind": "news",
+    "published": "2026-12-19T03:28:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "Kontron has revealed a new 1.55-liter mini PC equipped with powerful Panther Lake CPUs and up to 128 GB of RAM. The fanless mini PC also features a healthy set of ports, including dual 2.5G Ethernet and a bunch of serial ports.",
+    "tags": [
+      "mini-pc",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Compact fanless mini PC with up to 128 GB RAM and Arc B390 iGPU detailed ahead of launch",
+    "url": "https://www.notebookcheck.net/Compact-fanless-mini-PC-with-up-to-128-GB-RAM-and-Arc-B390-iGPU-detailed-ahead-of-launch.1482390.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-19T10:45:36.167093Z",
+    "id": "5c20b18e20749d47",
+    "kind": "news",
+    "published": "2026-12-19T01:51:12Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...",
+    "tags": [
+      "multi-gpu"
+    ],
+    "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
+    "url": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-19T10:45:36.167093Z",
+    "id": "053e7c55d16f09fb",
+    "kind": "news",
+    "published": "2026-12-18T12:29:11Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "Intel's open-source Slim Bootloader project looks like it's getting its new release infrastructure established. Yesterday brought the release of Slim Bootloader 26.06 and as part of that moving to a semi-annual release schedule compared to their prior approach of not using tagged releases. Hours after that, Slim Bootloader 26.12 was released...",
+    "tags": [
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Intel's Slim Bootloader 26.12 Released With Panther Lake & Wildcat Lake Support",
+    "url": "https://www.phoronix.com/news/Slim-Bootloader-26.12",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop"

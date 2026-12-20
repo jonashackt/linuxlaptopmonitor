@@ -1,5 +1,47 @@
 [
   {
+    "category": "reviews",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-20T10:49:32.952267Z",
+    "id": "27ac7a669867dec1",
+    "kind": "review",
+    "published": "2026-12-19T14:26:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Problematic PWM flickering. | Samsung's Galaxy Book6 Pro 14 is a slim 14-inch laptop with the powerful Intel Core Ultra X7 SoC including the Arc B390 iGPU, which makes it one of the fastest subnotebooks you can buy. The new OLED touchscreen looks great, but has a major issue with PWM flickering.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "A great laptop with one major issue - Samsung Galaxy Book6 Pro 14 Core Ultra X7 Review",
+    "url": "https://www.notebookcheck.net/A-great-laptop-with-one-major-issue-Samsung-Galaxy-Book6-Pro-14-Core-Ultra-X7-Review.1475726.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-20T10:49:32.952267Z",
+    "id": "532f87f749081e9e",
+    "kind": "leak",
+    "published": "2026-12-19T12:22:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Soon after the Chinese launch, the GMKtec M3 Pro S mini PC has now been spotted on Amazon US and DE. It's powered by the Intel Core i5 13420H, which is paired with 16GB of LPDDR4 RAM. There are three M.2 slots and one 2.5GbE port.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-intel"
+    ],
+    "title": "Palm-sized Intel mini PC goes global with triple M.2 slots and 2.5GbE port",
+    "url": "https://www.notebookcheck.net/Palm-sized-Intel-mini-PC-goes-global-with-triple-M-2-slots-and-2-5GbE-port.1483378.0.html",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "workstation"
@@ -693,6 +735,27 @@
     ],
     "title": "Free operating system based on Apple’s kernel returns after eight years",
     "url": "https://www.notebookcheck.net/Free-operating-system-based-on-Apple-s-kernel-returns-after-eight-years.1478498.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-20T10:49:32.952267Z",
+    "id": "af60e5d3bb162dec",
+    "kind": "news",
+    "published": "2026-12-14T08:01:50Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "The MSI Prestige N16 Flip AI+ C1XMT earns an aggregate score of 87% from two rated reviews. The 16-inch convertible pairs a 120 Hz OLED touchscreen with Nvidia RTX Spark N1X hardware, though one reviewer flags gaps in Windows on Arm app support.",
+    "tags": [
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "vendor-nvidia"
+    ],
+    "title": "MSI Prestige N16 Flip AI+ C1XMT - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/MSI-Prestige-N16-Flip-AI-C1XMT-Reviews-and-Specs.1478382.0.html",
     "watchlist": []
   },
   {

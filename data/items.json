@@ -1,5 +1,156 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-21T12:57:20.810117Z",
+    "id": "8b5af6012b510a8a",
+    "kind": "news",
+    "published": "2026-12-21T12:37:32Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...",
+    "tags": [
+      "rocm",
+      "vendor-amd"
+    ],
+    "title": "AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout",
+    "url": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-21T12:57:18.603300Z",
+    "id": "9daa126d02665409",
+    "kind": "news",
+    "published": "2026-12-21T12:21:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Video | Can a super-slim 14-inch laptop handle 6K RAW video editing, local AI agents, and path-traced AAA gaming, and be a great \"everyday\" laptop at the same time? Well, we will tell you in this video! (Ad)",
+    "tags": [
+      "laptop-generic",
+      "nvidia-gb10",
+      "local-ai",
+      "vendor-nvidia"
+    ],
+    "title": "The best travel laptop for Creators & Gamers? (ASUS ProArt P14 / RTX Spark)",
+    "url": "https://www.notebookcheck.net/The-best-travel-laptop-for-Creators-Gamers-ASUS-ProArt-P14-RTX-Spark.1485155.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "reviews",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-21T12:57:18.603300Z",
+    "id": "a7f0815ee6db9089",
+    "kind": "benchmark",
+    "published": "2026-12-21T11:25:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "An aluminum unibody meets 128 GB of RAM. | With an AMD Ryzen AI Max+ 395, Radeon 8060S graphics, and 128 GB of RAM, the Acemagic F9A packs impressive Strix Halo performance into a compact aluminum chassis. Our in-depth review looks at how it stacks up against the competition in benchmarks, gaming, noise, and temperatures, and where its strengths and weaknesses lie.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Acemagic F9A review: Strix Halo mini PC with 128 GB of RAM is quieter than its rivals",
+    "url": "https://www.notebookcheck.net/Acemagic-F9A-review-Strix-Halo-mini-PC-with-128-GB-of-RAM-is-quieter-than-its-rivals.1484343.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-21T12:57:18.603300Z",
+    "id": "e74745d275245602",
+    "kind": "news",
+    "published": "2026-12-21T08:41:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "LG has announced two new gram Pro laptops with 14-inch and 16-inch OLED displays and Intel Panther Lake processors. The 16-inch model weighs just 990 g (2.18 lb) and offers up to 26 hours of battery life.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Korean brand announces ultra-lightweight 16-inch OLED laptop with up to 26 hours of battery life",
+    "url": "https://www.notebookcheck.net/Korean-brand-announces-ultra-lightweight-16-inch-OLED-laptop-with-up-to-26-hours-of-battery-life.1484578.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-21T12:57:18.603300Z",
+    "id": "52c5e33ccd19f0a2",
+    "kind": "news",
+    "published": "2026-12-20T21:57:00Z",
+    "score": 8,
+    "source": "notebookcheck-all",
+    "summary": "The compact Asus ProArt GR1X features Nvidia’s RTX Spark N1X and up to 128 GB of RAM. This mini PC delivers strong performance beyond AI workloads as well.",
+    "tags": [
+      "mini-pc",
+      "nvidia-gb10",
+      "nvidia-n1x",
+      "vendor-nvidia"
+    ],
+    "title": "The Asus ProArt GR1X is one of the fastest mini PCs",
+    "url": "https://www.notebookcheck.net/The-Asus-ProArt-GR1X-is-one-of-the-fastest-mini-PCs.1484648.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-21T12:57:18.603300Z",
+    "id": "bcf56d49096b8228",
+    "kind": "deal",
+    "published": "2026-12-20T18:47:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Deal | The new Dell XPS 13 (2026) laptop with the latest Intel Wildcat Lake Core 5 320 CPU and a 13.4-inch IPS touchscreen has received a big 32% discount at Best Buy. The laptop is now retailing for $120 less than the Apple MacBook Neo.",
+    "tags": [
+      "dell-pro",
+      "laptop-generic",
+      "vendor-intel"
+    ],
+    "title": "Under $700: Dell XPS 13 2026 with 16 GB RAM, 120 Hz touchscreen enjoys $320 off",
+    "url": "https://www.notebookcheck.net/Under-700-Dell-XPS-13-2026-with-16-GB-RAM-120-Hz-touchscreen-enjoys-320-off.1483600.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "external reviews",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-21T12:57:18.603300Z",
+    "id": "864ae035e45513d8",
+    "kind": "news",
+    "published": "2026-12-20T12:26:29Z",
+    "score": 6,
+    "source": "notebookcheck-all",
+    "summary": "This article compiles reviews and specifications for the Lenovo ThinkPad P1 Gen 9 21UE000MGE, a 16-inch mobile workstation with Intel Panther Lake and NVIDIA RTX PRO graphics. Notebookcheck rated it 90.8% and reported up to 22 hours of battery life, a standout result for a laptop with a dedicated workstation GPU.",
+    "tags": [
+      "thinkpad",
+      "intel-ai",
+      "vendor-intel",
+      "vendor-nvidia"
+    ],
+    "title": "Lenovo ThinkPad P1 Gen 9 21UE000MGE - Reviews and Specs",
+    "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-P1-Gen-9-21UE000MGE-Reviews-and-Specs.1484496.0.html",
+    "watchlist": []
+  },
+  {
     "category": "reviews",
     "classes": [
       "laptop"

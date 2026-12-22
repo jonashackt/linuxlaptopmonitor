@@ -1,5 +1,93 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-22T12:40:28.316316Z",
+    "id": "3469dafc15e00161",
+    "kind": "news",
+    "published": "2026-12-22T10:02:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "Minix has released its EU738-AI Ultra mini PC with an Intel Core Ultra X7 358H processor, Arc B390 graphics and 64 GB of LPDDR5X RAM. It also features a 3.8-inch monitoring display, OCuLink and 10GbE connectivity.",
+    "tags": [
+      "mini-pc",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Powerful Intel-powered mini PC arrives with 64 GB RAM, 3.8-inch built-in display and OCuLink",
+    "url": "https://www.notebookcheck.net/Powerful-Intel-powered-mini-PC-arrives-with-64-GB-RAM-3-8-inch-built-in-display-and-OCuLink.1485920.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-22T12:40:28.316316Z",
+    "id": "711e0e9e02744669",
+    "kind": "leak",
+    "published": "2026-12-21T16:03:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "HP's particularly compact 14-inch gaming laptop with two fans leaks with an Nvidia RTX Spark ARM chip and a fast Blackwell GPU. With this new chip, the HP HyperX Omen Transcend 14 could run significantly more efficiently than its immediate predecessor.",
+    "tags": [
+      "laptop-generic",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "HP Omen Transcend 14 mini gaming laptop leaks with ARM chip",
+    "url": "https://www.notebookcheck.net/HP-Omen-Transcend-14-mini-gaming-laptop-leaks-with-ARM-chip.1485390.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-22T12:40:28.316316Z",
+    "id": "c5469e39fbf34963",
+    "kind": "news",
+    "published": "2026-12-21T15:05:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Palit has announced three more mini PCs, this time with AMD processors. The new lineup includes the XTR Station 395 and 395 ELITE with the Ryzen AI Max+ 395 and up to 128 GB of unified memory, alongside an entry-level ENT A3 with the Ryzen 5 3500U.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "unified-memory",
+      "vendor-amd"
+    ],
+    "title": "Taiwanese brand announce powerful new AMD Strix Halo mini PCs with up to 128 GB unified RAM",
+    "url": "https://www.notebookcheck.net/Palit-reveals-three-new-AMD-powered-mini-PCs-with-up-to-Ryzen-AI-Max-395-and-128-GB-RAM.1484964.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "PC-Systeme",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-22T12:40:30.484436Z",
+    "id": "b2b2e6da32477753",
+    "kind": "deal",
+    "published": "2026-12-21T13:32:00Z",
+    "score": 8,
+    "source": "computerbase",
+    "summary": "Innerhalb einer Woche hat sich Palit als Anbieter von (AI-)Mini-PC-Systemen positioniert. Nvidia RTX Spark, aber auch AMD Strix Halo sind dabei, abgerundet wird das Angebot durch ein System auf Basis einer ziemlich alten Generation von AMD-Chips: dem Ryzen 5 3500U.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "nvidia-gb10",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "Mini-PCs statt Grafikkarten: Palit bringt kleine PCs mit Nvidia RTX Spark und AMD-Chips",
+    "url": "https://www.computerbase.de/news/pc-systeme/mini-pcs-statt-grafikkarten-palit-bringt-kleine-pcs-mit-nvidia-rtx-spark-und-amd-chips.100935/",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop",
@@ -83,6 +171,27 @@
     ],
     "title": "Korean brand announces ultra-lightweight 16-inch OLED laptop with up to 26 hours of battery life",
     "url": "https://www.notebookcheck.net/Korean-brand-announces-ultra-lightweight-16-inch-OLED-laptop-with-up-to-26-hours-of-battery-life.1484578.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-22T12:40:28.316316Z",
+    "id": "ca539e6b93639fc7",
+    "kind": "news",
+    "published": "2026-12-21T08:41:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "LG has announced two new gram Pro laptops with 14-inch and 16-inch OLED displays and Intel Panther Lake processors. The 16-inch model weighs just 990 g (2.18 lb) and offers up to 26 hours of battery life.",
+    "tags": [
+      "laptop-generic",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "LG announces ultra-lightweight 16-inch OLED laptop with up to 26 hours of battery life",
+    "url": "https://www.notebookcheck.net/LG-announces-ultra-lightweight-16-inch-OLED-laptop-with-up-to-26-hours-of-battery-life.1484578.0.html",
     "watchlist": []
   },
   {

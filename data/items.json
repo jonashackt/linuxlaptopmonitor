@@ -4,6 +4,142 @@
     "classes": [
       "workstation"
     ],
+    "first_seen": "2026-12-23T12:17:57.453205Z",
+    "id": "669f0e650821d09a",
+    "kind": "news",
+    "published": "2026-12-23T07:05:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "The Chuwi Unibox AI495 Pro was initially showcased at IFA 2026, and now the powerful AMD mini PC is available for purchase. There's a Strix Halo version as well, called the AI395, while the upper-end option comes with 192GB of RAM.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Powerful AMD mini PC launches with built-in stereo speakers, OCuLink, and up to 192GB RAM",
+    "url": "https://www.notebookcheck.net/Powerful-AMD-mini-PC-launches-with-built-in-stereo-speakers-OCuLink-and-up-to-192GB-RAM.1486898.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:57.453205Z",
+    "id": "bbd475cb36910f0e",
+    "kind": "deal",
+    "published": "2026-12-23T02:55:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Deal | A well-known retailer has dropped the price of the still relatively new Surface Laptop Ultra with the Nvidia RTX Spark chipset by 25%, which should result in the lowest price yet for the capable 15-inch notebook with 48GB of memory and a bright yet imperfect mini-LED display.",
+    "tags": [
+      "laptop-generic",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "Microsoft Surface Laptop Ultra with 48GB RAM gets huge price cut",
+    "url": "https://www.notebookcheck.net/Microsoft-Surface-Laptop-Ultra-with-48GB-RAM-gets-huge-price-cut.1486854.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:59.562489Z",
+    "id": "e2538013a7cbe1ab",
+    "kind": "news",
+    "published": "2026-12-22T21:42:04Z",
+    "score": 12,
+    "source": "framework-blog",
+    "summary": "As we saw in the previous article , a single Framework Desktop with Gorgon Halo and 192GB of unified memory can run very large models like DeepSeek V4.1 Flash, one of the most capable open-weight models for coding and agentic tasks. The model has over half a trillion parameters, and with a two-bit quantization we can fit its main weights in memory. That's a good compromise between quality and mem…",
+    "tags": [
+      "framework",
+      "framework-desktop",
+      "amd-halo",
+      "unified-memory",
+      "local-ai",
+      "vendor-amd"
+    ],
+    "title": "Clustering Two Framework Desktops for Local AI over USB4",
+    "url": "https://frame.work/de/de/blog/clustering-two-framework-desktops-for-local-ai-over-usb4",
+    "watchlist": [
+      "Framework Desktop",
+      "AMD Gorgon Halo"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-23T12:17:59.624463Z",
+    "id": "08bec6957d4af551",
+    "kind": "news",
+    "published": "2026-12-22T19:50:57Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "For several years now the Linux kernel has exposed an ACPI Platform Profile interface on capable laptops/desktops for letting the OS/user-space switch between firmware-managed power, thermal, and fan operating modes depending upon the hardware and whether the user wants to optimize their system for lowest energy use, cool operation, quiet operation, balanced mode, or concerned about maximum raw p…",
+    "tags": [
+      "laptop-generic",
+      "linux"
+    ],
+    "title": "Platform Profile Handling Overhauled In Linux 7.5",
+    "url": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:59.624463Z",
+    "id": "5fcb1950a34af885",
+    "kind": "benchmark",
+    "published": "2026-12-22T15:55:27Z",
+    "score": 7,
+    "source": "phoronix",
+    "summary": "With the recent release of Gravity Linux for the Apple M4 was the first time seeing Linux support for the Apple M4 hardware (Aurora Silicon also joined the party today with its beta release) while Asahi Linux currently supports M3 and older. With my Gravity Linux testing of the Apple M4 Mac Mini I found the macOS vs. Linux performance on the Apple M4 to be quite competitive. But how is the Apple…",
+    "tags": [
+      "linux",
+      "nvidia-gb10",
+      "apple-reference",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
+    "url": "https://www.phoronix.com/review/apple-m4-amd-nvidia-linux",
+    "watchlist": [
+      "NVIDIA DGX Spark / GB10"
+    ]
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:59.624463Z",
+    "id": "d44f629ff933a691",
+    "kind": "news",
+    "published": "2026-12-22T14:10:03Z",
+    "score": 4,
+    "source": "phoronix",
+    "summary": "Aurora Silicon, one of the AI-driven Linux projects for Apple Silicon, is out today with its beta release. The Aurora Silicon Beta supports Apple M1 to M6 SoCs though the level of hardware support varies...",
+    "tags": [
+      "linux",
+      "apple-reference"
+    ],
+    "title": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+    "url": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
     "first_seen": "2026-12-22T12:40:28.316316Z",
     "id": "3469dafc15e00161",
     "kind": "news",
@@ -18,6 +154,49 @@
     ],
     "title": "Powerful Intel-powered mini PC arrives with 64 GB RAM, 3.8-inch built-in display and OCuLink",
     "url": "https://www.notebookcheck.net/Powerful-Intel-powered-mini-PC-arrives-with-64-GB-RAM-3-8-inch-built-in-display-and-OCuLink.1485920.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:57.453205Z",
+    "id": "a867697012dd122e",
+    "kind": "news",
+    "published": "2026-12-22T10:02:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "Minix has released its EU738-AI Ultra mini PC with an Intel Core Ultra X7 358H processor, Arc B390 graphics and 64 GB of LPDDR5X RAM. It also features a 3.8-inch monitoring display, OCuLink and 10GbE connectivity.",
+    "tags": [
+      "mini-pc",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Intel-powered mini PC arrives with 64 GB RAM, 3.8-inch built-in display and OCuLink",
+    "url": "https://www.notebookcheck.net/Intel-powered-mini-PC-arrives-with-64-GB-RAM-3-8-inch-built-in-display-and-OCuLink.1485920.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:57.453205Z",
+    "id": "68138c8694a10cf0",
+    "kind": "news",
+    "published": "2026-12-21T23:00:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Minisforum has revealed a new mini-PC featuring up to 64 GB of RAM and AMD's Strix Halo platform. A new version of the AtomMan G1 Pro, the G1 Pro-392 also includes dual SSD slots and USB4 connectivity.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "amd-halo",
+      "vendor-amd"
+    ],
+    "title": "Minisforum reveals powerful new mini-PC with 64 GB RAM and AMD Strix Halo",
+    "url": "https://www.notebookcheck.net/Minisforum-reveals-powerful-new-mini-PC-with-64-GB-RAM-and-AMD-Strix-Halo.1486383.0.html",
     "watchlist": []
   },
   {
@@ -444,6 +623,28 @@
     ],
     "title": "Lenovo gaming laptop leaks with up to 128 GB RAM, 20-core CPU, and Nvidia Blackwell GPU",
     "url": "https://www.notebookcheck.net/Lenovo-gaming-laptop-leaks-with-up-to-128-GB-RAM-20-core-CPU-and-Nvidia-Blackwell-GPU.1481230.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-23T12:17:57.453205Z",
+    "id": "796fee0c92042ffc",
+    "kind": "leak",
+    "published": "2026-12-17T23:51:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "The Lenovo Legion 7n gaming laptop has leaked on the interwebs. If the rumors are to be believed, this will be the first gaming laptop powered by the powerful Nvidia RTX Spark chip.",
+    "tags": [
+      "laptop-generic",
+      "nvidia-gb10",
+      "vendor-nvidia"
+    ],
+    "title": "Lenovo gaming-oriented laptop leaks with up to 128 GB RAM, 20-core CPU, and Nvidia Blackwell GPU",
+    "url": "https://www.notebookcheck.net/Lenovo-gaming-oriented-laptop-leaks-with-up-to-128-GB-RAM-20-core-CPU-and-Nvidia-Blackwell-GPU.1481230.0.html",
     "watchlist": []
   },
   {

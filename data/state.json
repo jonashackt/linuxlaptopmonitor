@@ -4,23 +4,23 @@
     "last_modified": null
   },
   "framework-blog": {
-    "etag": "W/\"59370d50abc9d5122d3dd9829baa862e\"",
-    "last_modified": "Wed, 23 Dec 2026 11:14:44 GMT"
+    "etag": "W/\"8a0d42e823cb1d1b6ff4a8a78b15dc1e\"",
+    "last_modified": "Thu, 24 Dec 2026 10:54:36 GMT"
   },
   "notebookcheck-all": {
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 12:17:57 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:26:04 GMT"
   },
   "notebookcheck-reviews": {
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 12:17:59 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:26:06 GMT"
   },
   "phoronix": {
     "etag": null,
-    "last_modified": "Wed, 23 Dec 2026 12:17:48 GMT"
+    "last_modified": "Thu, 24 Dec 2026 12:25:42 GMT"
   },
   "servethehome": {
-    "etag": "\"cd449b53199a72a87b9db3b554c0c2b1\"",
-    "last_modified": "Wed, 23 Dec 2026 04:00:52 GMT"
+    "etag": "\"1ed6b807e1a277c33d28292a03da23f8\"",
+    "last_modified": "Thu, 24 Dec 2026 04:16:24 GMT"
   }
 }

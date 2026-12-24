@@ -1,5 +1,150 @@
 [
   {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-24T12:26:06.448522Z",
+    "id": "ccd96409daa81b70",
+    "kind": "news",
+    "published": "2026-12-24T01:43:22Z",
+    "score": 4,
+    "source": "phoronix",
+    "summary": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+    "tags": [
+      "linux",
+      "apple-reference"
+    ],
+    "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+    "url": "https://www.phoronix.com/news/Linux-7.5-SoC",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-24T12:26:06.448522Z",
+    "id": "4fc247c174f46120",
+    "kind": "news",
+    "published": "2026-12-23T19:12:07Z",
+    "score": 4,
+    "source": "phoronix",
+    "summary": "Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remains…",
+    "tags": [
+      "linux",
+      "apple-reference"
+    ],
+    "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+    "url": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-24T12:26:04.406889Z",
+    "id": "7757f3abf15c09f7",
+    "kind": "news",
+    "published": "2026-12-23T16:00:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Minisforum has confirmed details about a forthcoming mini-PC. Featuring up to 128 GB of RAM, the Minisforum X2 will also contain dual SSD slots and AMD Zen 6 processors.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-amd"
+    ],
+    "title": "Minisforum AI X2: Compact mini-PC launching with 128 GB RAM and AMD Zen 6 processors",
+    "url": "https://www.notebookcheck.net/Minisforum-AI-X2-Compact-mini-PC-launching-with-128-GB-RAM-and-AMD-Zen-6-processors.1486990.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-24T12:26:04.406889Z",
+    "id": "2898c2bc4b1ba05a",
+    "kind": "news",
+    "published": "2026-12-23T14:27:00Z",
+    "score": 3,
+    "source": "notebookcheck-all",
+    "summary": "Video | Turning two already class-leading gaming laptops into maxed-out powerhouses! In today’s video we are building a complete all-Razer ecosystem around the Razer Blade 18 and Razer Blade 16—from a full desktop-replacement battle station with an eGPU to a compact, travel-ready creator workstation. (Ad)",
+    "tags": [
+      "local-ai"
+    ],
+    "title": "WE MAXED OUT the Razer Blade 18 & 16! (Desktop Replacement, eGPU, Local AI & Ultimate Travel Kit)",
+    "url": "https://www.notebookcheck.net/The-ultimate-2026-Gaming-Creator-setups-Razer-Blade-18-Desk-vs-Blade-16-Travel.1487127.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop"
+    ],
+    "first_seen": "2026-12-24T12:26:06.448522Z",
+    "id": "ebabaf5e1cb60cf2",
+    "kind": "review",
+    "published": "2026-12-23T14:25:10Z",
+    "score": 3,
+    "source": "phoronix",
+    "summary": "Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Snapdragon X Elite testing on an Acer laptop over the past year. The performance of the X2 Elite Extreme has been in good shape and as shown it's looking even better with upcoming Linux kernel patches.…",
+    "tags": [
+      "laptop-generic",
+      "linux"
+    ],
+    "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+    "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-24T12:26:04.406889Z",
+    "id": "1af7ae4bf5b5b9dd",
+    "kind": "news",
+    "published": "2026-12-23T13:21:00Z",
+    "score": 5,
+    "source": "notebookcheck-all",
+    "summary": "The FEVM FNPH1 was initially showcased in November 2026, and it seems that the mini PC has been quietly launched in China. It's powered by a powerful Intel Panther Lake CPU, sports a super compact 0.4-liter chassis, can be equipped with up to 64GB of LPDDR5 RAM, and has an OCuLink port.",
+    "tags": [
+      "mini-pc",
+      "intel-ai",
+      "vendor-intel"
+    ],
+    "title": "Ultra-slim mini PC launches with powerful Panther Lake CPU, three M.2 slots, and OCuLink",
+    "url": "https://www.notebookcheck.net/Ultra-slim-mini-PC-launches-with-powerful-Panther-Lake-CPU-three-M-2-slots-and-OCuLink.1486978.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-24T12:26:04.406889Z",
+    "id": "9c4084916dfc3785",
+    "kind": "leak",
+    "published": "2026-12-23T12:25:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Minisforum has confirmed that it will be launching a new mini-PC soon. Arriving in January, the EliteMini M3 will be one of the first Intel Nova Lake-based mini-PCs, with 18-core, 20-core and 28-core processors rumoured.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-intel"
+    ],
+    "title": "Minisforum launching new mini-PC globally with Intel Nova Lake processors",
+    "url": "https://www.notebookcheck.net/Minisforum-launching-new-mini-PC-globally-with-Intel-Nova-Lake-processors.1486987.0.html",
+    "watchlist": []
+  },
+  {
     "category": "news",
     "classes": [
       "workstation"

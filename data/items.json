@@ -1,5 +1,71 @@
 [
   {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-25T12:11:29.708604Z",
+    "id": "f836bd160bff073d",
+    "kind": "news",
+    "published": "2026-12-25T09:17:00Z",
+    "score": 4,
+    "source": "notebookcheck-all",
+    "summary": "Alongside the upcoming Neo X3 and X6, GMKtec is also preparing to update a few members of its existing high-end mini PC lineup with next-generation AMD APUs. However, details remain scarce for now.",
+    "tags": [
+      "mini-pc",
+      "mini-pc-vendors",
+      "vendor-amd"
+    ],
+    "title": "GMKtec set to update Evo mini PC lineup with next-generation AMD APUs at CES 2027",
+    "url": "https://www.notebookcheck.net/GMKtec-set-to-update-Evo-mini-PC-lineup-with-next-generation-AMD-APUs-at-CES-2027.1487635.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "news",
+    "classes": [
+      "workstation"
+    ],
+    "first_seen": "2026-12-25T12:11:29.708604Z",
+    "id": "36e26ce63815a8bb",
+    "kind": "news",
+    "published": "2026-12-24T23:00:00Z",
+    "score": 7,
+    "source": "notebookcheck-all",
+    "summary": "Galax has announced two new Strix Halo mini PCs powered by AMD's Ryzen AI Max+ 395. The XTR Station 395 and 395 PLUS come with up to 128 GB of unified memory, 2 TB of storage, a built-in AI assistant, and plenty of ports. Both appear to be made by Palit.",
+    "tags": [
+      "mini-pc",
+      "amd-halo",
+      "unified-memory",
+      "vendor-amd"
+    ],
+    "title": "AMD Strix Halo mini PCs launch with Radeon 8060S graphics, up to 96 GB VRAM and dual 10GbE ports",
+    "url": "https://www.notebookcheck.net/AMD-Strix-Halo-mini-PCs-launch-with-Radeon-8060S-graphics-up-to-96-GB-VRAM-and-dual-10GbE-ports.1487752.0.html",
+    "watchlist": []
+  },
+  {
+    "category": "",
+    "classes": [
+      "laptop",
+      "workstation"
+    ],
+    "first_seen": "2026-12-25T12:11:31.800211Z",
+    "id": "325e0e5425ccba3f",
+    "kind": "news",
+    "published": "2026-12-24T14:11:22Z",
+    "score": 5,
+    "source": "phoronix",
+    "summary": "HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD engineers are looking at potentially contributing HIPIFY into upstream LLVM...",
+    "tags": [
+      "rocm",
+      "cuda",
+      "vendor-amd",
+      "vendor-nvidia"
+    ],
+    "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
+    "url": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
+    "watchlist": []
+  },
+  {
     "category": "",
     "classes": [
       "laptop",
